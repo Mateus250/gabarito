@@ -1,0 +1,149 @@
+{
+  "materiais": [
+    {
+      "id": "juros-simples-compostos",
+      "disciplina": "Matemática Financeira",
+      "temas": [
+        "Juros simples",
+        "Juros compostos"
+      ],
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "titulo": "Juros simples e compostos",
+      "resumo": [
+        "Nos juros simples, a taxa incide sempre sobre o capital inicial. Nos compostos, incide sobre o saldo do período anterior: juros sobre juros."
+      ],
+      "pontos": [
+        "Taxa e prazo precisam estar na mesma unidade.",
+        "Em exatamente um período, simples e compostos empatam.",
+        "Antes de um período completo, simples rende mais; depois, compostos rendem mais."
+      ],
+      "armadilhas": [
+        "Montante inclui o capital; juros, não. Leia o que a questão pede.",
+        "Descobrir o capital é dividir o montante, não tirar o percentual dele."
+      ],
+      "formulas": [
+        {
+          "nome": "Montante a juros simples",
+          "expressao": "M = C × (1 + i × t)"
+        },
+        {
+          "nome": "Montante a juros compostos",
+          "expressao": "M = C × (1 + i)^t"
+        },
+        {
+          "nome": "Juros",
+          "expressao": "J = M − C"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "R$ 2.000 a 5% ao mês, por 2 meses, nos dois regimes.",
+          "passos": [
+            "Simples: 2.000 × (1 + 0,10) = 2.200.",
+            "Compostos: 2.000 × 1,05² = 2.000 × 1,1025 = 2.205."
+          ],
+          "resposta": "Diferença de R$ 5: são os juros sobre os juros do primeiro mês."
+        }
+      ]
+    },
+    {
+      "id": "taxas-real-equivalente",
+      "disciplina": "Matemática Financeira",
+      "temas": [
+        "Taxas equivalentes",
+        "Taxa real"
+      ],
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "titulo": "Taxas: proporcional, equivalente, efetiva e real",
+      "resumo": [
+        "Taxa nominal é a anunciada. Efetiva é a que de fato rende, considerando quantas vezes capitaliza. Real é a que sobra depois da inflação."
+      ],
+      "pontos": [
+        "Proporcional: divide ou multiplica. Vale para juros simples e para achar a taxa do período a partir da nominal.",
+        "Equivalente: usa potência ou raiz. Vale para juros compostos.",
+        "12% ao ano com capitalização mensal significa 1% ao mês, que dá mais de 12% no ano."
+      ],
+      "armadilhas": [
+        "Taxa real não é a nominal menos a inflação. Essa conta é só aproximada.",
+        "Se a inflação supera a taxa nominal, a taxa real é negativa."
+      ],
+      "formulas": [
+        {
+          "nome": "Taxa efetiva",
+          "expressao": "(1 + i do período)^n − 1"
+        },
+        {
+          "nome": "Taxa real",
+          "expressao": "(1 + nominal) ÷ (1 + inflação) − 1"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Rendimento de 21% com inflação de 10%. Qual a taxa real?",
+          "passos": [
+            "1,21 ÷ 1,10 = 1,10."
+          ],
+          "resposta": "10%. A subtração daria 11%, valor que costuma aparecer como pegadinha."
+        }
+      ]
+    },
+    {
+      "id": "desconto-amortizacao",
+      "disciplina": "Matemática Financeira",
+      "temas": [
+        "Desconto",
+        "Sistemas de amortização"
+      ],
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "titulo": "Desconto e sistemas de amortização",
+      "resumo": [
+        "Descontar um título é antecipar o recebimento, abrindo mão de parte do valor. A diferença entre os tipos está na base: comercial usa o valor nominal; racional usa o valor atual.",
+        "No SAC a amortização é constante. Na Price a parcela é constante."
+      ],
+      "pontos": [
+        "Com a mesma taxa, o desconto comercial é maior que o racional.",
+        "A taxa efetiva do desconto comercial é maior que a taxa de desconto.",
+        "No SAC, os juros e as parcelas diminuem com o tempo.",
+        "A Price paga mais juros no total."
+      ],
+      "armadilhas": [
+        "Desconto racional se parece com juros simples ao contrário: divide, não multiplica.",
+        "No SAC, os juros da segunda parcela são sobre o saldo já amortizado."
+      ],
+      "formulas": [
+        {
+          "nome": "Desconto comercial simples",
+          "expressao": "D = N × d × t"
+        },
+        {
+          "nome": "Valor atual no racional simples",
+          "expressao": "A = N ÷ (1 + i × t)"
+        },
+        {
+          "nome": "Amortização no SAC",
+          "expressao": "Valor financiado ÷ Número de parcelas"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "SAC: R$ 10.000 em 5 parcelas, juros de 2% ao mês. Valor da terceira parcela?",
+          "passos": [
+            "Amortização: 10.000 ÷ 5 = 2.000.",
+            "Saldo antes da terceira: 10.000 − 4.000 = 6.000.",
+            "Juros: 6.000 × 2% = 120."
+          ],
+          "resposta": "2.000 + 120 = R$ 2.120."
+        }
+      ]
+    }
+  ]
+}

@@ -115,6 +115,28 @@ function PontoDePartida() {
   );
 }
 
+/** Acerto com certeza vale mais que acerto no chute: o diagnóstico começou com só 1 acerto confiante. */
+function ConfiancaNasRespostas() {
+  const { estado } = useApp();
+  const linhas = ([['sei', 'Sei'], ['duvida', 'Dúvida'], ['chute', 'Chute']] as const).map(([id, nome]) => {
+    const l = estado.respostas.filter((r) => r.confianca === id);
+    return { id, nome, total: l.length, certas: l.filter((r) => r.certa).length };
+  });
+  return (
+    <section className="painel" aria-labelledby="t-confianca">
+      <h2 id="t-confianca">Confiança nas questões do app</h2>
+      {linhas.every((l) => !l.total) ? <Vazio icone="questao">Marque sei, dúvida ou chute ao responder. Aqui você vê se a sua certeza bate com o gabarito.</Vazio> : (
+        <table className="tabela">
+          <thead><tr><th scope="col">Você marcou</th><th scope="col">Questões</th><th scope="col">Certas</th><th scope="col">Acerto</th></tr></thead>
+          <tbody>{linhas.map((l) => (
+            <tr key={l.id}><th scope="row">{l.nome}</th><td>{l.total}</td><td>{l.certas}</td><td><strong>{l.total ? `${Math.round((l.certas / l.total) * 100)}%` : ''}</strong></td></tr>
+          ))}</tbody>
+        </table>
+      )}
+    </section>
+  );
+}
+
 export function Progresso() {
   const { estado, hoje } = useApp();
   const segunda = segundaDe(hoje);
@@ -147,6 +169,7 @@ export function Progresso() {
             : <BarrasHorizontais dados={disciplinas.map((d) => ({ chave: d.chave, concurso: d.concurso, nome: d.disciplina, valor: d.minutos, texto: horas(d.minutos) }))} />}
         </section>
         <Acertos />
+        <ConfiancaNasRespostas />
         <PontoDePartida />
       </div>
       <Metodo />

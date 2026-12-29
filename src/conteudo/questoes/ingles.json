@@ -1,0 +1,336 @@
+{
+  "questoes": [
+    {
+      "id": "ingles-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Interpretação de texto",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "texto": "Tax administrations around the world are investing in data analysis. Instead of auditing companies at random, they now compare invoices, bank records and customs declarations to spot unusual patterns. Supporters say this approach is fairer, since honest taxpayers are less likely to be disturbed. Critics, however, warn that algorithms can repeat old mistakes when the data used to train them is poor. For this reason, several agencies still require a human officer to review each case before any penalty is applied.",
+      "enunciado": "According to the text, tax administrations now select companies for auditing",
+      "alternativas": [
+        "by asking honest taxpayers for advice.",
+        "based on the size of the company.",
+        "completely at random.",
+        "only after a complaint from a competitor.",
+        "by comparing different sources of information."
+      ],
+      "gabarito": "E",
+      "explicacao": "\"They now compare invoices, bank records and customs declarations.\" O texto diz \"instead of auditing companies at random\", ou seja, no lugar do sorteio. Tamanho e denúncia não aparecem.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Interpretação de texto",
+      "nivel": "media",
+      "estilo": "FGV",
+      "texto": "Tax administrations around the world are investing in data analysis. Instead of auditing companies at random, they now compare invoices, bank records and customs declarations to spot unusual patterns. Supporters say this approach is fairer, since honest taxpayers are less likely to be disturbed. Critics, however, warn that algorithms can repeat old mistakes when the data used to train them is poor. For this reason, several agencies still require a human officer to review each case before any penalty is applied.",
+      "enunciado": "The critics mentioned in the text are concerned that",
+      "alternativas": [
+        "the system is too expensive for small countries.",
+        "poor data may lead algorithms to repeat past errors.",
+        "honest taxpayers will be audited more often.",
+        "penalties are not severe enough.",
+        "human officers are too slow."
+      ],
+      "gabarito": "B",
+      "explicacao": "A frase-chave é \"algorithms can repeat old mistakes when the data used to train them is poor\". Honest taxpayers aparecem na opinião dos defensores, e no sentido contrário.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Coesão e conectivos",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "texto": "Tax administrations around the world are investing in data analysis. Instead of auditing companies at random, they now compare invoices, bank records and customs declarations to spot unusual patterns. Supporters say this approach is fairer, since honest taxpayers are less likely to be disturbed. Critics, however, warn that algorithms can repeat old mistakes when the data used to train them is poor. For this reason, several agencies still require a human officer to review each case before any penalty is applied.",
+      "enunciado": "In \"Critics, however, warn that...\", the word \"however\" introduces an idea of",
+      "alternativas": [
+        "time.",
+        "result.",
+        "cause.",
+        "addition.",
+        "contrast."
+      ],
+      "gabarito": "E",
+      "explicacao": "\"However\" significa \"no entanto\": opõe a crítica ao elogio anterior. Adição seria \"moreover\"; causa, \"because\"; resultado, \"therefore\".",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Vocabulário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "texto": "Tax administrations around the world are investing in data analysis. Instead of auditing companies at random, they now compare invoices, bank records and customs declarations to spot unusual patterns. Supporters say this approach is fairer, since honest taxpayers are less likely to be disturbed. Critics, however, warn that algorithms can repeat old mistakes when the data used to train them is poor. For this reason, several agencies still require a human officer to review each case before any penalty is applied.",
+      "enunciado": "In the sentence \"to spot unusual patterns\", the verb \"to spot\" means to",
+      "alternativas": [
+        "identify.",
+        "stain.",
+        "hide.",
+        "ignore.",
+        "create."
+      ],
+      "gabarito": "A",
+      "explicacao": "\"Spot\" como verbo é notar, identificar. Como substantivo pode ser mancha ou lugar, e daí vem a armadilha de \"stain\". O contexto decide.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Interpretação de texto",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "texto": "Central banks usually raise interest rates when inflation is above target. Higher rates make loans more expensive, so families and firms tend to spend less. As demand slows down, prices stop rising as quickly. The effect, though, is not immediate: it may take more than a year for a decision to reach the whole economy. That is why policymakers look at forecasts rather than at last month's figures alone.",
+      "enunciado": "According to the text, higher interest rates reduce inflation because",
+      "alternativas": [
+        "banks stop offering loans.",
+        "prices are fixed by the central bank.",
+        "people and companies tend to spend less.",
+        "companies hire more workers.",
+        "imports become forbidden."
+      ],
+      "gabarito": "C",
+      "explicacao": "\"Higher rates make loans more expensive, so families and firms tend to spend less.\" O crédito fica mais caro, não some. O texto não fala em congelar preços.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Interpretação de texto",
+      "nivel": "media",
+      "estilo": "FGV",
+      "texto": "Central banks usually raise interest rates when inflation is above target. Higher rates make loans more expensive, so families and firms tend to spend less. As demand slows down, prices stop rising as quickly. The effect, though, is not immediate: it may take more than a year for a decision to reach the whole economy. That is why policymakers look at forecasts rather than at last month's figures alone.",
+      "enunciado": "It can be inferred from the text that central banks",
+      "alternativas": [
+        "need to act based on expected inflation, because decisions take time to work.",
+        "should wait for one year before changing rates.",
+        "ignore recent data completely.",
+        "raise rates when inflation is below target.",
+        "can control prices immediately."
+      ],
+      "gabarito": "A",
+      "explicacao": "Se o efeito demora mais de um ano, é preciso olhar previsões. O texto diz \"rather than last month's figures alone\": o dado recente não é ignorado, só não basta sozinho.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Coesão e conectivos",
+      "nivel": "media",
+      "estilo": "FGV",
+      "texto": "Central banks usually raise interest rates when inflation is above target. Higher rates make loans more expensive, so families and firms tend to spend less. As demand slows down, prices stop rising as quickly. The effect, though, is not immediate: it may take more than a year for a decision to reach the whole economy. That is why policymakers look at forecasts rather than at last month's figures alone.",
+      "enunciado": "In \"The effect, though, is not immediate\", the word \"though\" could be replaced, without change in meaning, by",
+      "alternativas": [
+        "moreover.",
+        "unless.",
+        "however.",
+        "because.",
+        "therefore."
+      ],
+      "gabarito": "C",
+      "explicacao": "No meio ou no fim da frase, \"though\" equivale a \"however\": contraste. \"Therefore\" é conclusão, \"moreover\" é adição, \"unless\" é \"a menos que\".",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Vocabulário",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "The false friend \"actually\" means",
+      "alternativas": [
+        "eventually.",
+        "usually.",
+        "in fact.",
+        "nowadays.",
+        "currently."
+      ],
+      "gabarito": "C",
+      "explicacao": "\"Actually\" é \"na verdade\". \"Atualmente\" é \"currently\" ou \"nowadays\". \"Eventually\" é outro falso amigo: significa \"por fim\", não \"eventualmente\".",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Vocabulário",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Choose the correct translation of \"The company failed to pay its taxes\".",
+      "alternativas": [
+        "A empresa faliu ao pagar seus impostos.",
+        "A empresa foi proibida de pagar seus impostos.",
+        "A empresa não pagou seus impostos.",
+        "A empresa falhou, mas pagou seus impostos.",
+        "A empresa pagou seus impostos com falhas."
+      ],
+      "gabarito": "C",
+      "explicacao": "\"Fail to do something\" é deixar de fazer. \"Falir\" seria \"go bankrupt\". Essa construção é muito comum em textos sobre tributos.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Vocabulário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "In tax texts, \"tax evasion\" and \"tax avoidance\" usually mean, respectively,",
+      "alternativas": [
+        "elisão e sonegação.",
+        "restituição e compensação.",
+        "sonegação e elisão.",
+        "isenção e imunidade.",
+        "fiscalização e autuação."
+      ],
+      "gabarito": "C",
+      "explicacao": "\"Evasion\" é ilegal: sonegação. \"Avoidance\" é reduzir o tributo por meios lícitos ou, ao menos, sem fraude: elisão. Isenção é \"exemption\"; restituição, \"refund\".",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Gramática em contexto",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Complete: \"If the taxpayer ______ the form on time, there will be no penalty.\"",
+      "alternativas": [
+        "will submit",
+        "would submit",
+        "submits",
+        "submitted",
+        "had submitted"
+      ],
+      "gabarito": "C",
+      "explicacao": "Primeira condicional: \"if\" + presente, e futuro com \"will\" na outra parte. \"Will submit\" depois do \"if\" é o erro mais comum.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Gramática em contexto",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "In \"Records must be kept for five years\", the modal \"must\" expresses",
+      "alternativas": [
+        "advice.",
+        "possibility.",
+        "past ability.",
+        "prediction.",
+        "obligation."
+      ],
+      "gabarito": "E",
+      "explicacao": "\"Must\" indica dever. Possibilidade seria \"may\" ou \"might\"; conselho, \"should\". Repare na voz passiva: \"must be kept\", devem ser guardados.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "ingles-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Inglês",
+      "tema": "Coesão e conectivos",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "\"______ the economy was weak, tax revenue increased.\" The best option is",
+      "alternativas": [
+        "Due to",
+        "In addition",
+        "Because",
+        "Although",
+        "Therefore"
+      ],
+      "gabarito": "D",
+      "explicacao": "Economia fraca e arrecadação em alta são ideias opostas: concessão, \"although\". \"Due to\" pede substantivo, não oração. \"Therefore\" indicaria conclusão.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

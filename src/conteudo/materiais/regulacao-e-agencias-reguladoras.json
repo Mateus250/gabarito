@@ -1,0 +1,33 @@
+{
+  "materiais": [
+    {
+      "id": "regulacao-essencial",
+      "disciplina": "Regulação e Agências Reguladoras",
+      "temas": [
+        "Agências reguladoras"
+      ],
+      "concursos": [
+        "anpd"
+      ],
+      "titulo": "Agências reguladoras",
+      "resumo": [
+        "Agências são autarquias de natureza especial, com autonomia para regular um setor. A Lei 13.848/2019 traz as regras gerais."
+      ],
+      "pontos": [
+        "Sem subordinação hierárquica e com dirigentes de mandato fixo.",
+        "Análise de impacto regulatório vem antes da norma, em regra.",
+        "Consulta pública: no mínimo 45 dias, em regra."
+      ],
+      "armadilhas": [
+        "Autarquia é de direito público, não é empresa pública.",
+        "Autonomia não afasta controle do TCU e do Judiciário."
+      ],
+      "links": [
+        {
+          "nome": "Lei 13.848/2019",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
+        }
+      ]
+    }
+  ]
+}

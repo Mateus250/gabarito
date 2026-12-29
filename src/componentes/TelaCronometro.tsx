@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { descartarCronometro, finalizarCronometro, pausarCronometro, retomarCronometro } from '../estado/acoes';
+import { descartarCronometro, finalizarCronometro, pausarCronometro, retomarCronometro, sessoesDoBloco } from '../estado/acoes';
 import { useApp } from '../estado/contexto';
 import type { Cronometro } from '../estado/tipos';
 import { decorrido, relogio } from '../logica/cronometro';
@@ -17,6 +17,12 @@ function useTempo(c: Cronometro): number {
   return decorrido(c, Date.now());
 }
 
+/** Tempo do bloco, discreto, no topo da tela do bloco. */
+export function RelogioDoBloco({ cronometro }: { cronometro: Cronometro }) {
+  const ms = useTempo(cronometro);
+  return <p className="relogio-bloco" role="timer"><Icone nome="relogio" /> <strong>{relogio(ms)}</strong> de {horas(cronometro.planejado)}{cronometro.desde === null && ', pausado'}</p>;
+}
+
 /** Faixa que acompanha todas as telas enquanto o cronômetro está ligado. */
 export function FaixaCronometro({ cronometro, aoAbrir }: { cronometro: Cronometro; aoAbrir: () => void }) {
   const ms = useTempo(cronometro);
@@ -31,8 +37,9 @@ export function FaixaCronometro({ cronometro, aoAbrir }: { cronometro: Cronometr
 }
 
 export function TelaCronometro({ cronometro: c, aoFechar }: { cronometro: Cronometro; aoFechar: () => void }) {
-  const { mudar } = useApp();
+  const { estado, mudar } = useApp();
   const ms = useTempo(c);
+  const jaFeitas = sessoesDoBloco(estado, c.chave).filter((s) => s.origem === 'treino').reduce((t, s) => t + s.questoes, 0);
   const [fim, setFim] = useState<{ minutos: number; questoes: number; certas: number; feito: boolean } | null>(null);
   const [descartando, setDescartando] = useState(false);
   const planejado = c.planejado * 60_000;
@@ -42,7 +49,7 @@ export function TelaCronometro({ cronometro: c, aoFechar }: { cronometro: Cronom
     const invalido = fim.certas > fim.questoes;
     return (
       <Dialogo titulo="Finalizar bloco" aoFechar={() => setFim(null)}>
-        <p className="sub">{c.disciplina}. Planejado: {horas(c.planejado)}.</p>
+        <p className="sub">{c.disciplina}. Planejado: {horas(c.planejado)}.{jaFeitas > 0 && ` As ${jaFeitas} questões feitas no app já estão registradas; some só as de fora.`}</p>
         <form
           className="formulario"
           onSubmit={(e) => {

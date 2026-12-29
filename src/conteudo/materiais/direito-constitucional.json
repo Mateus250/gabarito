@@ -1,0 +1,66 @@
+{
+  "materiais": [
+    {
+      "id": "constitucional-essencial",
+      "disciplina": "Direito Constitucional",
+      "temas": [
+        "Direitos fundamentais",
+        "Competências",
+        "Processo legislativo"
+      ],
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "titulo": "Constitucional: direitos e competências",
+      "resumo": [
+        "Para ANPD e Receita, os pontos mais úteis são direitos fundamentais, remédios constitucionais e divisão de competências."
+      ],
+      "pontos": [
+        "Proteção de dados pessoais é direito fundamental expresso desde a Emenda 115/2022.",
+        "Só a União legisla sobre proteção de dados.",
+        "Casa: com ordem judicial, só de dia. À noite: flagrante, desastre ou socorro.",
+        "Interceptação telefônica: ordem judicial e finalidade penal."
+      ],
+      "armadilhas": [
+        "Habeas data é para dados do próprio impetrante. Dados de interesse coletivo pedem outro caminho.",
+        "Medida provisória não trata de direito penal nem de matéria de lei complementar."
+      ],
+      "quadro": {
+        "titulo": "Remédios",
+        "colunas": [
+          "Remédio",
+          "Protege"
+        ],
+        "linhas": [
+          [
+            "Habeas corpus",
+            "Liberdade de locomoção"
+          ],
+          [
+            "Habeas data",
+            "Informação sobre a própria pessoa"
+          ],
+          [
+            "Mandado de segurança",
+            "Direito líquido e certo"
+          ],
+          [
+            "Mandado de injunção",
+            "Direito sem norma que o regulamente"
+          ],
+          [
+            "Ação popular",
+            "Patrimônio público e moralidade"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "materiais": [
+    {
+      "id": "lgpd-conceitos",
+      "disciplina": "LGPD",
+      "temas": [
+        "Conceitos",
+        "Agentes de tratamento",
+        "Âmbito de aplicação"
+      ],
+      "concursos": [
+        "anpd"
+      ],
+      "titulo": "LGPD: conceitos centrais",
+      "resumo": [
+        "A LGPD protege dados de pessoas naturais, no meio digital ou no papel. Tratamento é qualquer operação com o dado, inclusive guardar e eliminar."
+      ],
+      "pontos": [
+        "Dado pessoal: pessoa identificada ou identificável.",
+        "Sensível: raça ou etnia, religião, opinião política, sindicato, saúde, vida sexual, genética e biometria.",
+        "Controlador decide. Operador executa em nome dele. Os dois são agentes de tratamento.",
+        "Encarregado é o canal com titulares e ANPD.",
+        "Fora da lei: uso particular sem fim econômico, jornalismo, arte e segurança pública."
+      ],
+      "armadilhas": [
+        "CPF e renda são pessoais, mas não sensíveis.",
+        "Dado de empresa não é dado pessoal.",
+        "Encarregado não é agente de tratamento.",
+        "Empregado não é operador: ele faz parte do controlador."
+      ],
+      "quadro": {
+        "titulo": "Quem é quem",
+        "colunas": [
+          "Papel",
+          "O que faz"
+        ],
+        "linhas": [
+          [
+            "Titular",
+            "Dono dos dados"
+          ],
+          [
+            "Controlador",
+            "Decide sobre o tratamento"
+          ],
+          [
+            "Operador",
+            "Trata em nome do controlador"
+          ],
+          [
+            "Encarregado",
+            "Comunica com titulares e ANPD"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "LGPD (Lei 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
+    },
+    {
+      "id": "lgpd-bases",
+      "disciplina": "LGPD",
+      "temas": [
+        "Bases legais",
+        "Princípios",
+        "Direitos do titular",
+        "Crianças e adolescentes"
+      ],
+      "concursos": [
+        "anpd"
+      ],
+      "titulo": "LGPD: bases legais, princípios e direitos",
+      "resumo": [
+        "Todo tratamento precisa de uma hipótese legal. Consentimento é só uma delas, e nem sempre a melhor."
+      ],
+      "pontos": [
+        "Dados comuns: art. 7º, com dez hipóteses.",
+        "Dados sensíveis: art. 11, com lista própria.",
+        "Consentimento deve ser livre, informado e para finalidade determinada, e pode ser revogado.",
+        "Crianças: consentimento específico e em destaque de um dos pais ou do responsável.",
+        "Titular pode pedir revisão de decisão só automatizada."
+      ],
+      "armadilhas": [
+        "Legítimo interesse e proteção do crédito não valem para dados sensíveis.",
+        "Autorização genérica é nula.",
+        "Necessidade é o mínimo de dados. Adequação é compatibilidade com a finalidade.",
+        "A lei não exige que a revisão seja feita por pessoa natural."
+      ],
+      "quadro": {
+        "titulo": "Vale para dado sensível?",
+        "colunas": [
+          "Base legal",
+          "Comum",
+          "Sensível"
+        ],
+        "linhas": [
+          [
+            "Consentimento",
+            "Sim",
+            "Sim, específico e destacado"
+          ],
+          [
+            "Obrigação legal",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Proteção da vida",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Tutela da saúde",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Legítimo interesse",
+            "Sim",
+            "Não"
+          ],
+          [
+            "Proteção do crédito",
+            "Sim",
+            "Não"
+          ],
+          [
+            "Prevenção à fraude em cadastro",
+            "Não consta",
+            "Sim"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "LGPD (Lei 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
+    },
+    {
+      "id": "lgpd-anpd",
+      "disciplina": "LGPD",
+      "temas": [
+        "ANPD e sanções"
+      ],
+      "concursos": [
+        "anpd"
+      ],
+      "titulo": "ANPD, incidentes e sanções",
+      "resumo": [
+        "A ANPD fiscaliza, orienta, edita normas e aplica sanções. Desde a Lei 15.352/2026, é a Agência Nacional de Proteção de Dados, autarquia de natureza especial ligada ao Ministério da Justiça e Segurança Pública."
+      ],
+      "pontos": [
+        "Incidente com risco ou dano relevante deve ser comunicado à ANPD e ao titular.",
+        "Multa simples: até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração.",
+        "Há sanções sem multa: advertência, publicização, bloqueio, eliminação, suspensão e proibição.",
+        "Sanção exige processo com ampla defesa."
+      ],
+      "armadilhas": [
+        "Nem todo incidente precisa ser comunicado.",
+        "A base da multa é o faturamento no Brasil, não no mundo.",
+        "Material antigo ainda diz \"Autoridade\" e \"Presidência da República\"."
+      ],
+      "links": [
+        {
+          "nome": "LGPD (Lei 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        },
+        {
+          "nome": "Site da ANPD",
+          "url": "https://www.gov.br/anpd/pt-br"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "questoes": [
+    {
+      "id": "reg-01",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Regulação e Agências Reguladoras",
+      "tema": "Agências reguladoras",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "A natureza especial da agência reguladora se caracteriza, entre outros pontos, pela ausência de tutela ou subordinação hierárquica e pela investidura a termo dos dirigentes.",
+      "gabarito": "C",
+      "explicacao": "A lei soma autonomia funcional, decisória, administrativa e financeira, além de estabilidade no mandato.",
+      "fundamento": "Lei 13.848/2019, art. 3º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "reg-02",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Regulação e Agências Reguladoras",
+      "tema": "Agências reguladoras",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "As agências reguladoras federais são empresas públicas, com regime de direito privado.",
+      "gabarito": "E",
+      "explicacao": "São autarquias de natureza especial, pessoas de direito público, com poder de editar normas e aplicar sanções.",
+      "fundamento": "Lei 13.848/2019, art. 3º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "reg-03",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Regulação e Agências Reguladoras",
+      "tema": "Agências reguladoras",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Como regra, a edição e a alteração de atos normativos de interesse geral devem ser precedidas de análise de impacto regulatório.",
+      "gabarito": "C",
+      "explicacao": "A análise estuda os efeitos possíveis antes de decidir. Há hipóteses de dispensa previstas em regulamento.",
+      "fundamento": "Lei 13.848/2019, art. 6º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "reg-04",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Regulação e Agências Reguladoras",
+      "tema": "Agências reguladoras",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "A consulta pública sobre minuta de ato normativo de agência reguladora dura, em regra, no mínimo 45 dias.",
+      "gabarito": "C",
+      "explicacao": "O prazo mínimo é de 45 dias, salvo caso excepcional de urgência e relevância, com motivação.",
+      "fundamento": "Lei 13.848/2019, art. 9º, § 2º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

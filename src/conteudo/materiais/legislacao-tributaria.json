@@ -1,0 +1,168 @@
+{
+  "materiais": [
+    {
+      "id": "impostos-federais",
+      "disciplina": "Legislação Tributária",
+      "temas": [
+        "Impostos federais",
+        "Imposto de renda",
+        "ITR",
+        "IOF"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Impostos federais",
+      "resumo": [
+        "A União tem impostos sobre importação, exportação, renda, produtos industrializados, operações financeiras, propriedade rural e, agora, o Imposto Seletivo."
+      ],
+      "pontos": [
+        "IR: geral (todas as pessoas), universal (todas as rendas) e progressivo.",
+        "IPI: seletivo, não cumulativo e fora das exportações.",
+        "II, IE, IPI e IOF podem ter alíquota mudada pelo Executivo, nos limites da lei.",
+        "ITR deve ser progressivo, e o Município pode optar por cobrar."
+      ],
+      "armadilhas": [
+        "Universalidade é da renda; generalidade é das pessoas.",
+        "IRPJ: lucro real, presumido ou arbitrado. \"Lucro bruto\" não é forma de apuração.",
+        "Fato gerador do IR é a disponibilidade, econômica ou jurídica, e não só o dinheiro em mãos."
+      ],
+      "quadro": {
+        "titulo": "Característica que mais cai",
+        "colunas": [
+          "Imposto",
+          "Guarde"
+        ],
+        "linhas": [
+          [
+            "II, IE",
+            "Mudam por ato do Executivo, sem esperar"
+          ],
+          [
+            "IR",
+            "Geral, universal e progressivo"
+          ],
+          [
+            "IPI",
+            "Seletivo e não cumulativo"
+          ],
+          [
+            "IOF",
+            "Regulatório, cobrança imediata"
+          ],
+          [
+            "ITR",
+            "Progressivo, pode ser cobrado pelo Município"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ]
+    },
+    {
+      "id": "contribuicoes-simples",
+      "disciplina": "Legislação Tributária",
+      "temas": [
+        "Contribuições",
+        "Simples Nacional"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Contribuições federais e Simples Nacional",
+      "resumo": [
+        "Contribuições têm destino definido: seguridade, intervenção no domínio econômico ou interesse de categorias.",
+        "O Simples reúne vários tributos em um só pagamento para micro e pequenas empresas."
+      ],
+      "pontos": [
+        "CSLL incide sobre o lucro e segue só os 90 dias.",
+        "Cide-Combustíveis pode ter alíquota reduzida e restabelecida por ato do Executivo.",
+        "Contribuições não incidem sobre receita de exportação, mas podem incidir na importação.",
+        "Simples é opcional e criado por lei complementar."
+      ],
+      "armadilhas": [
+        "Optar pelo Simples não elimina todas as obrigações acessórias.",
+        "Contribuição de intervenção é só da União."
+      ],
+      "links": [
+        {
+          "nome": "LC 123/2006 (Simples Nacional)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+        },
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
+    },
+    {
+      "id": "reforma-consumo",
+      "disciplina": "Legislação Tributária",
+      "temas": [
+        "Reforma tributária"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Reforma do consumo: CBS, IBS e Seletivo",
+      "resumo": [
+        "A Emenda 132/2023 troca cinco tributos por um modelo em duas partes: CBS, da União, e IBS, de Estados, DF e Municípios. O Imposto Seletivo desestimula consumo nocivo.",
+        "É assunto novo no edital da Receita e deve ser cobrado."
+      ],
+      "pontos": [
+        "CBS substitui PIS e Cofins. IBS substitui ICMS e ISS.",
+        "Os dois têm as mesmas regras gerais: base ampla, não cumulatividade e cobrança no destino.",
+        "Seletivo: uma única incidência, fora das exportações, da energia elétrica e das telecomunicações.",
+        "A transição do ICMS e do ISS termina em 2033."
+      ],
+      "armadilhas": [
+        "IBS não é federal. A competência é compartilhada entre Estados, DF e Municípios.",
+        "CBS é contribuição, e Seletivo é imposto.",
+        "A alíquota do IBS é de cada ente, mas a lei é uma só para o país."
+      ],
+      "quadro": {
+        "titulo": "Linha do tempo",
+        "colunas": [
+          "Ano",
+          "O que muda"
+        ],
+        "linhas": [
+          [
+            "2026",
+            "Teste: CBS de 0,9% e IBS de 0,1%"
+          ],
+          [
+            "2027",
+            "CBS e Seletivo em vigor; fim de PIS e Cofins; IPI a zero, com exceção ligada à Zona Franca"
+          ],
+          [
+            "2029 a 2032",
+            "ICMS e ISS caem, IBS sobe"
+          ],
+          [
+            "2033",
+            "Fim do ICMS e do ISS"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "nome": "LC 214/2025 (IBS, CBS e IS)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+        }
+      ]
+    }
+  ]
+}

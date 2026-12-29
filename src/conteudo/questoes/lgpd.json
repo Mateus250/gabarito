@@ -1,0 +1,436 @@
+{
+  "questoes": [
+    {
+      "id": "lgpd-01",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Conceitos",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "Para a LGPD, dado pessoal é a informação relacionada a pessoa natural identificada ou identificável.",
+      "gabarito": "C",
+      "explicacao": "Basta que a pessoa possa ser identificada, mesmo que por cruzamento de informações. Nome não é indispensável.",
+      "fundamento": "LGPD, art. 5º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-02",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Conceitos",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "As informações de faturamento de uma sociedade empresária são dados pessoais protegidos pela LGPD.",
+      "gabarito": "E",
+      "explicacao": "A LGPD protege pessoa natural. Dados da empresa podem ter outras proteções, como sigilo fiscal, mas não são dados pessoais.",
+      "fundamento": "LGPD, arts. 1º e 5º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-03",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Conceitos",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O número do CPF é classificado pela LGPD como dado pessoal sensível, por permitir a identificação do titular.",
+      "gabarito": "E",
+      "explicacao": "O CPF é dado pessoal, mas não sensível. A lista de sensíveis inclui origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, genética e biometria.",
+      "fundamento": "LGPD, art. 5º, II",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-04",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Conceitos",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "A impressão digital vinculada a uma pessoa natural é dado pessoal sensível.",
+      "gabarito": "C",
+      "explicacao": "É dado biométrico, que está na lista legal de dados sensíveis quando vinculado a pessoa natural.",
+      "fundamento": "LGPD, art. 5º, II",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-05",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Conceitos",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O dado anonimizado não é considerado dado pessoal, salvo se o processo de anonimização puder ser revertido com esforços razoáveis ou por meios próprios.",
+      "gabarito": "C",
+      "explicacao": "A regra tem exceção: se dá para reverter com esforço razoável, o dado volta a ser pessoal. Itens que omitem a ressalva pedem atenção.",
+      "fundamento": "LGPD, art. 12",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-06",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Agentes de tratamento",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "Compete ao operador tomar as decisões referentes ao tratamento de dados pessoais, cabendo ao controlador executá-las.",
+      "gabarito": "E",
+      "explicacao": "Está invertido. O controlador decide; o operador trata os dados em nome do controlador.",
+      "fundamento": "LGPD, art. 5º, VI e VII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-07",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Agentes de tratamento",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "São agentes de tratamento o controlador, o operador e o encarregado.",
+      "gabarito": "E",
+      "explicacao": "Só o controlador e o operador são agentes de tratamento. O encarregado é o canal de comunicação com os titulares e a ANPD.",
+      "fundamento": "LGPD, art. 5º, VIII e IX",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-08",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Agentes de tratamento",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "O empregado que trata dados pessoais sob a direção da empresa em que trabalha é, individualmente, operador para fins da LGPD.",
+      "gabarito": "E",
+      "explicacao": "Segundo a orientação da ANPD, empregados e outros subordinados fazem parte da própria organização. Operador é pessoa distinta do controlador, contratada para tratar dados em nome dele.",
+      "fundamento": "LGPD, art. 5º, VII; Guia da ANPD sobre agentes de tratamento",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-09",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Agentes de tratamento",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O operador que descumpre as instruções lícitas do controlador e causa dano ao titular pode responder solidariamente pela reparação.",
+      "gabarito": "C",
+      "explicacao": "O operador é solidário quando descumpre a lei ou não segue as instruções lícitas. Ele não é um mero executor sem responsabilidade.",
+      "fundamento": "LGPD, art. 42, § 1º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-10",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O tratamento de dados pessoais só é lícito se houver consentimento do titular.",
+      "gabarito": "E",
+      "explicacao": "O consentimento é uma das hipóteses do art. 7º. Há outras, como obrigação legal, execução de contrato, exercício de direitos, proteção da vida, legítimo interesse e proteção do crédito.",
+      "fundamento": "LGPD, art. 7º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-11",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O legítimo interesse do controlador autoriza o tratamento de dados pessoais sensíveis sem consentimento do titular.",
+      "gabarito": "E",
+      "explicacao": "O legítimo interesse está no art. 7º, para dados comuns, mas não no art. 11, que trata dos sensíveis. É uma das trocas preferidas das bancas.",
+      "fundamento": "LGPD, arts. 7º, IX, e 11",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-12",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "A proteção do crédito está entre as hipóteses legais para tratar dados pessoais comuns, mas não consta do rol específico dos dados sensíveis.",
+      "gabarito": "C",
+      "explicacao": "Proteção do crédito aparece no art. 7º e não no art. 11. No art. 11 existe uma base própria: prevenção à fraude e segurança do titular em processos de identificação e autenticação.",
+      "fundamento": "LGPD, arts. 7º, X, e 11, II, g",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-13",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O consentimento pode ser revogado a qualquer momento, por procedimento gratuito e facilitado.",
+      "gabarito": "C",
+      "explicacao": "A revogação vale para frente: os tratamentos já feitos com base no consentimento continuam válidos até o pedido de eliminação.",
+      "fundamento": "LGPD, art. 8º, § 5º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-14",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "São válidas as autorizações genéricas de tratamento de dados, desde que o titular as tenha assinado.",
+      "gabarito": "E",
+      "explicacao": "O consentimento deve ter finalidade determinada. Autorização genérica é nula, com ou sem assinatura.",
+      "fundamento": "LGPD, art. 8º, § 4º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-15",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Bases legais",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Um hospital pode tratar dados de saúde de paciente inconsciente, sem consentimento, para proteger sua vida.",
+      "gabarito": "C",
+      "explicacao": "Proteção da vida ou da incolumidade física é hipótese legal também para dados sensíveis, sem necessidade de consentimento.",
+      "fundamento": "LGPD, art. 11, II, e",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-16",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Âmbito de aplicação",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "A LGPD não se aplica ao tratamento feito por pessoa natural para fins exclusivamente particulares e não econômicos.",
+      "gabarito": "C",
+      "explicacao": "É o caso da agenda pessoal de contatos. Se houver finalidade econômica, a lei passa a valer.",
+      "fundamento": "LGPD, art. 4º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-17",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Âmbito de aplicação",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "O tratamento de dados para fins exclusivos de segurança pública submete-se integralmente às regras da LGPD.",
+      "gabarito": "E",
+      "explicacao": "Segurança pública, defesa nacional, segurança do Estado e investigação penal estão fora da aplicação comum da lei e devem ter legislação própria. Ainda assim, essa legislação deve observar os princípios gerais da LGPD.",
+      "fundamento": "LGPD, art. 4º, III e § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-18",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Princípios",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O princípio da necessidade limita o tratamento ao mínimo de dados necessário para alcançar a finalidade.",
+      "gabarito": "C",
+      "explicacao": "Coletar só o pertinente e proporcional. Pedir CPF e estado civil para liberar o wi-fi de uma loja é exemplo de violação.",
+      "fundamento": "LGPD, art. 6º, III",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-19",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Princípios",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O princípio da adequação garante aos titulares consulta facilitada e gratuita sobre a forma e a duração do tratamento.",
+      "gabarito": "E",
+      "explicacao": "Isso é livre acesso. Adequação é a compatibilidade do tratamento com as finalidades informadas ao titular. Trocar o nome do princípio é clássico em certo ou errado.",
+      "fundamento": "LGPD, art. 6º, II e IV",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-20",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Direitos do titular",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "O titular pode pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado, e a LGPD exige que essa revisão seja feita por pessoa natural.",
+      "gabarito": "E",
+      "explicacao": "O direito à revisão existe, mas o texto da lei não exige que ela seja feita por uma pessoa. A exigência constou de propostas e não ficou na redação em vigor.",
+      "fundamento": "LGPD, art. 20",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-21",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "Crianças e adolescentes",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O tratamento de dados de crianças com base em consentimento exige a autorização específica e em destaque de ambos os pais.",
+      "gabarito": "E",
+      "explicacao": "Basta um dos pais ou o responsável legal. O consentimento deve ser específico e em destaque, e o tratamento precisa atender ao melhor interesse da criança.",
+      "fundamento": "LGPD, art. 14, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-22",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "ANPD e sanções",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "A ANPD é autarquia de natureza especial, vinculada ao Ministério da Justiça e Segurança Pública.",
+      "gabarito": "C",
+      "explicacao": "É a redação da Lei 15.352/2026, que a transformou em Agência Nacional de Proteção de Dados. Material antigo fala em \"Autoridade\" e em vínculo com a Presidência da República.",
+      "fundamento": "LGPD, art. 55-A",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-23",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "ANPD e sanções",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "A multa simples prevista na LGPD pode chegar a 2% do faturamento da pessoa jurídica no Brasil no último exercício, excluídos os tributos, limitada a R$ 50 milhões por infração.",
+      "gabarito": "C",
+      "explicacao": "Guarde os dois limites: 2% do faturamento no Brasil e R$ 50 milhões por infração. Faturamento mundial é a pegadinha.",
+      "fundamento": "LGPD, art. 52, II",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "lgpd-24",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "LGPD",
+      "tema": "ANPD e sanções",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O controlador deve comunicar todo incidente de segurança ao titular, mesmo sem risco ou dano relevante.",
+      "gabarito": "E",
+      "explicacao": "A comunicação à ANPD e ao titular é devida quando o incidente puder causar risco ou dano relevante. A palavra \"todo\" torna o item errado.",
+      "fundamento": "LGPD, art. 48",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

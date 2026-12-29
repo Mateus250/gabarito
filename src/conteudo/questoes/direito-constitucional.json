@@ -1,0 +1,118 @@
+{
+  "questoes": [
+    {
+      "id": "const-01",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Direitos fundamentais",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "A proteção dos dados pessoais, inclusive nos meios digitais, é direito fundamental expresso na Constituição.",
+      "gabarito": "C",
+      "explicacao": "A Emenda 115/2022 incluiu o direito no art. 5º. Antes disso, o STF já o reconhecia a partir de outros direitos.",
+      "fundamento": "CF, art. 5º, LXXIX",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "const-02",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Direitos fundamentais",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Com ordem judicial, a polícia pode entrar em uma casa a qualquer hora do dia ou da noite.",
+      "gabarito": "E",
+      "explicacao": "Com ordem judicial, só durante o dia. À noite, sem consentimento, apenas em flagrante delito, desastre ou para prestar socorro.",
+      "fundamento": "CF, art. 5º, XI",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "const-03",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Direitos fundamentais",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "A interceptação telefônica pode ser autorizada pelo juiz para produzir prova em ação de cobrança.",
+      "gabarito": "E",
+      "explicacao": "A Constituição só admite ordem judicial de interceptação para investigação criminal ou instrução processual penal. Ação de cobrança é cível.",
+      "fundamento": "CF, art. 5º, XII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "const-04",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Direitos fundamentais",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O habeas data serve para obter informações sobre terceiros em bancos de dados públicos.",
+      "gabarito": "E",
+      "explicacao": "Ele garante o acesso a informações sobre a própria pessoa que o impetra e a retificação de dados. A ação é gratuita.",
+      "fundamento": "CF, art. 5º, LXXII e LXXVII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "const-05",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Competências",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Compete privativamente à União legislar sobre proteção e tratamento de dados pessoais.",
+      "gabarito": "C",
+      "explicacao": "A Emenda 115/2022 incluiu essa competência legislativa privativa. A União também organiza e fiscaliza a proteção de dados.",
+      "fundamento": "CF, arts. 21, XXVI, e 22, XXX",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "const-06",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd",
+        "receita"
+      ],
+      "disciplina": "Direito Constitucional",
+      "tema": "Processo legislativo",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "É vedada a edição de medida provisória sobre direito penal.",
+      "gabarito": "C",
+      "explicacao": "Direito penal, processual penal e processual civil estão entre as matérias proibidas para medida provisória, assim como as reservadas a lei complementar.",
+      "fundamento": "CF, art. 62, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

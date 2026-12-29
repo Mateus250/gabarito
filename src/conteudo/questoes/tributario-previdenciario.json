@@ -1,0 +1,604 @@
+{
+  "questoes": [
+    {
+      "id": "dtp-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Conceito de tributo",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Pela definição do CTN, uma multa de trânsito não é tributo porque",
+      "alternativas": [
+        "é cobrada por atividade vinculada.",
+        "não é paga em dinheiro.",
+        "é sanção por ato ilícito.",
+        "tem pagamento obrigatório.",
+        "não está prevista em lei."
+      ],
+      "gabarito": "C",
+      "explicacao": "Tributo é prestação pecuniária compulsória, prevista em lei e cobrada por atividade vinculada, que não constitui sanção de ato ilícito. A multa tem as outras características, mas nasce de uma infração.",
+      "fundamento": "CTN, art. 3º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Conceito de tributo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma pessoa obtém renda com atividade ilícita. Quanto ao imposto de renda,",
+      "alternativas": [
+        "só incide multa, nunca imposto.",
+        "a renda pode ser tributada, porque a ilicitude da atividade não afasta o fato gerador.",
+        "a renda só é tributada depois da condenação penal.",
+        "a tributação regulariza a atividade.",
+        "a renda não pode ser tributada, porque tributo não é sanção."
+      ],
+      "gabarito": "B",
+      "explicacao": "O fato gerador é auferir renda, e ele é analisado sem considerar a validade jurídica dos atos. Tributar não é punir nem legalizar. Tributo não ser sanção significa que a lei não pode ter o ilícito como hipótese de incidência.",
+      "fundamento": "CTN, art. 118",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Conceito de tributo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Segundo o CTN, a natureza jurídica específica do tributo é determinada",
+      "alternativas": [
+        "pela forma de pagamento.",
+        "pela destinação da arrecadação.",
+        "pelo nome dado pela lei.",
+        "pelo fato gerador da obrigação.",
+        "pelo ente que arrecada."
+      ],
+      "gabarito": "D",
+      "explicacao": "O CTN diz que são irrelevantes a denominação e a destinação legal da receita. Atenção: para empréstimos compulsórios e contribuições, a destinação passou a ter peso constitucional.",
+      "fundamento": "CTN, art. 4º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Espécies tributárias",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um Município pode cobrar taxa pela",
+      "alternativas": [
+        "segurança pública prestada a todos.",
+        "valorização de imóvel causada por obra pública.",
+        "coleta domiciliar de lixo, serviço específico e divisível.",
+        "iluminação das ruas, serviço geral e indivisível.",
+        "simples propriedade de imóvel urbano."
+      ],
+      "gabarito": "C",
+      "explicacao": "Taxa exige poder de polícia ou serviço específico e divisível. Coleta domiciliar permite identificar o usuário. Iluminação pública não pode ser custeada por taxa. Valorização por obra pede contribuição de melhoria; propriedade, IPTU.",
+      "fundamento": "CF, art. 145, II; Súmulas Vinculantes 19 e 41",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Espécies tributárias",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Na contribuição de melhoria, os limites total e individual são, respectivamente,",
+      "alternativas": [
+        "a despesa orçada e o valor do IPTU.",
+        "a despesa realizada com a obra e a valorização de cada imóvel.",
+        "a arrecadação prevista e a renda do proprietário.",
+        "a valorização total e a despesa por morador.",
+        "o valor venal dos imóveis e a despesa da obra."
+      ],
+      "gabarito": "B",
+      "explicacao": "O ente não pode arrecadar mais do que gastou, e ninguém paga mais do que seu imóvel valorizou. Sem valorização, não há contribuição de melhoria.",
+      "fundamento": "CTN, art. 81",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Espécies tributárias",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Empréstimos compulsórios podem ser instituídos",
+      "alternativas": [
+        "pelos Municípios, para investimento urgente.",
+        "pela União, por lei ordinária, para cobrir déficit.",
+        "pelos Estados, em caso de calamidade regional.",
+        "por medida provisória, em caso de guerra.",
+        "pela União, por lei complementar, com receita vinculada à despesa que os justificou."
+      ],
+      "gabarito": "E",
+      "explicacao": "Só a União, só por lei complementar e só para calamidade, guerra externa ou investimento urgente e relevante. O que é matéria de lei complementar não pode vir por medida provisória.",
+      "fundamento": "CF, arts. 62, § 1º, III, e 148",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Competência tributária",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A União quer criar um imposto que não está na lista da Constituição. Isso é",
+      "alternativas": [
+        "proibido em qualquer caso.",
+        "possível também para Estados e Municípios.",
+        "possível só por emenda constitucional.",
+        "possível por lei complementar, se for não cumulativo e tiver fato gerador e base próprios.",
+        "possível por lei ordinária, sem condições."
+      ],
+      "gabarito": "D",
+      "explicacao": "É a competência residual, exclusiva da União. Exige lei complementar, não cumulatividade e fato gerador ou base diferentes dos impostos já previstos.",
+      "fundamento": "CF, art. 154, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Competência tributária",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Sobre a competência tributária, é correto afirmar que",
+      "alternativas": [
+        "pertence ao ente que recebe a arrecadação.",
+        "ela é indelegável, mas as funções de arrecadar e fiscalizar podem ser atribuídas a outra pessoa de direito público.",
+        "pode ser transferida por convênio entre entes.",
+        "se um ente não a exerce, outro pode assumi-la.",
+        "inclui a obrigação de criar todos os tributos previstos."
+      ],
+      "gabarito": "B",
+      "explicacao": "Competência é o poder de criar o tributo por lei, e não se transfere. O não exercício também não passa o poder a outro ente. O que se delega é a capacidade de cobrar e fiscalizar.",
+      "fundamento": "CTN, arts. 7º e 8º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Princípios e limitações",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um Município atualiza, por decreto, a base de cálculo do IPTU pelo índice oficial de inflação, sem ganho acima dele. A medida",
+      "alternativas": [
+        "é válida, porque atualização monetária não é aumento de tributo.",
+        "é inválida, porque IPTU só muda por lei complementar.",
+        "é inválida, porque toda mudança exige lei.",
+        "é válida só no ano seguinte.",
+        "só vale depois de 90 dias."
+      ],
+      "gabarito": "A",
+      "explicacao": "Atualizar pelo índice oficial não é majorar. Acima do índice, aí sim seria aumento, e precisaria de lei.",
+      "fundamento": "CTN, art. 97, § 2º; Súmula 160 do STJ",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Princípios e limitações",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma lei estadual que aumenta o ICMS é publicada em 20 de novembro. Sem regra especial, ela só pode ser aplicada",
+      "alternativas": [
+        "em 1º de janeiro do segundo ano seguinte.",
+        "em fevereiro do ano seguinte, depois de completar 90 dias.",
+        "na data da publicação.",
+        "em 1º de janeiro do ano seguinte.",
+        "em 20 de dezembro do mesmo ano."
+      ],
+      "gabarito": "B",
+      "explicacao": "O ICMS segue as duas anterioridades: ano seguinte e 90 dias, valendo a que terminar por último. De 20 de novembro, os 90 dias terminam em fevereiro.",
+      "fundamento": "CF, art. 150, III, b e c",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Princípios e limitações",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A imunidade recíproca impede que um Município cobre da União",
+      "alternativas": [
+        "IPTU sobre prédio usado por órgão federal.",
+        "taxa de coleta de lixo do prédio federal.",
+        "tarifa de água consumida no prédio.",
+        "contribuição de melhoria pela valorização do prédio.",
+        "multa por infração a norma municipal."
+      ],
+      "gabarito": "A",
+      "explicacao": "A imunidade recíproca vale só para impostos sobre patrimônio, renda e serviços. Taxas, contribuição de melhoria, multas e tarifas não estão protegidas.",
+      "fundamento": "CF, art. 150, VI, a",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Princípios e limitações",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma lei nova reduz a multa por atraso na entrega de declaração. Ela se aplica a uma infração antiga",
+      "alternativas": [
+        "só se o contribuinte entrar com ação judicial.",
+        "só se a lei disser expressamente que retroage.",
+        "mesmo que a multa já tenha sido paga e o caso encerrado.",
+        "em nenhuma hipótese, porque a lei não retroage.",
+        "se o ato ainda não foi definitivamente julgado."
+      ],
+      "gabarito": "E",
+      "explicacao": "A lei tributária que traz penalidade menos severa retroage para atos não definitivamente julgados. Vale para multas, não para o tributo em si.",
+      "fundamento": "CTN, art. 106, II, c",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Obrigação e responsabilidade",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Entregar uma declaração à Receita é obrigação",
+      "alternativas": [
+        "principal, porque pode gerar multa.",
+        "principal, porque está prevista em lei.",
+        "acessória, e o descumprimento gera obrigação principal quanto à multa.",
+        "acessória, e seu descumprimento não tem consequência.",
+        "acessória, e só existe se houver tributo a pagar."
+      ],
+      "gabarito": "C",
+      "explicacao": "Principal é pagar tributo ou penalidade. Fazer, não fazer ou tolerar é acessória. Ela existe mesmo sem tributo devido, como no caso de quem é isento.",
+      "fundamento": "CTN, art. 113",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Obrigação e responsabilidade",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa declara o tributo, mas não paga por falta de caixa. Não há fraude nem infração à lei. O sócio-gerente",
+      "alternativas": [
+        "não responde pessoalmente só por causa do não pagamento.",
+        "responde só depois de condenação penal.",
+        "responde se tiver a maior parte das quotas.",
+        "responde sempre, por ser administrador.",
+        "responde pela metade da dívida."
+      ],
+      "gabarito": "A",
+      "explicacao": "A responsabilidade do art. 135 pede excesso de poderes ou infração à lei, ao contrato ou ao estatuto. O simples não pagamento não basta, segundo o STJ. Ser sócio majoritário também não.",
+      "fundamento": "CTN, art. 135, III; Súmula 430 do STJ",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-15",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Constituir o crédito tributário pelo lançamento compete",
+      "alternativas": [
+        "ao juiz da execução fiscal.",
+        "ao contribuinte, em qualquer modalidade.",
+        "privativamente à autoridade administrativa.",
+        "ao Tribunal de Contas.",
+        "ao cartório de protesto."
+      ],
+      "gabarito": "C",
+      "explicacao": "O CTN atribui o lançamento privativamente à autoridade administrativa, em atividade vinculada e obrigatória. O contribuinte pode prestar informações ou antecipar o pagamento, mas isso não muda a regra do Código.",
+      "fundamento": "CTN, art. 142",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-16",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "O lançamento é feito em 2026 sobre fato gerador de 2024. Entre as datas, a alíquota subiu. Aplica-se a alíquota",
+      "alternativas": [
+        "de 2024, vigente na data do fato gerador.",
+        "média dos dois anos.",
+        "mais baixa, em favor do contribuinte.",
+        "mais alta, em favor do Fisco.",
+        "de 2026, vigente na data do lançamento."
+      ],
+      "gabarito": "A",
+      "explicacao": "O lançamento se reporta à data do fato gerador e segue a lei daquela época, mesmo que ela tenha sido mudada ou revogada depois.",
+      "fundamento": "CTN, art. 144",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-17",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Um tributo lançado de ofício teve fato gerador em março de 2021 e já podia ser lançado naquele ano. Pela regra geral, o último dia para o Fisco lançar foi",
+      "alternativas": [
+        "31 de dezembro de 2025.",
+        "31 de dezembro de 2027.",
+        "31 de dezembro de 2026.",
+        "31 de março de 2027.",
+        "31 de março de 2026."
+      ],
+      "gabarito": "C",
+      "explicacao": "O prazo de 5 anos começa em 1º de janeiro do ano seguinte ao que o lançamento podia ser feito: 1º/01/2022. Termina em 31/12/2026. Contar da data do fato gerador é a regra do lançamento por homologação com pagamento.",
+      "fundamento": "CTN, art. 173, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-18",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Assinale a hipótese de suspensão da exigibilidade do crédito tributário.",
+      "alternativas": [
+        "Parcelamento",
+        "Prescrição",
+        "Compensação",
+        "Anistia",
+        "Remissão"
+      ],
+      "gabarito": "A",
+      "explicacao": "Parcelamento suspende. Remissão, compensação e prescrição extinguem. Anistia exclui, junto com a isenção. A banca costuma misturar os três grupos.",
+      "fundamento": "CTN, arts. 151, 156 e 175",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-19",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Excluem o crédito tributário",
+      "alternativas": [
+        "a anistia e a prescrição.",
+        "a isenção e a remissão.",
+        "a moratória e a isenção.",
+        "a isenção e a anistia.",
+        "a compensação e a transação."
+      ],
+      "gabarito": "D",
+      "explicacao": "São só duas as hipóteses de exclusão. Isenção dispensa o tributo; anistia perdoa a infração. Remissão perdoa o crédito já constituído e extingue. Moratória suspende.",
+      "fundamento": "CTN, art. 175",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-20",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Crédito tributário",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Depois da Lei Complementar 236/2026, a instituição da arbitragem especial tributária e aduaneira, nos termos da lei específica,",
+      "alternativas": [
+        "não produz efeito sobre o crédito.",
+        "exclui o crédito tributário.",
+        "suspende a exigibilidade do crédito tributário.",
+        "extingue de imediato o crédito tributário.",
+        "torna o crédito definitivamente devido."
+      ],
+      "gabarito": "C",
+      "explicacao": "A instituição da arbitragem entrou na lista de suspensão (art. 151). O que extingue é a sentença arbitral favorável ao contribuinte, transitada em julgado (art. 156). É novidade de 2026: boa candidata a questão.",
+      "fundamento": "CTN, arts. 151, VII, e 156, XII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-21",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Previdenciário",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A seguridade social reúne ações nas áreas de",
+      "alternativas": [
+        "saúde, educação e previdência.",
+        "assistência social, educação e cultura.",
+        "saúde, segurança pública e assistência social.",
+        "previdência, trabalho e moradia.",
+        "saúde, previdência e assistência social."
+      ],
+      "gabarito": "E",
+      "explicacao": "São três áreas. Só a previdência exige contribuição do beneficiário. Saúde é direito de todos, e a assistência é para quem precisar, sem contribuição.",
+      "fundamento": "CF, arts. 194, 196, 201 e 203",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-22",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Previdenciário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma estudante de 20 anos, sem renda própria e sem vínculo de trabalho, quer contribuir para o INSS. Ela pode se filiar como segurada",
+      "alternativas": [
+        "facultativa.",
+        "empregada.",
+        "especial.",
+        "contribuinte individual.",
+        "avulsa."
+      ],
+      "gabarito": "A",
+      "explicacao": "Quem não exerce atividade remunerada que obrigue a filiação pode contribuir como facultativo. Contribuinte individual trabalha por conta própria. Segurado especial é o pequeno produtor rural e o pescador artesanal.",
+      "fundamento": "Lei 8.212/1991, art. 14",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-23",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Previdenciário",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Em regra, a contribuição da empresa sobre a remuneração de seus empregados, destinada à seguridade social, é de",
+      "alternativas": [
+        "20%, limitada ao teto do INSS.",
+        "11% do salário de contribuição.",
+        "8% do total das remunerações.",
+        "1% da receita bruta, em todos os casos.",
+        "20% do total das remunerações, sem limite de teto."
+      ],
+      "gabarito": "E",
+      "explicacao": "A cota patronal incide sobre o total pago, sem teto. O teto vale para a contribuição do segurado. 8% é a alíquota do FGTS, que não é contribuição previdenciária.",
+      "fundamento": "Lei 8.212/1991, art. 22, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dtp-24",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Direito Tributário e Previdenciário",
+      "tema": "Previdenciário",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Assinale a verba que não integra o salário de contribuição.",
+      "alternativas": [
+        "Gorjetas",
+        "Férias indenizadas e o respectivo adicional constitucional",
+        "Horas extras",
+        "Salário mensal",
+        "Comissões"
+      ],
+      "gabarito": "B",
+      "explicacao": "Verba indenizatória repara um direito não usufruído e está excluída por lei. Salário, horas extras, comissões e gorjetas remuneram o trabalho e integram a base.",
+      "fundamento": "Lei 8.212/1991, art. 28, § 9º, d",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

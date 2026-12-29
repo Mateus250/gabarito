@@ -1,0 +1,64 @@
+{
+  "materiais": [
+    {
+      "id": "portugues-essencial",
+      "disciplina": "Português",
+      "temas": [
+        "Crase",
+        "Concordância",
+        "Pontuação",
+        "Conectivos",
+        "Regência"
+      ],
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "titulo": "Português: o que mais derruba",
+      "resumo": [
+        "Cinco pontos concentram boa parte dos erros: crase, concordância, vírgula, regência e sentido dos conectivos."
+      ],
+      "pontos": [
+        "Crase: preposição \"a\" + artigo \"a\". Troque por palavra masculina: se virar \"ao\", há crase.",
+        "\"Haver\" (existir) e \"fazer\" (tempo) ficam no singular.",
+        "Expressão intercalada pede duas vírgulas.",
+        "A preposição do verbo acompanha o \"que\": o cargo a que aspiro."
+      ],
+      "armadilhas": [
+        "Sem crase antes de verbo, pronome pessoal e palavra masculina.",
+        "Nunca separe sujeito e verbo com vírgula.",
+        "\"Precisa-se de corretores\" fica no singular; \"vendem-se casas\" vai para o plural."
+      ],
+      "quadro": {
+        "titulo": "Conectivos",
+        "colunas": [
+          "Sentido",
+          "Exemplos"
+        ],
+        "linhas": [
+          [
+            "Concessão",
+            "embora, ainda que, apesar de"
+          ],
+          [
+            "Causa",
+            "porque, já que, visto que"
+          ],
+          [
+            "Conclusão",
+            "portanto, logo, por isso"
+          ],
+          [
+            "Condição",
+            "se, caso, desde que"
+          ],
+          [
+            "Oposição",
+            "mas, porém, no entanto"
+          ]
+        ]
+      }
+    }
+  ]
+}

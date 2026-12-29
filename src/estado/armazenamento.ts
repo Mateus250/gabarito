@@ -1,3 +1,4 @@
+import { problemasDaQuestao } from '../conteudo/validar';
 import { CONCURSOS } from '../dados/concursos';
 import { ehDataValida } from '../logica/datas';
 import type { Estado } from './tipos';
@@ -17,6 +18,11 @@ export function estadoInicial(): Estado {
     prazosResolvidos: {},
     cronometro: null,
     ultimoBackup: null,
+    respostas: [],
+    treino: null,
+    materiaisLidos: {},
+    questoesImportadas: [],
+    provas: {},
   };
 }
 
@@ -47,7 +53,18 @@ const REGRAS = {
     x.acertos.every((a) => ehObjeto(a) && ehTexto(a.disciplina) && ehNumero(a.acertos)),
   discursivas: (x: unknown) =>
     temBase(x) && ehDataValida(x.data) && ehTexto(x.tema) && ehNumero(x.nota) && ehTexto(x.obs),
+  respostas: (x: unknown) =>
+    ehObjeto(x) && ehTexto(x.questao) && ehDataValida(x.data) && ehTexto(x.em) && ehTexto(x.marcada) &&
+    typeof x.certa === 'boolean' && ehNumero(x.segundos) && ehTexto(x.modo),
+  questoesImportadas: (x: unknown) => problemasDaQuestao(x).length === 0,
 };
+
+function ehTreino(x: unknown): boolean {
+  return ehObjeto(x) && ehTexto(x.id) && ehTexto(x.titulo) && ehDataValida(x.data) && Array.isArray(x.questoes) &&
+    x.questoes.length > 0 && x.questoes.every(ehTexto) && ehNumero(x.pos) && x.pos < x.questoes.length &&
+    ehNumero(x.ms) && ehObjeto(x.tempos) && ehObjeto(x.itens) &&
+    Object.values(x.itens).every((i) => ehObjeto(i) && ehTexto(i.marcada)) && ehTexto(x.voltar);
+}
 
 /**
  * Confere os dados antes de usar. Lança erro se algum registro estiver fora do formato:
@@ -61,7 +78,7 @@ export function conferir(dados: unknown): Estado {
     if (!Array.isArray(lista) || !lista.every(valida)) throw new Error(`campo inválido: ${campo}`);
     base[campo] = lista;
   }
-  for (const campo of ['feitos', 'edicoesDia', 'edicoesFase', 'prazosResolvidos']) {
+  for (const campo of ['feitos', 'edicoesDia', 'edicoesFase', 'prazosResolvidos', 'materiaisLidos', 'provas']) {
     const mapa = dados[campo] ?? {};
     if (!ehObjeto(mapa)) throw new Error(`campo inválido: ${campo}`);
     base[campo] = mapa;
@@ -76,6 +93,8 @@ export function conferir(dados: unknown): Estado {
       ehNumero(c.planejado) && ehNumero(c.acumulado) && (c.desde === null || ehNumero(c.desde))) {
     base.cronometro = c;
   }
+  if (!Object.values(base.provas as Objeto).every((p) => ehObjeto(p) && ehObjeto(p.marcadas))) throw new Error('campo inválido: provas');
+  if (ehTreino(dados.treino)) base.treino = dados.treino;
   base.ultimoBackup = ehTexto(dados.ultimoBackup) ? dados.ultimoBackup : null;
   return base as unknown as Estado;
 }

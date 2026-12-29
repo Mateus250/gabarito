@@ -9,7 +9,7 @@ import { Marcador, Nome, Quadrado } from './basicos';
 import { Icone } from './icones';
 
 /** Segunda a sexta. No computador são 5 colunas; no celular, uma lista por dia. */
-export function GradeSemana({ segunda, aoEditar }: { segunda: string; aoEditar: (b: Bloco) => void }) {
+export function GradeSemana({ segunda, aoAbrir, verbo }: { segunda: string; aoAbrir: (b: Bloco) => void; verbo: 'Editar' | 'Abrir' }) {
   const { estado, mudar, hoje } = useApp();
   const fimDeSemana = [5, 6].map((n) => somarDias(segunda, n));
 
@@ -35,7 +35,7 @@ export function GradeSemana({ segunda, aoEditar }: { segunda: string; aoEditar: 
                   const real = somaMinutos(sessoesDoBloco(estado, b.chave));
                   return (
                     <li key={b.chave} className={`bloco-grade c-${b.concurso} ${b.periodo} ${ok ? 'ok' : ''}`} data-min={b.minutos >= 120 ? 'longo' : undefined}>
-                      <button type="button" className="bloco-abrir" onClick={() => aoEditar(b)} aria-label={`Editar ${b.disciplina}, ${nomeDoDia(d)}, ${PERIODOS[b.periodo]}`}>
+                      <button type="button" className="bloco-abrir" onClick={() => aoAbrir(b)} aria-label={`${verbo} ${b.disciplina}, ${nomeDoDia(d)}, ${PERIODOS[b.periodo]}`}>
                         <span className="bloco-meta">
                           <Quadrado id={b.concurso} /> {PERIODOS[b.periodo]}, {horas(ok && real ? real : b.minutos)}
                         </span>

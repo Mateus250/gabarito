@@ -1,0 +1,278 @@
+{
+  "materiais": [
+    {
+      "id": "tributo-especies",
+      "disciplina": "Direito Tributário e Previdenciário",
+      "temas": [
+        "Conceito de tributo",
+        "Espécies tributárias"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Tributo: conceito e espécies",
+      "resumo": [
+        "Tributo é prestação em dinheiro, obrigatória, criada por lei, cobrada por atividade vinculada e que não é punição.",
+        "O STF trabalha com cinco espécies: impostos, taxas, contribuições de melhoria, empréstimos compulsórios e contribuições especiais."
+      ],
+      "pontos": [
+        "Imposto não depende de atividade estatal ligada ao contribuinte.",
+        "Taxa: poder de polícia ou serviço específico e divisível, usado ou posto à disposição.",
+        "Contribuição de melhoria exige valorização do imóvel por obra pública.",
+        "Empréstimo compulsório: só União, só lei complementar."
+      ],
+      "armadilhas": [
+        "Multa não é tributo, mas segue as regras de cobrança do crédito tributário.",
+        "Renda de atividade ilícita pode ser tributada.",
+        "Iluminação pública não pode ser cobrada por taxa: existe contribuição própria.",
+        "Taxa não pode ter base de cálculo própria de imposto."
+      ],
+      "quadro": {
+        "titulo": "Espécies",
+        "colunas": [
+          "Espécie",
+          "O que gera a cobrança"
+        ],
+        "linhas": [
+          [
+            "Imposto",
+            "Fato do contribuinte, sem contrapartida"
+          ],
+          [
+            "Taxa",
+            "Polícia ou serviço específico e divisível"
+          ],
+          [
+            "Contribuição de melhoria",
+            "Obra pública que valoriza imóvel"
+          ],
+          [
+            "Empréstimo compulsório",
+            "Calamidade, guerra ou investimento urgente"
+          ],
+          [
+            "Contribuições especiais",
+            "Destinação prevista na Constituição"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        },
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
+    },
+    {
+      "id": "competencia-principios",
+      "disciplina": "Direito Tributário e Previdenciário",
+      "temas": [
+        "Competência tributária",
+        "Princípios e limitações"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Competência e princípios tributários",
+      "resumo": [
+        "Competência é o poder de criar tributo, dado pela Constituição a cada ente. Os princípios são os limites desse poder."
+      ],
+      "pontos": [
+        "Competência não se transfere. Arrecadar e fiscalizar, sim.",
+        "Legalidade: criar e aumentar tributo pede lei.",
+        "Anterioridade: regra é esperar o ano seguinte e também 90 dias, o que terminar por último.",
+        "Lei que reduz multa retroage para casos ainda não julgados em definitivo.",
+        "Imunidade recíproca protege só de impostos."
+      ],
+      "armadilhas": [
+        "IR: respeita o ano seguinte, mas não os 90 dias. IPI: respeita os 90 dias, mas não o ano seguinte.",
+        "Atualizar a base pela inflação oficial não é aumento.",
+        "Competência não exercida não passa para outro ente."
+      ],
+      "quadro": {
+        "titulo": "Exceções à anterioridade",
+        "colunas": [
+          "Tributo",
+          "Ano seguinte",
+          "90 dias"
+        ],
+        "linhas": [
+          [
+            "Regra geral",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "II, IE, IOF",
+            "Não",
+            "Não"
+          ],
+          [
+            "IPI",
+            "Não",
+            "Sim"
+          ],
+          [
+            "IR",
+            "Sim",
+            "Não"
+          ],
+          [
+            "Contribuições da seguridade",
+            "Não",
+            "Sim"
+          ],
+          [
+            "Base do IPTU e do IPVA",
+            "Sim",
+            "Não"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Lei que aumenta o ITR é publicada em 1º de novembro. Quando vale?",
+          "passos": [
+            "Ano seguinte: 1º de janeiro.",
+            "90 dias: 30 de janeiro.",
+            "Vale o que terminar por último."
+          ],
+          "resposta": "A partir de 30 de janeiro."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ]
+    },
+    {
+      "id": "obrigacao-credito",
+      "disciplina": "Direito Tributário e Previdenciário",
+      "temas": [
+        "Obrigação e responsabilidade",
+        "Crédito tributário"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Obrigação, lançamento e crédito",
+      "resumo": [
+        "O fato gerador faz nascer a obrigação. O lançamento a transforma em crédito, que pode ser cobrado.",
+        "O CTN mudou bastante em setembro de 2026, com a Lei Complementar 236. Prefira o texto do Planalto a materiais antigos."
+      ],
+      "pontos": [
+        "Principal: pagar tributo ou multa. Acessória: fazer, não fazer ou tolerar.",
+        "Lançamento segue a lei da data do fato gerador.",
+        "Decadência é o prazo para lançar; prescrição, para cobrar. As duas são de 5 anos.",
+        "Exclusão só tem dois casos: isenção e anistia.",
+        "Novidade: a instituição da arbitragem tributária suspende a exigibilidade."
+      ],
+      "armadilhas": [
+        "Moratória e parcelamento suspendem. Remissão e compensação extinguem.",
+        "Não pagar por falta de caixa, sozinho, não torna o sócio responsável.",
+        "Isento também pode ter de entregar declaração.",
+        "A LC 236/2026 criou limites para multas (art. 113-A) e mudou o texto da denúncia espontânea (art. 138): leia direto no CTN."
+      ],
+      "quadro": {
+        "titulo": "O que acontece com o crédito",
+        "colunas": [
+          "Suspende",
+          "Extingue",
+          "Exclui"
+        ],
+        "linhas": [
+          [
+            "Moratória",
+            "Pagamento",
+            "Isenção"
+          ],
+          [
+            "Depósito integral",
+            "Compensação",
+            "Anistia"
+          ],
+          [
+            "Recurso administrativo",
+            "Remissão",
+            ""
+          ],
+          [
+            "Liminar",
+            "Prescrição e decadência",
+            ""
+          ],
+          [
+            "Parcelamento",
+            "Dação em imóveis",
+            ""
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Tributo de ofício com fato gerador em junho de 2022. Até quando o Fisco pode lançar?",
+          "passos": [
+            "Podia lançar em 2022, então o prazo começa em 1º/01/2023.",
+            "Soma 5 anos."
+          ],
+          "resposta": "Até 31/12/2027."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Código Tributário Nacional",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ]
+    },
+    {
+      "id": "previdenciario-basico",
+      "disciplina": "Direito Tributário e Previdenciário",
+      "temas": [
+        "Previdenciário"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Previdenciário: o básico",
+      "resumo": [
+        "Seguridade social reúne saúde, previdência e assistência. Só a previdência depende de contribuição do beneficiário."
+      ],
+      "pontos": [
+        "Segurados obrigatórios: empregado, doméstico, contribuinte individual, avulso e especial.",
+        "Facultativo é quem não exerce atividade que obrigue a filiação e escolhe contribuir.",
+        "A empresa paga, em regra, 20% sobre a remuneração dos empregados, sem teto.",
+        "Contribuição da seguridade espera só 90 dias."
+      ],
+      "armadilhas": [
+        "O teto vale para o segurado, não para a cota da empresa.",
+        "Verba indenizatória não integra o salário de contribuição.",
+        "FGTS não é contribuição previdenciária."
+      ],
+      "links": [
+        {
+          "nome": "Lei 8.212/1991 (custeio)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "nome": "Lei 8.213/1991 (benefícios)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+        },
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
+    }
+  ]
+}

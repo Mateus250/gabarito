@@ -1,3 +1,5 @@
+import type { Questao } from '../conteudo/tipos';
+
 export type ConcursoId = 'receita' | 'bacen' | 'anpd' | 'geral';
 export type Periodo = 'manha' | 'tarde' | 'noite' | 'bonus';
 
@@ -22,7 +24,8 @@ export interface Bloco extends BlocoModelo {
 
 export type EdicaoBloco = Omit<BlocoModelo, 'id'>;
 
-export type OrigemSessao = 'cronometro' | 'marcado' | 'manual';
+/** 'treino' é o registro automático das questões respondidas no app. */
+export type OrigemSessao = 'cronometro' | 'marcado' | 'manual' | 'treino';
 
 export interface Sessao {
   id: string;
@@ -69,6 +72,57 @@ export interface Erro {
   revisoes: Revisao[];
   /** Quantas vezes errou de novo e o ciclo recomeçou. */
   reinicios: number;
+  /** Questão do banco que gerou o erro, quando veio do treino. */
+  questao?: string;
+}
+
+export type Confianca = 'sei' | 'duvida' | 'chute';
+export type ModoTreino = 'dia' | 'aquecimento' | 'rapido' | 'bloco' | 'livre' | 'revisao' | 'simulado';
+
+/** Uma questão respondida. A lista está em ordem: a última vale como situação atual. */
+export interface Resposta {
+  questao: string;
+  data: string;
+  em: string;
+  marcada: string;
+  certa: boolean;
+  confianca: Confianca | null;
+  segundos: number;
+  modo: ModoTreino;
+  bloco: string | null;
+}
+
+export interface ItemTreino {
+  /** Letra marcada; vazio quando deixou em branco de propósito. */
+  marcada: string;
+  confianca: Confianca | null;
+}
+
+/** Bateria em andamento ou a última concluída. Fica salva para continuar depois de fechar o app. */
+export interface Treino {
+  id: string;
+  modo: ModoTreino;
+  titulo: string;
+  concurso: ConcursoId | null;
+  bloco: string | null;
+  data: string;
+  questoes: string[];
+  pos: number;
+  itens: Record<string, ItemTreino>;
+  /** Milissegundos em cada questão, até responder. */
+  tempos: Record<string, number>;
+  /** Milissegundos da bateria, contando a leitura das explicações. */
+  ms: number;
+  gabaritoNoFim: boolean;
+  concluido: boolean;
+  /** Endereço para onde voltar no fim. */
+  voltar: string;
+}
+
+export interface ProvaMarcada {
+  /** Número da questão -> letra. */
+  marcadas: Record<string, string>;
+  corrigidaEm: string | null;
 }
 
 export interface AcertoSimulado {
@@ -112,4 +166,10 @@ export interface Estado {
   prazosResolvidos: Record<string, true>;
   cronometro: Cronometro | null;
   ultimoBackup: string | null;
+  respostas: Resposta[];
+  treino: Treino | null;
+  /** Material estudado: id -> data. */
+  materiaisLidos: Record<string, string>;
+  questoesImportadas: Questao[];
+  provas: Record<string, ProvaMarcada>;
 }

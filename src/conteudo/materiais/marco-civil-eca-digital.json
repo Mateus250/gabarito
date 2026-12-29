@@ -1,0 +1,40 @@
+{
+  "materiais": [
+    {
+      "id": "marco-civil-eca-digital",
+      "disciplina": "Marco Civil/ECA Digital",
+      "temas": [
+        "Marco Civil",
+        "ECA Digital"
+      ],
+      "concursos": [
+        "anpd"
+      ],
+      "titulo": "Marco Civil e ECA Digital",
+      "resumo": [
+        "O Marco Civil define direitos e deveres no uso da internet no Brasil. O ECA Digital, em vigor desde março de 2026, protege crianças e adolescentes em produtos e serviços de tecnologia."
+      ],
+      "pontos": [
+        "Registro de conexão: 1 ano. Registro de acesso a aplicações: 6 meses.",
+        "Neutralidade: tratar os pacotes sem distinção.",
+        "ECA Digital vale para serviço direcionado ou de acesso provável por crianças e adolescentes.",
+        "Contas de até 16 anos ficam vinculadas a um responsável. Caixas de recompensa são vedadas."
+      ],
+      "armadilhas": [
+        "O STF mudou a leitura do art. 19 do Marco Civil em 2025: ordem judicial não é mais exigida em todos os casos.",
+        "Autodeclaração de idade não basta para conteúdo impróprio.",
+        "Dado de verificação de idade não pode virar publicidade."
+      ],
+      "links": [
+        {
+          "nome": "Marco Civil (Lei 12.965/2014)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+        },
+        {
+          "nome": "ECA Digital (Lei 15.211/2025)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm"
+        }
+      ]
+    }
+  ]
+}

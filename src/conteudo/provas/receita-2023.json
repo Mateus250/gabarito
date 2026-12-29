@@ -1,0 +1,92 @@
+{
+  "provas": [
+    {
+      "id": "rfb-2023-manha",
+      "turno": "Manhã",
+      "caderno": "Tipo 1, Branca",
+      "concurso": "receita",
+      "cargo": "Analista-Tributário da Receita Federal",
+      "ano": 2023,
+      "edital": "Edital 1/2022",
+      "banca": "FGV",
+      "aplicacao": "2023-03-19",
+      "gabaritoPdf": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-rfb_analista-_0.pdf",
+      "provaPdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns102-analista-tributario-da-receita-federal-do-brasil-atrfbcns102-tipo-1.pdf",
+      "gabarito": "CEBDDDDACACBAAEADBECECADBCDABCBCBABAACABBEEDEDCAEBACBEEBEBBC*DADCDCBAD",
+      "disciplinas": [
+        {
+          "nome": "Português",
+          "de": 1,
+          "ate": 15
+        },
+        {
+          "nome": "Inglês",
+          "de": 16,
+          "ate": 25
+        },
+        {
+          "nome": "RLM/Estatística",
+          "de": 26,
+          "ate": 35
+        },
+        {
+          "nome": "Contabilidade Geral",
+          "de": 36,
+          "ate": 45
+        },
+        {
+          "nome": "Administração e Finanças Públicas",
+          "de": 46,
+          "ate": 55
+        },
+        {
+          "nome": "Fluência em Dados",
+          "de": 56,
+          "ate": 70
+        }
+      ]
+    },
+    {
+      "id": "rfb-2023-tarde",
+      "turno": "Tarde",
+      "caderno": "Tipo 1, Branca",
+      "concurso": "receita",
+      "cargo": "Analista-Tributário da Receita Federal",
+      "ano": 2023,
+      "edital": "Edital 1/2022",
+      "banca": "FGV",
+      "aplicacao": "2023-03-19",
+      "gabaritoPdf": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-rfb_analista-_0.pdf",
+      "provaPdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns202-analista-tributario-da-receita-federal-do-brasil-atrfbcns202-tipo-1.pdf",
+      "gabarito": "DACEEDBBAAEEDDDCABBECACDDEBAEDCBCDEAEBAECBEDAECBEBDBCDAABDACC*EDBACE*A",
+      "aviso": "A legislação mudou desde 2023. Em Tributário e Aduaneira, confira a lei atual antes de decorar uma resposta.",
+      "disciplinas": [
+        {
+          "nome": "Direito Constitucional",
+          "de": 1,
+          "ate": 14
+        },
+        {
+          "nome": "Direito Administrativo",
+          "de": 15,
+          "ate": 26
+        },
+        {
+          "nome": "Direito Tributário e Previdenciário",
+          "de": 27,
+          "ate": 42
+        },
+        {
+          "nome": "Legislação Tributária",
+          "de": 43,
+          "ate": 56
+        },
+        {
+          "nome": "Legislação Aduaneira",
+          "de": 57,
+          "ate": 70
+        }
+      ]
+    }
+  ]
+}

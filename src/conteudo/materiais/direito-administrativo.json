@@ -1,0 +1,165 @@
+{
+  "materiais": [
+    {
+      "id": "ato-administrativo",
+      "disciplina": "Direito Administrativo",
+      "temas": [
+        "Ato administrativo",
+        "Poderes administrativos"
+      ],
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "titulo": "Ato e poderes administrativos",
+      "resumo": [
+        "Ato administrativo tem cinco elementos: competência, finalidade, forma, motivo e objeto. Se um falha, o ato pode ser anulado ou, em alguns casos, corrigido."
+      ],
+      "pontos": [
+        "Anulação: ato ilegal, em regra retroage. Revogação: ato válido, vale para frente.",
+        "Convalidam-se vícios de competência não exclusiva e de forma não essencial.",
+        "Motivo declarado falso invalida o ato, mesmo que motivar fosse opcional.",
+        "A Administração tem 5 anos para anular ato favorável a quem agiu de boa-fé."
+      ],
+      "armadilhas": [
+        "O Judiciário anula, mas não revoga ato de outro Poder.",
+        "Ato discricionário também é controlado quanto à legalidade.",
+        "Poder de polícia limita particulares. Disciplinar pune quem tem vínculo com a Administração."
+      ],
+      "quadro": {
+        "titulo": "Anular ou revogar",
+        "colunas": [
+          "",
+          "Anulação",
+          "Revogação"
+        ],
+        "linhas": [
+          [
+            "Motivo",
+            "Ilegalidade",
+            "Conveniência"
+          ],
+          [
+            "Quem",
+            "Administração ou Judiciário",
+            "Só a Administração"
+          ],
+          [
+            "Efeito",
+            "Retroage, em regra",
+            "Daqui para frente"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Lei 9.784/1999",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ]
+    },
+    {
+      "id": "processo-administrativo",
+      "disciplina": "Direito Administrativo",
+      "temas": [
+        "Processo administrativo"
+      ],
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "titulo": "Processo administrativo federal",
+      "resumo": [
+        "A Lei 9.784/1999 organiza o processo na Administração federal. É lei curta: vale ler inteira uma vez por semana até a prova."
+      ],
+      "pontos": [
+        "Começa de ofício ou a pedido.",
+        "Recurso: 10 dias para interpor. A autoridade tem 5 dias para reconsiderar.",
+        "Decisão: 30 dias, prorrogável por mais 30 com motivação.",
+        "Não se delega: ato normativo, decisão de recurso e competência exclusiva."
+      ],
+      "armadilhas": [
+        "Recurso pode agravar a situação. Revisão, não.",
+        "Advogado é opcional.",
+        "Amizade íntima é suspeição; interesse direto é impedimento.",
+        "Nova interpretação não retroage."
+      ],
+      "quadro": {
+        "titulo": "Prazos da lei",
+        "colunas": [
+          "Situação",
+          "Prazo"
+        ],
+        "linhas": [
+          [
+            "Recorrer",
+            "10 dias"
+          ],
+          [
+            "Reconsiderar",
+            "5 dias"
+          ],
+          [
+            "Decidir o processo",
+            "30 + 30 dias"
+          ],
+          [
+            "Decidir o recurso",
+            "30 + 30 dias"
+          ],
+          [
+            "Anular ato favorável",
+            "5 anos"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Lei 9.784/1999",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ]
+    },
+    {
+      "id": "principios-administracao",
+      "disciplina": "Direito Administrativo",
+      "temas": [
+        "Princípios",
+        "Organização administrativa",
+        "Responsabilidade civil"
+      ],
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "titulo": "Princípios e organização administrativa",
+      "resumo": [
+        "O art. 37 da Constituição traz cinco princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+      ],
+      "pontos": [
+        "Impessoalidade proíbe promoção pessoal em propaganda oficial.",
+        "Eficiência entrou com a Emenda 19/1998.",
+        "Autarquia é criada por lei. Empresa pública e economia mista são autorizadas por lei.",
+        "O Estado e quem presta serviço público respondem objetivamente; o agente responde em ação de regresso, com dolo ou culpa."
+      ],
+      "armadilhas": [
+        "Proporcionalidade não está no art. 37, mas está na Lei 9.784/1999.",
+        "Culpa exclusiva da vítima afasta a responsabilidade.",
+        "A responsabilidade da concessionária alcança também quem não é usuário."
+      ],
+      "links": [
+        {
+          "nome": "Constituição Federal",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "nome": "Lei 9.784/1999",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ]
+    }
+  ]
+}

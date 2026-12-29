@@ -36,8 +36,12 @@ function CartaoRevisao({ erro }: { erro: Erro }) {
   );
 }
 
+/** Mostra as 3 primeiras; depois de um treino com muitos erros a lista fica longa. */
+const VISIVEIS = 3;
+
 export function ListaDeRevisoes() {
   const { estado, hoje } = useApp();
+  const [todas, setTodas] = useState(false);
   const lista = revisoesDeHoje(estado.erros, hoje);
   if (!lista.length) {
     return (
@@ -46,5 +50,13 @@ export function ListaDeRevisoes() {
       </Vazio>
     );
   }
-  return <ul className="revisoes">{lista.map((e) => <CartaoRevisao key={`${e.id}-${e.reinicios}-${proximaRevisao(e)!.etapa}`} erro={e} />)}</ul>;
+  const resto = todas ? 0 : lista.length - VISIVEIS;
+  return (
+    <>
+      <ul className="revisoes">
+        {(resto > 0 ? lista.slice(0, VISIVEIS) : lista).map((e) => <CartaoRevisao key={`${e.id}-${e.reinicios}-${proximaRevisao(e)!.etapa}`} erro={e} />)}
+      </ul>
+      {resto > 0 && <button type="button" className="fantasma" onClick={() => setTodas(true)}>Mostrar mais {resto}</button>}
+    </>
+  );
 }

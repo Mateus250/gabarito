@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { CampoDisciplina, CampoTexto, Confirmacao, Dialogo, Etiqueta, OpcoesConcurso, Vazio } from '../componentes/basicos';
 import { ListaDeRevisoes } from '../componentes/Revisoes';
 import { CONCURSOS, disciplinasDe, LISTA_CONCURSOS } from '../dados/concursos';
+import { useBanco } from '../conteudo/banco';
+import { iniciarTreino } from '../estado/acoesTreino';
 import { atualizarErro, criarErro, excluirDe } from '../estado/acoes';
 import { useApp } from '../estado/contexto';
 import type { ConcursoId, Erro } from '../estado/tipos';
@@ -80,7 +82,15 @@ export function Erros() {
   const ultimo = estado.erros.at(-1);
   const base = ultimo?.concurso ?? 'receita';
   const novo: Campos = { concurso: base, disciplina: ultimo?.disciplina ?? disciplinasDe(base)[0], banca: bancaDe(base), tema: '', errei: '', correto: '' };
-  const n = revisoesDeHoje(estado.erros, hoje).length;
+  const deHoje = revisoesDeHoje(estado.erros, hoje);
+  const n = deHoje.length;
+  const { porId } = useBanco();
+  const idsDeHoje = deHoje.flatMap((e) => (e.questao && porId.has(e.questao) ? [e.questao] : []));
+  const comQuestao = idsDeHoje.length;
+  const refazer = () => {
+    mudar((e) => iniciarTreino(e, { modo: 'revisao', titulo: 'Revisão de erros', concurso: null, bloco: null, questoes: idsDeHoje, gabaritoNoFim: false, voltar: '#/erros' }, hoje));
+    location.hash = '#/treino';
+  };
 
   return (
     <div>
@@ -91,6 +101,7 @@ export function Erros() {
       <div className="duas-colunas">
         <section aria-labelledby="t-rev-hoje">
           <h2 id="t-rev-hoje">Revisões de hoje{n > 0 && ` (${n})`}</h2>
+          {comQuestao > 0 && <p className="refazer-link"><button type="button" className="botao destaque" onClick={refazer}>Refazer {plural(comQuestao, 'questão', 'questões')} de hoje</button></p>}
           <ListaDeRevisoes />
         </section>
         <section aria-labelledby="t-todos">

@@ -1,0 +1,380 @@
+{
+  "questoes": [
+    {
+      "id": "adm-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um cidadão discorda de uma autuação e precisa provar que ela contém erro. Isso decorre do atributo da",
+      "alternativas": [
+        "discricionariedade.",
+        "autoexecutoriedade.",
+        "presunção de legitimidade.",
+        "imperatividade.",
+        "tipicidade."
+      ],
+      "gabarito": "C",
+      "explicacao": "O ato se presume válido e verdadeiro até prova em contrário, e quem contesta deve provar. Autoexecutoriedade é executar sem ordem judicial. Imperatividade é impor obrigação sem concordância. Discricionariedade não é atributo do ato.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Em regra, admitem convalidação os vícios de",
+      "alternativas": [
+        "finalidade e motivo.",
+        "qualquer elemento, se houver interesse público.",
+        "motivo e objeto.",
+        "competência não exclusiva e forma não essencial.",
+        "objeto e finalidade."
+      ],
+      "gabarito": "D",
+      "explicacao": "São sanáveis o vício de competência, quando ela não é exclusiva, e o de forma, quando não é essencial. Finalidade, motivo e objeto ilegais levam à anulação.",
+      "fundamento": "Lei 9.784/1999, art. 55",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A Administração retira, por conveniência, um ato discricionário válido. Trata-se de",
+      "alternativas": [
+        "revogação, com efeitos a partir de então.",
+        "convalidação.",
+        "cassação por descumprimento de condições.",
+        "revogação, com efeitos retroativos.",
+        "anulação, com efeitos retroativos."
+      ],
+      "gabarito": "A",
+      "explicacao": "Ato válido que deixou de ser conveniente é revogado, sem apagar o passado. Anulação é para ato ilegal e, em regra, retroage. Cassação pune o descumprimento pelo beneficiário.",
+      "fundamento": "Lei 9.784/1999, art. 53; Súmula 473 do STF",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um servidor de cargo em comissão poderia ser exonerado sem explicação. A autoridade, porém, justifica o ato com falta de verba, e isso é falso. O ato é",
+      "alternativas": [
+        "inexistente.",
+        "inválido, porque a Administração se vincula aos motivos que declarou.",
+        "válido, porque o ato é discricionário.",
+        "apenas irregular, sem consequência.",
+        "válido, porque a exoneração não exigia motivação."
+      ],
+      "gabarito": "B",
+      "explicacao": "É a teoria dos motivos determinantes: mesmo quando a motivação é dispensável, o motivo declarado precisa ser verdadeiro. Discricionariedade não autoriza motivo falso.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A Administração descobre hoje que um ato de 2018, favorável a um cidadão de boa-fé, era ilegal. Pela Lei 9.784/1999, o direito de anular esse ato",
+      "alternativas": [
+        "só existe se o ato gerou pagamento.",
+        "decaiu, porque passaram mais de 5 anos.",
+        "pode ser exercido a qualquer tempo.",
+        "decai em 10 anos.",
+        "depende de autorização judicial."
+      ],
+      "gabarito": "B",
+      "explicacao": "O prazo é de 5 anos para anular atos com efeitos favoráveis ao destinatário, salvo má-fé comprovada. Não é preciso ordem judicial para a Administração anular os próprios atos.",
+      "fundamento": "Lei 9.784/1999, art. 54",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Poderes administrativos",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A Vigilância Sanitária interdita um restaurante por falta de higiene. O poder exercido é o",
+      "alternativas": [
+        "vinculado, que exclui os demais.",
+        "regulamentar.",
+        "de polícia.",
+        "hierárquico.",
+        "disciplinar."
+      ],
+      "gabarito": "C",
+      "explicacao": "Poder de polícia limita a atividade do particular em favor do interesse público. O disciplinar pune servidores e quem tem vínculo especial com a Administração. O hierárquico organiza órgãos e agentes.",
+      "fundamento": "CTN, art. 78",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Salvo disposição legal específica, o prazo para interpor recurso administrativo na esfera federal é de",
+      "alternativas": [
+        "5 dias.",
+        "10 dias.",
+        "15 dias.",
+        "30 dias.",
+        "60 dias."
+      ],
+      "gabarito": "B",
+      "explicacao": "São 10 dias, contados da ciência ou da divulgação oficial da decisão. Os 5 dias são o prazo para a autoridade reconsiderar. Os 30 dias são o prazo para decidir o recurso.",
+      "fundamento": "Lei 9.784/1999, art. 59",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Pela Lei 9.784/1999, não pode ser objeto de delegação",
+      "alternativas": [
+        "a decisão de recursos administrativos.",
+        "a realização de vistorias.",
+        "a assinatura de ofícios de rotina.",
+        "a instrução de processos.",
+        "a concessão de vista dos autos."
+      ],
+      "gabarito": "A",
+      "explicacao": "A lei veda delegar três coisas: edição de atos normativos, decisão de recursos e matérias de competência exclusiva. As demais atividades podem ser delegadas.",
+      "fundamento": "Lei 9.784/1999, art. 13",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um servidor tem amizade íntima com o interessado no processo. A lei trata essa situação como",
+      "alternativas": [
+        "falta grave, sem outra consequência.",
+        "impedimento.",
+        "suspeição.",
+        "nulidade automática.",
+        "incompetência."
+      ],
+      "gabarito": "C",
+      "explicacao": "Amizade íntima ou inimizade notória geram suspeição. Impedimento vem de situações objetivas, como interesse direto na matéria ou ter atuado como perito.",
+      "fundamento": "Lei 9.784/1999, arts. 18 e 20",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Concluída a instrução, a Administração federal tem, para decidir o processo, prazo de até",
+      "alternativas": [
+        "30 dias, prorrogável por igual período, com motivação.",
+        "15 dias, sem prorrogação.",
+        "60 dias, prorrogável uma vez.",
+        "90 dias, sem prorrogação.",
+        "120 dias, prorrogável sem justificativa."
+      ],
+      "gabarito": "A",
+      "explicacao": "A lei dá 30 dias e permite prorrogar por mais 30, desde que se explique o motivo. A Administração tem o dever de decidir.",
+      "fundamento": "Lei 9.784/1999, arts. 48 e 49",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Princípios",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um prefeito coloca o próprio nome e foto em propaganda de obra pública. A conduta viola principalmente o princípio da",
+      "alternativas": [
+        "impessoalidade.",
+        "autotutela.",
+        "continuidade do serviço público.",
+        "eficiência.",
+        "segurança jurídica."
+      ],
+      "gabarito": "A",
+      "explicacao": "A publicidade oficial deve informar e educar, sem promover autoridades. É a impessoalidade: a obra é do ente público, não da pessoa.",
+      "fundamento": "CF, art. 37, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Princípios",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O princípio incluído de forma expressa no art. 37 da Constituição pela Emenda 19/1998 foi o da",
+      "alternativas": [
+        "motivação.",
+        "publicidade.",
+        "moralidade.",
+        "proporcionalidade.",
+        "eficiência."
+      ],
+      "gabarito": "E",
+      "explicacao": "Os outros quatro expressos (legalidade, impessoalidade, moralidade e publicidade) já estavam no texto original. Proporcionalidade e motivação não aparecem no caput, embora constem da Lei 9.784/1999.",
+      "fundamento": "CF, art. 37, caput",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Organização administrativa",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Sobre a criação de entidades da administração indireta, é correto afirmar que",
+      "alternativas": [
+        "a autarquia é pessoa de direito privado.",
+        "as duas são criadas por decreto.",
+        "a empresa pública é criada por lei, e a autarquia, por registro em cartório.",
+        "as duas são criadas diretamente por lei.",
+        "a autarquia é criada por lei específica, e a empresa pública tem a criação autorizada por lei."
+      ],
+      "gabarito": "E",
+      "explicacao": "A lei específica cria a autarquia, pessoa de direito público. Para empresa pública e sociedade de economia mista, a lei autoriza, e a criação se completa com o registro dos atos.",
+      "fundamento": "CF, art. 37, XIX",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "adm-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Responsabilidade civil",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um ônibus de empresa concessionária de transporte público atropela um pedestre que não era passageiro. A responsabilidade da empresa é",
+      "alternativas": [
+        "inexistente, porque a responsabilidade é só do poder concedente.",
+        "subjetiva, porque a vítima não era usuária.",
+        "integral, sem possibilidade de excludente.",
+        "objetiva, inclusive perante terceiros não usuários.",
+        "subjetiva, porque a empresa é privada."
+      ],
+      "gabarito": "D",
+      "explicacao": "Prestadora privada de serviço público responde objetivamente, e o STF estendeu a regra a não usuários. O risco é administrativo, não integral: culpa exclusiva da vítima pode afastar o dever de indenizar.",
+      "fundamento": "CF, art. 37, § 6º; STF, RE 591.874",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

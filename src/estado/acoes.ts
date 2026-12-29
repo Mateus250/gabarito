@@ -21,6 +21,11 @@ export function sessoesDoBloco(e: Estado, chave: string): Sessao[] {
   return e.sessoes.filter((s) => s.bloco === chave);
 }
 
+/** Minutos que o treino no app já registrou neste bloco. */
+export function minutosDeTreino(e: Estado, chave: string): number {
+  return sessoesDoBloco(e, chave).filter((s) => s.origem === 'treino').reduce((t, s) => t + s.minutos, 0);
+}
+
 /**
  * Marcar como feito registra o tempo planejado, se o bloco ainda não tem tempo real.
  * Desmarcar tira só esse registro automático; tempo de cronômetro ou digitado fica.
@@ -34,13 +39,15 @@ export function alternarFeito(e: Estado, b: Bloco): Estado {
     };
   }
   const feitos = { ...e.feitos, [b.chave]: true as const };
-  if (sessoesDoBloco(e, b.chave).length) return { ...e, feitos };
+  if (sessoesDoBloco(e, b.chave).some((s) => s.origem !== 'treino')) return { ...e, feitos };
+  const minutos = Math.max(0, b.minutos - minutosDeTreino(e, b.chave));
+  if (minutos === 0) return { ...e, feitos };
   const sessao: Sessao = {
     id: novoId(),
     data: b.data,
     concurso: b.concurso,
     disciplina: b.disciplina,
-    minutos: b.minutos,
+    minutos,
     questoes: 0,
     certas: 0,
     obs: '',
@@ -142,18 +149,23 @@ export function descartarCronometro(e: Estado): Estado {
   return { ...e, cronometro: null };
 }
 
+/** O tempo informado é o total do bloco. O que o treino já registrou é descontado, para não contar duas vezes. */
 export function finalizarCronometro(
   e: Estado,
   r: { minutos: number; questoes: number; certas: number; feito: boolean },
 ): Estado {
   const c = e.cronometro;
   if (!c) return e;
+  const minutos = Math.max(0, r.minutos - minutosDeTreino(e, c.chave));
+  if (minutos === 0 && r.questoes === 0) {
+    return { ...e, cronometro: null, feitos: r.feito ? { ...e.feitos, [c.chave]: true as const } : e.feitos };
+  }
   const sessao: Sessao = {
     id: novoId(),
     data: c.data,
     concurso: c.concurso,
     disciplina: c.disciplina,
-    minutos: r.minutos,
+    minutos,
     questoes: r.questoes,
     certas: r.certas,
     obs: '',

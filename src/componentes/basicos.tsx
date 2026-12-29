@@ -76,14 +76,14 @@ export function Dialogo({ titulo, aoFechar, children, classe = '' }: {
   );
 }
 
-export function Confirmacao({ titulo, texto, acao, aoConfirmar, aoFechar }: {
-  titulo: string; texto: ReactNode; acao: string; aoConfirmar: () => void; aoFechar: () => void;
+export function Confirmacao({ titulo, texto, acao, aoConfirmar, aoFechar, neutra }: {
+  titulo: string; texto: ReactNode; acao: string; aoConfirmar: () => void; aoFechar: () => void; neutra?: boolean;
 }) {
   return (
     <Dialogo titulo={titulo} aoFechar={aoFechar} classe="pequeno">
       <div className="texto-dialogo">{texto}</div>
       <div className="acoes">
-        <button type="button" className="botao perigo" onClick={() => { aoConfirmar(); aoFechar(); }}>{acao}</button>
+        <button type="button" className={neutra ? 'botao' : 'botao perigo'} onClick={() => { aoConfirmar(); aoFechar(); }}>{acao}</button>
         <button type="button" className="botao claro" onClick={aoFechar}>Cancelar</button>
       </div>
     </Dialogo>

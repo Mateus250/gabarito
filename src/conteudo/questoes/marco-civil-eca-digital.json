@@ -1,0 +1,184 @@
+{
+  "questoes": [
+    {
+      "id": "digital-01",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "Marco Civil",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O provedor de conexão deve guardar os registros de conexão, sob sigilo, pelo prazo de um ano.",
+      "gabarito": "C",
+      "explicacao": "Conexão: 1 ano. Acesso a aplicações: 6 meses. A banca troca os prazos.",
+      "fundamento": "Lei 12.965/2014, art. 13",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-02",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "Marco Civil",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O provedor de aplicações constituído como pessoa jurídica e com fins econômicos deve guardar os registros de acesso a aplicações por um ano.",
+      "gabarito": "E",
+      "explicacao": "O prazo é de 6 meses. Um ano é o prazo do provedor de conexão.",
+      "fundamento": "Lei 12.965/2014, art. 15",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-03",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "Marco Civil",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O dever de neutralidade de rede obriga a tratar de forma isonômica os pacotes de dados, sem distinção por conteúdo, origem, destino, serviço, terminal ou aplicação.",
+      "gabarito": "C",
+      "explicacao": "O responsável pela transmissão não pode favorecer um aplicativo. Exceções existem só por requisitos técnicos e serviços de emergência.",
+      "fundamento": "Lei 12.965/2014, art. 9º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-04",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "Marco Civil",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O provedor de conexão responde civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+      "gabarito": "E",
+      "explicacao": "Quem só dá acesso à internet não responde pelo que os outros publicam. A discussão sobre responsabilidade recai nos provedores de aplicações.",
+      "fundamento": "Lei 12.965/2014, art. 18",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-05",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "Marco Civil",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "Depois da decisão do STF sobre o art. 19 do Marco Civil, a exigência de ordem judicial específica continua sendo a única regra para responsabilizar provedores de aplicações por qualquer conteúdo de terceiros.",
+      "gabarito": "E",
+      "explicacao": "Em 2025, o STF declarou o art. 19 parcialmente inconstitucional. Há casos em que o provedor responde sem ordem judicial prévia. A exigência foi mantida para situações como os crimes contra a honra.",
+      "fundamento": "STF, Temas 533 e 987",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-06",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "ECA Digital",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O ECA Digital alcança também produtos e serviços de tecnologia de acesso provável por crianças e adolescentes, ainda que não sejam direcionados a eles.",
+      "gabarito": "C",
+      "explicacao": "O critério inclui o acesso provável. Dizer que o serviço \"não é para crianças\" não basta para afastar a lei.",
+      "fundamento": "Lei 15.211/2025, art. 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-07",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "ECA Digital",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Para liberar conteúdo impróprio para menores de 18 anos, basta que o usuário declare a própria idade.",
+      "gabarito": "E",
+      "explicacao": "A lei exige mecanismo confiável de verificação e veda a autodeclaração para esse conteúdo.",
+      "fundamento": "Lei 15.211/2025, art. 9º, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-08",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "ECA Digital",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "São vedadas caixas de recompensa em jogos eletrônicos direcionados a crianças e adolescentes ou de acesso provável por eles.",
+      "gabarito": "C",
+      "explicacao": "A proibição alcança as chamadas loot boxes, em que se paga por itens aleatórios.",
+      "fundamento": "Lei 15.211/2025, art. 20",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-09",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "ECA Digital",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Os dados coletados para verificar a idade podem ser reaproveitados para direcionar publicidade, se o responsável concordar.",
+      "gabarito": "E",
+      "explicacao": "Esses dados só podem ser usados para verificar a idade. A lei também veda o perfilamento de crianças e adolescentes para publicidade comercial.",
+      "fundamento": "Lei 15.211/2025, arts. 13 e 22",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "digital-10",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Marco Civil/ECA Digital",
+      "tema": "ECA Digital",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "Nas redes sociais, contas de crianças e adolescentes de até 16 anos devem estar vinculadas à conta de um responsável legal.",
+      "gabarito": "C",
+      "explicacao": "A vinculação é dever dos provedores de redes sociais, como parte da supervisão parental.",
+      "fundamento": "Lei 15.211/2025, art. 24",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

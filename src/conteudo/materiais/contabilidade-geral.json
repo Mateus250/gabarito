@@ -1,0 +1,278 @@
+{
+  "materiais": [
+    {
+      "id": "contas-debito-credito",
+      "disciplina": "Contabilidade Geral",
+      "temas": [
+        "Contas, débito e crédito"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Contas, débito e crédito",
+      "resumo": [
+        "Todo fato contábil mexe em pelo menos duas contas, e a soma dos débitos é sempre igual à soma dos créditos.",
+        "Débito e crédito não significam ruim e bom. São os dois lados do registro: débito mostra onde o recurso foi aplicado; crédito mostra de onde ele veio."
+      ],
+      "pontos": [
+        "Ativo e despesa aumentam a débito.",
+        "Passivo, patrimônio líquido e receita aumentam a crédito.",
+        "Fato permutativo troca elementos e não muda o patrimônio líquido. Modificativo muda. Misto faz as duas coisas.",
+        "Dinheiro recebido antes de prestar o serviço é passivo, não receita."
+      ],
+      "armadilhas": [
+        "Conta retificadora tem saldo contrário ao do seu grupo: depreciação acumulada fica no ativo com saldo credor.",
+        "No pagamento com juros, só os juros são despesa.",
+        "Empréstimo aumenta caixa e dívida. Não é receita."
+      ],
+      "formulas": [
+        {
+          "nome": "Equação patrimonial",
+          "expressao": "Ativo = Passivo + Patrimônio líquido"
+        }
+      ],
+      "quadro": {
+        "titulo": "Quando aumenta",
+        "colunas": [
+          "Grupo",
+          "Aumenta a",
+          "Saldo normal"
+        ],
+        "linhas": [
+          [
+            "Ativo",
+            "Débito",
+            "Devedor"
+          ],
+          [
+            "Passivo",
+            "Crédito",
+            "Credor"
+          ],
+          [
+            "Patrimônio líquido",
+            "Crédito",
+            "Credor"
+          ],
+          [
+            "Despesa",
+            "Débito",
+            "Devedor"
+          ],
+          [
+            "Receita",
+            "Crédito",
+            "Credor"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Compra de um computador por R$ 3.000, metade à vista e metade a prazo. Como registrar?",
+          "passos": [
+            "O computador entra no ativo: débito em Equipamentos, 3.000.",
+            "Sai dinheiro: crédito em Caixa, 1.500.",
+            "Nasce dívida: crédito em Fornecedores, 1.500."
+          ],
+          "resposta": "Débitos de 3.000 e créditos de 3.000. O ativo cresce 1.500, igual à dívida. O patrimônio líquido não muda."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Lei 6.404/1976 (S.A.)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+        }
+      ]
+    },
+    {
+      "id": "balanco-patrimonial",
+      "disciplina": "Contabilidade Geral",
+      "temas": [
+        "Balanço patrimonial"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Balanço patrimonial",
+      "resumo": [
+        "O balanço é a foto do patrimônio em uma data: bens e direitos no ativo, obrigações no passivo e a diferença no patrimônio líquido.",
+        "O ativo vem em ordem de liquidez, e o passivo, em ordem de vencimento."
+      ],
+      "pontos": [
+        "Circulante: o que se realiza ou vence até o fim do exercício seguinte.",
+        "Não circulante do ativo: realizável a longo prazo, investimentos, imobilizado e intangível.",
+        "Dívida parcelada se divide: 12 meses no circulante, o resto no não circulante.",
+        "Ações em tesouraria e prejuízos acumulados reduzem o patrimônio líquido."
+      ],
+      "armadilhas": [
+        "Empréstimo a diretor ou acionista, fora do negócio usual, vai para o realizável a longo prazo, qualquer que seja o prazo.",
+        "Marca é intangível; máquina é imobilizado.",
+        "Capital a integralizar é redutor do capital, não é um direito no ativo."
+      ],
+      "formulas": [
+        {
+          "nome": "Patrimônio líquido",
+          "expressao": "Ativo − Passivo exigível"
+        }
+      ],
+      "quadro": {
+        "titulo": "Onde classificar",
+        "colunas": [
+          "Item",
+          "Grupo"
+        ],
+        "linhas": [
+          [
+            "Estoque",
+            "Ativo circulante"
+          ],
+          [
+            "Imóvel para renda",
+            "Investimentos"
+          ],
+          [
+            "Máquina da fábrica",
+            "Imobilizado"
+          ],
+          [
+            "Marca comprada",
+            "Intangível"
+          ],
+          [
+            "Seguro pago antes",
+            "Ativo circulante"
+          ],
+          [
+            "Adiantamento de cliente",
+            "Passivo"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Dívida de R$ 36.000 em 18 parcelas iguais, a primeira em janeiro. Como fica em 31 de dezembro?",
+          "passos": [
+            "Parcela: 36.000 ÷ 18 = 2.000.",
+            "Circulante: 12 × 2.000 = 24.000.",
+            "Não circulante: 6 × 2.000 = 12.000."
+          ],
+          "resposta": "R$ 24.000 no circulante e R$ 12.000 no não circulante."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Lei 6.404/1976 (S.A.)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+        }
+      ]
+    },
+    {
+      "id": "dre-competencia",
+      "disciplina": "Contabilidade Geral",
+      "temas": [
+        "DRE e competência",
+        "Estoques e CMV"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "DRE, competência e custo das vendas",
+      "resumo": [
+        "A DRE mostra como a empresa chegou ao lucro ou prejuízo do período: começa na receita e vai descontando.",
+        "Pelo regime de competência, receita e despesa entram no período em que acontecem, não quando o dinheiro entra ou sai."
+      ],
+      "pontos": [
+        "Receita bruta − devoluções, descontos e tributos sobre vendas = receita líquida.",
+        "Receita líquida − custo das mercadorias = lucro bruto.",
+        "Despesas com vendas e administrativas só aparecem depois do lucro bruto.",
+        "No PEPS saem primeiro as unidades mais antigas. Na média ponderada, todas saem pelo custo médio."
+      ],
+      "armadilhas": [
+        "Salário de dezembro pago em janeiro é despesa de dezembro.",
+        "Seguro pago antes é ativo, e vira despesa mês a mês.",
+        "UEPS não é aceito pelas normas contábeis.",
+        "Devolução de compra diminui as compras no cálculo do custo."
+      ],
+      "formulas": [
+        {
+          "nome": "Custo das mercadorias vendidas",
+          "expressao": "Estoque inicial + Compras líquidas − Estoque final"
+        },
+        {
+          "nome": "Lucro bruto",
+          "expressao": "Receita líquida − CMV"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Receita bruta de 100, tributos de 20, CMV de 45 e despesas de 15. Qual o resultado?",
+          "passos": [
+            "Receita líquida: 100 − 20 = 80.",
+            "Lucro bruto: 80 − 45 = 35.",
+            "Resultado: 35 − 15 = 20."
+          ],
+          "resposta": "Lucro de 20, antes dos tributos sobre o lucro."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Lei 6.404/1976 (S.A.)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+        }
+      ]
+    },
+    {
+      "id": "depreciacao",
+      "disciplina": "Contabilidade Geral",
+      "temas": [
+        "Depreciação"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Depreciação",
+      "resumo": [
+        "Depreciar é distribuir o custo de um bem do imobilizado ao longo da vida útil. A despesa vai para o resultado, e a depreciação acumulada reduz o bem no balanço."
+      ],
+      "pontos": [
+        "Começa quando o bem está disponível para uso.",
+        "O valor residual é descontado antes de dividir.",
+        "Valor contábil = custo − depreciação acumulada.",
+        "Ganho ou perda na venda = preço − valor contábil."
+      ],
+      "armadilhas": [
+        "Bem ocioso continua depreciando no método linear.",
+        "Terreno, em regra, não se deprecia.",
+        "Compra no meio do ano: conte só os meses de uso.",
+        "Comparar o preço de venda com o custo original dá resultado errado."
+      ],
+      "formulas": [
+        {
+          "nome": "Depreciação anual linear",
+          "expressao": "(Custo − Valor residual) ÷ Vida útil"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Máquina de R$ 50.000, residual de R$ 5.000 e vida útil de 5 anos. Valor contábil após 2 anos?",
+          "passos": [
+            "Valor depreciável: 45.000.",
+            "Por ano: 45.000 ÷ 5 = 9.000.",
+            "Em 2 anos: 18.000."
+          ],
+          "resposta": "50.000 − 18.000 = R$ 32.000."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Lei 6.404/1976 (S.A.)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+        }
+      ]
+    }
+  ]
+}

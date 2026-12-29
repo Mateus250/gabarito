@@ -1,0 +1,244 @@
+{
+  "questoes": [
+    {
+      "id": "fin-01",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Títulos prefixados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um título prefixado sem cupom paga R$ 1.000 daqui a exatamente um ano. Se a taxa de mercado é de 10% ao ano, o preço hoje é de aproximadamente",
+      "alternativas": [
+        "R$ 900,00.",
+        "R$ 909,09.",
+        "R$ 990,00.",
+        "R$ 1.000,00.",
+        "R$ 1.100,00."
+      ],
+      "gabarito": "B",
+      "explicacao": "Preço = 1.000 ÷ 1,10 = 909,09. Descontar 10% direto de 1.000 (900) confunde taxa de juros com taxa de desconto.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-02",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Títulos prefixados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um investidor tem um título prefixado e as taxas de juros de mercado sobem. O preço de mercado do título",
+      "alternativas": [
+        "cai apenas se o emissor atrasar pagamentos.",
+        "sobe, porque juros maiores aumentam o pagamento final.",
+        "sobe apenas se faltar mais de um ano para o vencimento.",
+        "cai, porque o fluxo fixo passa a ser descontado a uma taxa maior.",
+        "não muda, porque a taxa foi contratada na compra."
+      ],
+      "gabarito": "D",
+      "explicacao": "Preço e taxa andam em sentidos opostos. O pagamento final é fixo; o que muda é a taxa usada para trazê-lo a hoje. Manter até o vencimento garante a taxa contratada, mas o preço no caminho oscila.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-03",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Títulos prefixados",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Dois títulos prefixados sem cupom têm a mesma taxa. Um vence em 1 ano e o outro em 5 anos. Se a taxa de mercado subir 1 ponto percentual para os dois,",
+      "alternativas": [
+        "o de 5 anos terá a maior queda percentual de preço.",
+        "só o de 1 ano mudará de preço.",
+        "o de 1 ano terá a maior queda percentual de preço.",
+        "os dois cairão na mesma proporção.",
+        "os dois subirão, e o de 5 anos subirá mais."
+      ],
+      "gabarito": "A",
+      "explicacao": "Quanto maior o prazo médio (duration), mais sensível é o preço à taxa. No título sem cupom, a duration é o próprio prazo.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-04",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Títulos prefixados",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Um investidor compra, à taxa de 12% ao ano, um título sem cupom que paga R$ 1.000 em 2 anos. Um ano depois, a taxa de mercado é de 10% ao ano e ele vende o título. O retorno no ano foi de aproximadamente",
+      "alternativas": [
+        "10,0%.",
+        "11,0%.",
+        "12,0%.",
+        "14,0%.",
+        "22,0%."
+      ],
+      "gabarito": "D",
+      "explicacao": "Compra: 1.000 ÷ 1,12² = 797,19. Venda, faltando 1 ano: 1.000 ÷ 1,10 = 909,09. Retorno: 909,09 ÷ 797,19 − 1 = 14,0%. A queda da taxa valorizou o papel. Se levasse ao vencimento, teria 12% ao ano.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-05",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Risco de crédito",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um banco tem exposição de R$ 1.000.000 a um cliente com probabilidade de inadimplência de 2% e perda, em caso de inadimplência, de 45%. A perda esperada é de",
+      "alternativas": [
+        "R$ 4.500.",
+        "R$ 9.000.",
+        "R$ 11.000.",
+        "R$ 20.000.",
+        "R$ 450.000."
+      ],
+      "gabarito": "B",
+      "explicacao": "Perda esperada = probabilidade × perda dado o calote × exposição = 0,02 × 0,45 × 1.000.000 = 9.000. 20.000 ignora a recuperação; 450.000 ignora a probabilidade.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-06",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Risco de crédito",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A possibilidade de o tomador de um empréstimo não pagar no prazo combinado é exemplo de risco",
+      "alternativas": [
+        "de imagem.",
+        "de mercado.",
+        "de crédito.",
+        "operacional.",
+        "de liquidez."
+      ],
+      "gabarito": "C",
+      "explicacao": "Crédito é o risco de a contraparte não cumprir a obrigação. Mercado vem de preços e taxas; liquidez, de não conseguir honrar saídas ou vender ativos sem perda; operacional, de falhas de processos, pessoas e sistemas.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-07",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Risco e retorno",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um banco perde dinheiro porque um sistema processou pagamentos em duplicidade. Esse é um exemplo de risco",
+      "alternativas": [
+        "de mercado.",
+        "sistemático.",
+        "operacional.",
+        "de crédito.",
+        "de liquidez."
+      ],
+      "gabarito": "C",
+      "explicacao": "Falhas de processos internos, pessoas, sistemas ou eventos externos são risco operacional. Não houve oscilação de preço (mercado) nem calote (crédito).",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-08",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "Risco e retorno",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Ao diversificar uma carteira de ações entre empresas de setores diferentes, o investidor reduz principalmente",
+      "alternativas": [
+        "a taxa livre de risco.",
+        "a inflação esperada.",
+        "todo o risco da carteira, até zerar.",
+        "o risco específico de cada empresa.",
+        "o risco sistemático da economia."
+      ],
+      "gabarito": "D",
+      "explicacao": "A diversificação dilui eventos próprios de cada empresa. Choques que atingem todo o mercado (juros, crise) continuam: é o risco sistemático, que não some com mais ações.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-09",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "VPL e TIR",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um projeto exige R$ 10.000 hoje e devolve R$ 6.600 em um ano e R$ 6.050 em dois anos. Com custo de capital de 10% ao ano, o valor presente líquido é de",
+      "alternativas": [
+        "R$ 0.",
+        "R$ 1.000.",
+        "R$ 1.500.",
+        "R$ 2.500.",
+        "R$ 2.650."
+      ],
+      "gabarito": "B",
+      "explicacao": "6.600 ÷ 1,10 = 6.000 e 6.050 ÷ 1,21 = 5.000. Soma: 11.000. Menos 10.000: 1.000. 2.650 é a soma sem descontar no tempo. VPL positivo indica que o projeto cria valor.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "fin-10",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen"
+      ],
+      "disciplina": "Finanças",
+      "tema": "VPL e TIR",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A taxa interna de retorno de um projeto é a taxa que",
+      "alternativas": [
+        "mede o prazo para recuperar o investimento.",
+        "maximiza o valor presente líquido.",
+        "iguala a zero o valor presente líquido.",
+        "corresponde ao custo médio de capital da empresa.",
+        "iguala a zero a soma simples dos fluxos."
+      ],
+      "gabarito": "C",
+      "explicacao": "TIR é a taxa de desconto que zera o VPL. O custo de capital é a referência com que ela é comparada, não a própria TIR. Prazo de recuperação é o payback.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

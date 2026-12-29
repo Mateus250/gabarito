@@ -1,0 +1,160 @@
+{
+  "questoes": [
+    {
+      "id": "port-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Crase",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Assinale a frase em que o acento grave está correto.",
+      "alternativas": [
+        "Ficaram cara à cara.",
+        "Entregou o relatório à ela.",
+        "Saiu à pé do prédio.",
+        "Começou à estudar cedo.",
+        "Refiro-me à servidora que atendeu ontem."
+      ],
+      "gabarito": "E",
+      "explicacao": "Referir-se a + a servidora = à. Não há crase antes de verbo (estudar), de pronome pessoal (ela), de palavra masculina (pé) nem entre palavras repetidas (cara a cara).",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "port-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Concordância",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Assinale a frase correta quanto à concordância.",
+      "alternativas": [
+        "Fazem dois anos que estudo.",
+        "Haviam muitos candidatos na sala.",
+        "Devem haver vagas para o cargo.",
+        "Houveram problemas no sistema.",
+        "Havia muitos candidatos na sala."
+      ],
+      "gabarito": "E",
+      "explicacao": "\"Haver\" no sentido de existir e \"fazer\" indicando tempo ficam no singular. O auxiliar acompanha: \"deve haver vagas\". Já \"existir\" varia: \"existiam muitos candidatos\".",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "port-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Pontuação",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Assinale a frase com pontuação correta.",
+      "alternativas": [
+        "O edital, trouxe novas disciplinas em dezembro.",
+        "O edital, publicado em dezembro, trouxe novas disciplinas.",
+        "O edital, publicado em dezembro trouxe novas disciplinas.",
+        "O edital trouxe, novas disciplinas em dezembro.",
+        "O edital publicado em dezembro, trouxe novas disciplinas."
+      ],
+      "gabarito": "B",
+      "explicacao": "A expressão intercalada fica entre duas vírgulas: ou as duas, ou nenhuma. Não se separa sujeito do verbo nem verbo do complemento.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "port-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Conectivos",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Em \"Embora estivesse cansado, terminou a prova\", a palavra \"embora\" pode ser trocada, sem mudar o sentido, por",
+      "alternativas": [
+        "desde que.",
+        "porque.",
+        "portanto.",
+        "à medida que.",
+        "ainda que."
+      ],
+      "gabarito": "E",
+      "explicacao": "Os dois indicam concessão: um obstáculo que não impede o fato. \"Porque\" é causa, \"desde que\" é condição, \"portanto\" é conclusão, \"à medida que\" é proporção.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "port-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Regência",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Assinale a frase correta quanto à regência.",
+      "alternativas": [
+        "O cargo que aspiro exige nível superior.",
+        "O edital a que me refiro foi publicado ontem.",
+        "Os documentos que preciso estão na pasta.",
+        "O edital que me refiro foi publicado ontem.",
+        "As normas que devemos obedecer mudaram."
+      ],
+      "gabarito": "B",
+      "explicacao": "Quem se refere, refere-se a. As outras perderam a preposição: cargo a que aspiro, normas a que devemos obedecer, documentos de que preciso.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "port-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen",
+        "anpd"
+      ],
+      "disciplina": "Português",
+      "tema": "Concordância",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Assinale a frase correta.",
+      "alternativas": [
+        "Vendem-se apartamentos, e precisa-se de corretores.",
+        "Vendem-se apartamentos, e precisam-se de corretores.",
+        "Vendem-se apartamento, e precisa-se de corretores.",
+        "Vende-se apartamentos, e precisa-se de corretores.",
+        "Vende-se apartamentos, e precisam-se de corretores."
+      ],
+      "gabarito": "A",
+      "explicacao": "\"Apartamentos são vendidos\": voz passiva, o verbo concorda. \"Precisar de\" pede preposição, então o sujeito é indeterminado e o verbo fica no singular.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

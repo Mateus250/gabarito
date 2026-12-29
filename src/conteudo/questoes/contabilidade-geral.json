@@ -1,0 +1,486 @@
+{
+  "questoes": [
+    {
+      "id": "contab-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Contas, débito e crédito",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa compra mercadorias à vista por R$ 10.000, sem tributos. O registro correto é",
+      "alternativas": [
+        "débito em Estoques e crédito em Receitas, com aumento do patrimônio líquido.",
+        "débito em Estoques e crédito em Fornecedores, com aumento do ativo.",
+        "débito em Despesas e crédito em Caixa, com redução do patrimônio líquido.",
+        "débito em Caixa e crédito em Estoques, sem mudar o total do ativo.",
+        "débito em Estoques e crédito em Caixa, sem mudar o total do ativo."
+      ],
+      "gabarito": "E",
+      "explicacao": "Um ativo sobe (estoque, debita) e outro cai (caixa, credita): é fato permutativo. Fornecedores só apareceria na compra a prazo. Despesa e receita não entram, porque comprar mercadoria não gera resultado.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Contas, débito e crédito",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Assinale a conta que fica no ativo, mas tem saldo normalmente credor.",
+      "alternativas": [
+        "Estoques de mercadorias",
+        "Adiantamentos a fornecedores",
+        "Despesas antecipadas",
+        "Depreciação acumulada",
+        "Clientes"
+      ],
+      "gabarito": "D",
+      "explicacao": "Depreciação acumulada é conta retificadora: diminui o imobilizado, por isso tem saldo credor. As outras são contas comuns do ativo, com saldo devedor.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Contas, débito e crédito",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa paga, em dinheiro, uma duplicata de R$ 5.000 com juros de R$ 200 pelo atraso, ainda não contabilizados. O pagamento",
+      "alternativas": [
+        "reduz o ativo em R$ 5.200 e o patrimônio líquido em R$ 5.200.",
+        "reduz o passivo em R$ 5.200 e aumenta o patrimônio líquido em R$ 200.",
+        "reduz o ativo em R$ 5.000 e o patrimônio líquido em R$ 200.",
+        "reduz o ativo em R$ 5.200, o passivo em R$ 5.000 e o patrimônio líquido em R$ 200.",
+        "reduz o ativo e o passivo em R$ 5.200, sem afetar o patrimônio líquido."
+      ],
+      "gabarito": "D",
+      "explicacao": "Débito em Fornecedores (5.000) e em Despesa de juros (200); crédito em Caixa (5.200). É fato misto diminutivo. Só os juros são despesa: o principal já era dívida registrada.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Contas, débito e crédito",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa tem ativo de R$ 500 mil e passivo exigível de R$ 320 mil. No mês, toma empréstimo de R$ 40 mil e apura lucro de R$ 25 mil, todo recebido em caixa. Ao final, o ativo e o patrimônio líquido são, em R$ mil, respectivamente",
+      "alternativas": [
+        "540 e 205.",
+        "565 e 205.",
+        "565 e 245.",
+        "565 e 180.",
+        "525 e 245."
+      ],
+      "gabarito": "B",
+      "explicacao": "Ativo: 500 + 40 + 25 = 565. O patrimônio líquido era 500 − 320 = 180 e só cresce com o lucro: 205. Empréstimo aumenta ativo e passivo, nunca o patrimônio líquido.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Contas, débito e crédito",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa recebe hoje R$ 8.000 por um serviço que só prestará daqui a dois meses. No recebimento, ela deve",
+      "alternativas": [
+        "debitar Caixa e creditar Reserva de lucros.",
+        "debitar Clientes e creditar Receita de serviços.",
+        "deixar de registrar o valor até a prestação do serviço.",
+        "debitar Caixa e creditar Receita de serviços.",
+        "debitar Caixa e creditar Adiantamento de clientes, no passivo."
+      ],
+      "gabarito": "E",
+      "explicacao": "O dinheiro entrou, mas o serviço ainda é uma obrigação: vai para o passivo. Pela competência, a receita só aparece quando o serviço for prestado. Não registrar esconderia o caixa e a dívida.",
+      "fundamento": "Lei 6.404/1976, art. 187, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Balanço patrimonial",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa compra de terceiros uma marca para usar nos seus produtos. No balanço, essa marca fica no",
+      "alternativas": [
+        "intangível.",
+        "realizável a longo prazo.",
+        "estoque.",
+        "patrimônio líquido, como reserva de capital.",
+        "imobilizado."
+      ],
+      "gabarito": "A",
+      "explicacao": "Bem incorpóreo destinado à manutenção da empresa vai para o intangível. O imobilizado é para bens corpóreos. A marca não é para revenda (estoque) nem é direito a receber (realizável).",
+      "fundamento": "Lei 6.404/1976, art. 179, VI",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Balanço patrimonial",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa tem uma dívida de R$ 120.000, a ser paga em 24 parcelas mensais iguais de R$ 5.000, a primeira em janeiro do próximo ano. Sem considerar juros, no balanço de 31 de dezembro ela mostra",
+      "alternativas": [
+        "R$ 55.000 no passivo circulante e R$ 65.000 no não circulante.",
+        "R$ 5.000 no passivo circulante e R$ 115.000 no não circulante.",
+        "R$ 120.000 no passivo circulante.",
+        "R$ 60.000 no passivo circulante e R$ 60.000 no não circulante.",
+        "R$ 120.000 no passivo não circulante."
+      ],
+      "gabarito": "D",
+      "explicacao": "O que vence até o fim do exercício seguinte é circulante: 12 parcelas × 5.000 = 60.000. O restante é não circulante. O erro comum é jogar a dívida toda em um grupo só.",
+      "fundamento": "Lei 6.404/1976, art. 180",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Balanço patrimonial",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Uma companhia comercial empresta dinheiro a um de seus diretores, com vencimento em seis meses. O empréstimo não é negócio usual da empresa. No balanço, esse direito deve ficar",
+      "alternativas": [
+        "no patrimônio líquido, como conta redutora.",
+        "no ativo circulante, porque vence em menos de um ano.",
+        "no ativo realizável a longo prazo.",
+        "no resultado, como despesa administrativa.",
+        "em investimentos."
+      ],
+      "gabarito": "C",
+      "explicacao": "A lei manda classificar no realizável a longo prazo os empréstimos a diretores, acionistas, coligadas e controladas que não sejam negócio usual, qualquer que seja o prazo. Por isso o vencimento em seis meses é a armadilha.",
+      "fundamento": "Lei 6.404/1976, art. 179, II",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Balanço patrimonial",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Entre as contas abaixo, a que reduz o total do patrimônio líquido é",
+      "alternativas": [
+        "capital social integralizado.",
+        "reserva legal.",
+        "reserva de capital.",
+        "reserva estatutária.",
+        "ações em tesouraria."
+      ],
+      "gabarito": "E",
+      "explicacao": "Ações em tesouraria são ações da própria empresa recompradas por ela: aparecem com sinal negativo. As demais contas somam no patrimônio líquido.",
+      "fundamento": "Lei 6.404/1976, art. 182, § 5º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "DRE e competência",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "No ano, uma empresa teve receita bruta de R$ 200.000, devoluções de R$ 10.000, tributos sobre vendas de R$ 30.000, custo das mercadorias vendidas de R$ 90.000 e despesas administrativas de R$ 20.000. O lucro bruto foi de",
+      "alternativas": [
+        "R$ 50.000.",
+        "R$ 70.000.",
+        "R$ 100.000.",
+        "R$ 110.000.",
+        "R$ 160.000."
+      ],
+      "gabarito": "B",
+      "explicacao": "Receita líquida: 200 − 10 − 30 = 160 mil. Lucro bruto: 160 − 90 = 70 mil. Os 20 mil de despesas só entram depois do lucro bruto; quem desconta chega em 50 mil. 160 mil é a receita líquida.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "DRE e competência",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa teve lucro bruto de R$ 70.000, despesas com vendas de R$ 15.000, despesas administrativas de R$ 20.000 e receitas financeiras de R$ 5.000. O resultado antes dos tributos sobre o lucro foi de",
+      "alternativas": [
+        "R$ 30.000.",
+        "R$ 35.000.",
+        "R$ 40.000.",
+        "R$ 50.000.",
+        "R$ 55.000."
+      ],
+      "gabarito": "C",
+      "explicacao": "70 − 15 − 20 = 35 mil, resultado antes do financeiro. Somando a receita financeira de 5 mil, 40 mil. Quem para em 35 esquece o resultado financeiro; quem chega em 30 subtrai a receita.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "DRE e competência",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Os salários de dezembro serão pagos em 5 de janeiro. Pelo regime de competência, em 31 de dezembro a empresa deve",
+      "alternativas": [
+        "reconhecer a despesa em janeiro, quando houver o pagamento.",
+        "apenas citar o valor em nota explicativa.",
+        "creditar Caixa em dezembro.",
+        "registrar uma despesa antecipada no ativo.",
+        "reconhecer a despesa em dezembro, com crédito em Salários a pagar."
+      ],
+      "gabarito": "E",
+      "explicacao": "O trabalho foi prestado em dezembro, então a despesa é de dezembro, mesmo sem pagamento. Reconhecer em janeiro seria regime de caixa. Despesa antecipada é o contrário: paga antes de usar.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "DRE e competência",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Em 1º de outubro, uma empresa paga R$ 12.000 por um seguro com cobertura de 12 meses. Em 31 de dezembro, a despesa do exercício e o saldo no ativo são, respectivamente,",
+      "alternativas": [
+        "zero e R$ 12.000.",
+        "R$ 3.000 e R$ 9.000.",
+        "R$ 9.000 e R$ 3.000.",
+        "R$ 4.000 e R$ 8.000.",
+        "R$ 12.000 e zero."
+      ],
+      "gabarito": "B",
+      "explicacao": "São 1.000 por mês. Outubro, novembro e dezembro já foram usados: 3.000 de despesa. Os 9 meses restantes ficam no ativo como despesa antecipada. Lançar 12.000 de uma vez é regime de caixa.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Estoques e CMV",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Estoque inicial de R$ 40.000, compras de R$ 130.000, devoluções de compras de R$ 10.000 e estoque final de R$ 50.000. O custo das mercadorias vendidas foi de",
+      "alternativas": [
+        "R$ 90.000.",
+        "R$ 110.000.",
+        "R$ 120.000.",
+        "R$ 130.000.",
+        "R$ 170.000."
+      ],
+      "gabarito": "B",
+      "explicacao": "CMV = estoque inicial + compras líquidas − estoque final = 40 + (130 − 10) − 50 = 110 mil. Esquecer a devolução leva a 120 mil; somar tudo menos o final com sinal trocado leva aos outros valores.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-15",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Estoques e CMV",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma empresa tinha 100 unidades a R$ 10 cada e comprou mais 100 a R$ 12. Depois vendeu 150 unidades. Pelo método PEPS, o custo das mercadorias vendidas foi de",
+      "alternativas": [
+        "R$ 1.500.",
+        "R$ 1.600.",
+        "R$ 1.650.",
+        "R$ 1.700.",
+        "R$ 1.800."
+      ],
+      "gabarito": "B",
+      "explicacao": "No PEPS saem primeiro as mais antigas: 100 × 10 + 50 × 12 = 1.600. Pela média (R$ 11) daria 1.650. Pelo UEPS, 1.700, mas esse método não é aceito pelas normas contábeis.",
+      "fundamento": "CPC 16 (R1)",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-16",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Depreciação",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma máquina custou R$ 96.000, tem valor residual de R$ 6.000 e vida útil de 10 anos. Pelo método linear, após 3 anos completos de uso, o valor contábil é de",
+      "alternativas": [
+        "R$ 63.000.",
+        "R$ 67.200.",
+        "R$ 69.000.",
+        "R$ 72.000.",
+        "R$ 87.000."
+      ],
+      "gabarito": "C",
+      "explicacao": "Valor depreciável: 96 − 6 = 90 mil. Por ano: 9 mil. Em 3 anos: 27 mil. Valor contábil: 96 − 27 = 69 mil. Quem ignora o residual deprecia 9,6 mil por ano e chega em 67.200.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-17",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Depreciação",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um equipamento de R$ 60.000, sem valor residual e com vida útil de 5 anos, ficou disponível para uso em 1º de julho. A despesa de depreciação linear do ano que termina em 31 de dezembro é de",
+      "alternativas": [
+        "R$ 1.000.",
+        "R$ 5.000.",
+        "R$ 6.000.",
+        "R$ 10.000.",
+        "R$ 12.000."
+      ],
+      "gabarito": "C",
+      "explicacao": "60.000 ÷ 60 meses = 1.000 por mês. De julho a dezembro são 6 meses: 6.000. O valor de 12.000 seria o do ano cheio.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-18",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Depreciação",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um veículo custou R$ 50.000 e tem depreciação acumulada de R$ 35.000. Ele é vendido à vista por R$ 18.000. O resultado da venda é",
+      "alternativas": [
+        "ganho de R$ 18.000.",
+        "ganho de R$ 3.000.",
+        "perda de R$ 17.000.",
+        "ganho de R$ 15.000.",
+        "perda de R$ 32.000."
+      ],
+      "gabarito": "B",
+      "explicacao": "Compare o preço com o valor contábil, não com o custo. Valor contábil: 50 − 35 = 15 mil. Venda de 18 mil: ganho de 3 mil. A perda de 32 mil aparece para quem usa o custo original.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "contab-19",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "Contabilidade Geral",
+      "tema": "Depreciação",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Sobre a depreciação do imobilizado, assinale a afirmativa correta.",
+      "alternativas": [
+        "É calculada sobre o custo somado ao valor residual.",
+        "Para sempre que o bem fica ocioso, em qualquer método.",
+        "Começa quando o bem está disponível para uso, no local e nas condições previstas pela administração.",
+        "Alcança os terrenos, em regra pelo prazo de 50 anos.",
+        "Começa só quando o bem gera a primeira receita."
+      ],
+      "gabarito": "C",
+      "explicacao": "O marco é estar disponível para uso, não gerar receita. Ficar ocioso não interrompe a depreciação linear. Terreno, em regra, não se deprecia, porque tem vida útil ilimitada. O valor residual é subtraído do custo, não somado.",
+      "fundamento": "CPC 27",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

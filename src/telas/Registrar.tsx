@@ -1,17 +1,17 @@
 import { useState } from 'react';
 import { CampoData, CampoDisciplina, CampoNumero, CampoTexto, Confirmacao, Etiqueta, Nome, OpcoesConcurso, Vazio } from '../componentes/basicos';
 import { disciplinasDe, PERIODOS } from '../dados/concursos';
-import { excluirSessao, novoId, salvarSessao, sessoesDoBloco } from '../estado/acoes';
+import { excluirSessao, minutosDeTreino, novoId, salvarSessao, sessoesDoBloco } from '../estado/acoes';
 import { useApp } from '../estado/contexto';
 import type { Bloco, Estado, Sessao } from '../estado/tipos';
 import { blocosDoDia } from '../logica/cronograma';
 import { completa, horas, nomeDoDia } from '../logica/datas';
 
 function sessaoDoBloco(estado: Estado, b: Bloco): Sessao {
-  const existente = sessoesDoBloco(estado, b.chave)[0];
+  const existente = sessoesDoBloco(estado, b.chave).find((s) => s.origem !== 'treino');
   if (existente) return { ...existente, origem: existente.origem === 'marcado' ? 'manual' : existente.origem };
   return {
-    id: novoId(), data: b.data, concurso: b.concurso, disciplina: b.disciplina, minutos: b.minutos,
+    id: novoId(), data: b.data, concurso: b.concurso, disciplina: b.disciplina, minutos: Math.max(0, b.minutos - minutosDeTreino(estado, b.chave)),
     questoes: 0, certas: 0, obs: '', origem: 'manual', bloco: b.chave, criadaEm: new Date().toISOString(),
   };
 }
@@ -29,7 +29,7 @@ function lerBlocoDaURL(): string | null {
   return new URLSearchParams(location.hash.split('?')[1]).get('bloco');
 }
 
-const NOME_ORIGEM = { cronometro: 'Cronômetro', marcado: 'Tempo planejado', manual: '' };
+const NOME_ORIGEM = { cronometro: 'Cronômetro', marcado: 'Tempo planejado', manual: '', treino: 'Treino no app' };
 
 export function Registrar() {
   const { estado, mudar, hoje } = useApp();

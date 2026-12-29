@@ -1,0 +1,203 @@
+{
+  "materiais": [
+    {
+      "id": "aduaneiro-territorio",
+      "disciplina": "Legislação Aduaneira",
+      "temas": [
+        "Território e jurisdição"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Território aduaneiro e jurisdição",
+      "resumo": [
+        "Território aduaneiro é todo o território nacional. A jurisdição da aduana se divide em zona primária, onde a carga chega e sai, e zona secundária, todo o resto."
+      ],
+      "pontos": [
+        "Zona primária: áreas demarcadas em portos, aeroportos e pontos de fronteira alfandegados.",
+        "Zona secundária inclui águas territoriais e espaço aéreo.",
+        "Só local alfandegado pode receber carga, veículo ou viajante do exterior, em regra.",
+        "Porto seco é recinto alfandegado de uso público."
+      ],
+      "armadilhas": [
+        "Zona de vigilância aduaneira não é a mesma coisa que zona primária.",
+        "Ter voo internacional não basta: o local precisa ser alfandegado.",
+        "Águas e espaço aéreo são zona secundária, e isso costuma enganar."
+      ],
+      "quadro": {
+        "titulo": "Zona primária e secundária",
+        "colunas": [
+          "Primária",
+          "Secundária"
+        ],
+        "linhas": [
+          [
+            "Porto alfandegado",
+            "Interior do país"
+          ],
+          [
+            "Aeroporto alfandegado",
+            "Águas territoriais"
+          ],
+          [
+            "Ponto de fronteira alfandegado",
+            "Espaço aéreo"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Regulamento Aduaneiro (Decreto 6.759/2009)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm"
+        },
+        {
+          "nome": "Decreto-Lei 37/1966",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm"
+        }
+      ]
+    },
+    {
+      "id": "aduaneiro-imposto-despacho",
+      "disciplina": "Legislação Aduaneira",
+      "temas": [
+        "Imposto de importação",
+        "Despacho aduaneiro"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Imposto de importação e despacho",
+      "resumo": [
+        "O imposto nasce com a entrada da mercadoria estrangeira. Para calcular, na importação para consumo, vale a data de registro da declaração.",
+        "O despacho é o caminho da declaração até a liberação: registro, seleção de canal, conferência e desembaraço."
+      ],
+      "pontos": [
+        "Base de cálculo com alíquota ad valorem: valor aduaneiro, com frete e seguro internacionais.",
+        "Contribuinte é o importador. Transportador e depositário podem ser responsáveis.",
+        "Desembaraço registra a conclusão da conferência.",
+        "Revisão aduaneira acontece depois do desembaraço."
+      ],
+      "armadilhas": [
+        "Entrada é o fato gerador; registro da declaração é o momento do cálculo.",
+        "Canal amarelo é só documento. Vermelho é documento e mercadoria.",
+        "A LC 227/2026 revogou a base legal da multa de 1% por erro de classificação. Material antigo ainda a cita."
+      ],
+      "formulas": [
+        {
+          "nome": "Imposto ad valorem",
+          "expressao": "Valor aduaneiro × Alíquota"
+        }
+      ],
+      "quadro": {
+        "titulo": "Canais de conferência",
+        "colunas": [
+          "Canal",
+          "O que acontece"
+        ],
+        "linhas": [
+          [
+            "Verde",
+            "Desembaraço automático"
+          ],
+          [
+            "Amarelo",
+            "Exame de documentos"
+          ],
+          [
+            "Vermelho",
+            "Documentos e mercadoria"
+          ],
+          [
+            "Cinza",
+            "Também apura indícios de fraude"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Produto de R$ 5.000, frete de R$ 800, seguro de R$ 200, alíquota de 20%.",
+          "passos": [
+            "Valor aduaneiro: 5.000 + 800 + 200 = 6.000.",
+            "6.000 × 20%."
+          ],
+          "resposta": "Imposto de R$ 1.200."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Regulamento Aduaneiro (Decreto 6.759/2009)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm"
+        },
+        {
+          "nome": "Decreto-Lei 37/1966",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm"
+        }
+      ]
+    },
+    {
+      "id": "aduaneiro-regimes-infracoes",
+      "disciplina": "Legislação Aduaneira",
+      "temas": [
+        "Regimes aduaneiros especiais",
+        "Infrações e penalidades"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Regimes especiais e infrações",
+      "resumo": [
+        "Regimes aduaneiros especiais suspendem ou aliviam tributos enquanto uma condição é cumprida. O segredo é ligar cada regime à sua finalidade."
+      ],
+      "pontos": [
+        "Drawback: insumo para produto exportado. Modalidades: suspensão, isenção e restituição.",
+        "Admissão temporária: bem estrangeiro entra, fica por prazo e sai.",
+        "Trânsito: transporte sob controle. Entreposto: armazenagem sob controle.",
+        "Perdimento é a perda da mercadoria por dano ao Erário."
+      ],
+      "armadilhas": [
+        "Admissão temporária é de bem estrangeiro. Exportação temporária é de bem nacional.",
+        "Regra geral do abandono em zona primária: 90 dias da descarga sem iniciar o despacho.",
+        "Perdimento é sanção administrativa, não pena criminal."
+      ],
+      "quadro": {
+        "titulo": "Regime e finalidade",
+        "colunas": [
+          "Regime",
+          "Palavra-chave"
+        ],
+        "linhas": [
+          [
+            "Drawback",
+            "Exportar"
+          ],
+          [
+            "Admissão temporária",
+            "Entrar e voltar"
+          ],
+          [
+            "Exportação temporária",
+            "Sair e voltar"
+          ],
+          [
+            "Trânsito",
+            "Transportar"
+          ],
+          [
+            "Entreposto",
+            "Armazenar"
+          ]
+        ]
+      },
+      "links": [
+        {
+          "nome": "Regulamento Aduaneiro (Decreto 6.759/2009)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm"
+        },
+        {
+          "nome": "Decreto-Lei 1.455/1976",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1455.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { EditorBloco } from '../componentes/EditorBloco';
 import { GradeSemana } from '../componentes/GradeSemana';
 import { Barra, Quadrado } from '../componentes/basicos';
 import { Icone } from '../componentes/icones';
+import { QuestaoDoDia } from '../componentes/QuestaoDoDia';
 import { ListaDeRevisoes } from '../componentes/Revisoes';
 import { LISTA_CONCURSOS } from '../dados/concursos';
 import { FASES, INICIO_PLANO, METODO } from '../dados/fases';
@@ -153,7 +154,7 @@ function DiscursivaDaSemana({ segunda }: { segunda: string }) {
   );
 }
 
-export function Hoje({ aoAbrirCronometro }: { aoAbrirCronometro: () => void }) {
+export function Hoje() {
   const { estado, hoje } = useApp();
   const [editando, setEditando] = useState<Bloco | null>(null);
   const fase = faseDe(hoje);
@@ -182,7 +183,7 @@ export function Hoje({ aoAbrirCronometro }: { aoAbrirCronometro: () => void }) {
       )}
 
       <div className="hoje-colunas">
-        <div className="hoje-semana"><CartaoSemana estado={estado} segunda={segunda} hoje={hoje} /></div>
+        <div className="hoje-semana"><CartaoSemana estado={estado} segunda={segunda} hoje={hoje} /><QuestaoDoDia /></div>
 
         <section className="hoje-blocos" aria-labelledby="t-hoje">
           <header className="titulo-secao">
@@ -194,8 +195,6 @@ export function Hoje({ aoAbrirCronometro }: { aoAbrirCronometro: () => void }) {
             <CardBloco
               key={b.chave} bloco={b}
               aoEditar={() => setEditando(b)}
-              aoAbrirCronometro={aoAbrirCronometro}
-              aoCompletar={() => { location.hash = `#/registrar?bloco=${encodeURIComponent(b.chave)}`; }}
             />
           ))}
         </section>
@@ -216,7 +215,7 @@ export function Hoje({ aoAbrirCronometro }: { aoAbrirCronometro: () => void }) {
           <a href="#/cronograma">Ver outras semanas</a>
         </header>
         <DiscursivaDaSemana segunda={segunda} />
-        <GradeSemana segunda={segunda} aoEditar={setEditando} />
+        <GradeSemana segunda={segunda} verbo="Abrir" aoAbrir={(b) => { location.hash = `#/bloco?id=${encodeURIComponent(b.chave)}`; }} />
       </section>
       <Metodo />
       {editando && <EditorBloco bloco={editando} aoFechar={() => setEditando(null)} />}

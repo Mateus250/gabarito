@@ -1,0 +1,124 @@
+{
+  "materiais": [
+    {
+      "id": "titulos-prefixados",
+      "disciplina": "Finanças",
+      "temas": [
+        "Títulos prefixados",
+        "VPL e TIR"
+      ],
+      "concursos": [
+        "bacen"
+      ],
+      "titulo": "Títulos prefixados e valor no tempo",
+      "resumo": [
+        "No título prefixado sem cupom, o valor final é conhecido. O preço de hoje é esse valor trazido pela taxa de mercado.",
+        "A mesma ideia serve para projetos: trazer os fluxos a valor presente e comparar com o investimento."
+      ],
+      "pontos": [
+        "Taxa sobe, preço cai. Taxa cai, preço sobe.",
+        "Quanto maior o prazo, maior a oscilação do preço.",
+        "Quem leva até o vencimento recebe a taxa contratada.",
+        "VPL maior que zero indica que o projeto cria valor. TIR é a taxa que zera o VPL."
+      ],
+      "armadilhas": [
+        "Prefixado não é livre de oscilação: vender antes pode dar perda.",
+        "Somar os fluxos sem descontar no tempo não é VPL."
+      ],
+      "formulas": [
+        {
+          "nome": "Preço do título sem cupom",
+          "expressao": "PU = Valor final ÷ (1 + i)^t"
+        },
+        {
+          "nome": "Valor presente líquido",
+          "expressao": "Soma dos fluxos descontados − Investimento"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Título que paga R$ 1.000 em 1 ano. A taxa passa de 10% para 12%. O que acontece com o preço?",
+          "passos": [
+            "A 10%: 1.000 ÷ 1,10 = 909,09.",
+            "A 12%: 1.000 ÷ 1,12 = 892,86."
+          ],
+          "resposta": "O preço cai R$ 16,23."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Tesouro Direto",
+          "url": "https://www.tesourodireto.com.br/"
+        }
+      ]
+    },
+    {
+      "id": "risco-credito",
+      "disciplina": "Finanças",
+      "temas": [
+        "Risco de crédito",
+        "Risco e retorno"
+      ],
+      "concursos": [
+        "bacen"
+      ],
+      "titulo": "Risco de crédito e outros riscos",
+      "resumo": [
+        "Risco de crédito é a chance de a outra parte não cumprir o que deve. A perda esperada junta três medidas: chance de calote, quanto se perde e quanto está exposto."
+      ],
+      "pontos": [
+        "Mercado: oscilação de preços, juros e câmbio.",
+        "Liquidez: não conseguir pagar saídas ou vender um ativo sem grande perda.",
+        "Operacional: falha de processos, pessoas, sistemas ou eventos externos.",
+        "Diversificar reduz o risco específico, não o sistemático."
+      ],
+      "armadilhas": [
+        "Fraude interna é risco operacional, não de crédito.",
+        "Garantia reduz a perda em caso de calote, mas não a chance de ele acontecer."
+      ],
+      "formulas": [
+        {
+          "nome": "Perda esperada",
+          "expressao": "PD × LGD × EAD"
+        }
+      ],
+      "quadro": {
+        "titulo": "Siglas da perda esperada",
+        "colunas": [
+          "Sigla",
+          "O que é"
+        ],
+        "linhas": [
+          [
+            "PD",
+            "Probabilidade de inadimplência"
+          ],
+          [
+            "LGD",
+            "Parte que se perde no calote"
+          ],
+          [
+            "EAD",
+            "Valor exposto no momento do calote"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Carteira de R$ 200.000, PD de 5% e recuperação de 60% em caso de calote.",
+          "passos": [
+            "LGD: 100% − 60% = 40%.",
+            "0,05 × 0,40 × 200.000."
+          ],
+          "resposta": "Perda esperada de R$ 4.000."
+        }
+      ],
+      "links": [
+        {
+          "nome": "Banco Central: estabilidade financeira",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira"
+        }
+      ]
+    }
+  ]
+}

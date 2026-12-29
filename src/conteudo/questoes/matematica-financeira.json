@@ -1,0 +1,354 @@
+{
+  "questoes": [
+    {
+      "id": "matfin-01",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Juros simples",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um capital de R$ 5.000 é aplicado a juros simples de 2% ao mês durante 8 meses. Os juros recebidos são de",
+      "alternativas": [
+        "R$ 100,00.",
+        "R$ 400,00.",
+        "R$ 800,00.",
+        "R$ 858,30.",
+        "R$ 5.800,00."
+      ],
+      "gabarito": "C",
+      "explicacao": "J = C × i × t = 5.000 × 0,02 × 8 = 800. O valor de 5.800 é o montante, não os juros. 858,30 é o resultado aproximado a juros compostos.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-02",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Juros simples",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Aplicado a juros simples de 1,5% ao mês por 10 meses, um capital gerou montante de R$ 23.000. O capital era de",
+      "alternativas": [
+        "R$ 19.550.",
+        "R$ 19.818.",
+        "R$ 20.000.",
+        "R$ 21.500.",
+        "R$ 22.655."
+      ],
+      "gabarito": "C",
+      "explicacao": "M = C × (1 + 0,015 × 10) = 1,15 × C. Então C = 23.000 ÷ 1,15 = 20.000. Tirar 15% de 23.000 dá 19.550 e é a armadilha: os 15% incidem sobre o capital, não sobre o montante.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-03",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Juros simples",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "No regime de juros simples, a taxa mensal proporcional a 24% ao ano é de",
+      "alternativas": [
+        "0,24%.",
+        "1,81%.",
+        "2%.",
+        "2,4%.",
+        "12%."
+      ],
+      "gabarito": "C",
+      "explicacao": "Em juros simples, basta dividir: 24% ÷ 12 = 2% ao mês. 1,81% é a taxa mensal equivalente em juros compostos, outro conceito.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-04",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Juros compostos",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um capital de R$ 10.000 é aplicado a juros compostos de 10% ao ano por 3 anos. O montante é de",
+      "alternativas": [
+        "R$ 13.000.",
+        "R$ 13.100.",
+        "R$ 13.310.",
+        "R$ 13.331.",
+        "R$ 14.641."
+      ],
+      "gabarito": "C",
+      "explicacao": "10.000 × 1,1³ = 10.000 × 1,331 = 13.310. A juros simples seriam 13.000. 14.641 é o montante em 4 anos.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-05",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Juros compostos",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um mesmo capital é aplicado à mesma taxa anual, uma vez a juros simples e outra a juros compostos. Para prazo menor que um ano, com a convenção exponencial nos compostos, o montante",
+      "alternativas": [
+        "a juros simples é menor, mas a diferença some em um ano.",
+        "a juros simples é maior.",
+        "a juros compostos é maior.",
+        "depende do valor do capital aplicado.",
+        "é igual nos dois regimes."
+      ],
+      "gabarito": "B",
+      "explicacao": "Antes de completar um período da taxa, a reta dos juros simples passa acima da curva dos compostos. Em exatamente um período, empatam. Depois disso, os compostos ganham. O capital não muda essa relação.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-06",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Taxas equivalentes",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma aplicação paga 12% ao ano, com capitalização semestral. A taxa efetiva anual é de",
+      "alternativas": [
+        "6,00%.",
+        "12,00%.",
+        "12,36%.",
+        "12,55%.",
+        "12,68%."
+      ],
+      "gabarito": "C",
+      "explicacao": "Taxa por semestre: 12% ÷ 2 = 6%. Efetiva: 1,06² − 1 = 12,36%. 12% é a taxa nominal. 12,68% é o caso de capitalização mensal.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-07",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Taxas equivalentes",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "No regime de juros compostos, a taxa semestral equivalente a 21% ao ano é de",
+      "alternativas": [
+        "9,5%.",
+        "10,0%.",
+        "10,5%.",
+        "11,0%.",
+        "42,0%."
+      ],
+      "gabarito": "B",
+      "explicacao": "(1 + i)² = 1,21, logo 1 + i = 1,10 e i = 10%. Dividir por dois (10,5%) dá a taxa proporcional, que só vale em juros simples.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-08",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Taxa real",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um investimento rendeu 15,5% no ano em que a inflação foi de 5%. A taxa real foi de",
+      "alternativas": [
+        "3,1%.",
+        "9,5%.",
+        "10,0%.",
+        "10,5%.",
+        "20,5%."
+      ],
+      "gabarito": "C",
+      "explicacao": "1 + real = 1,155 ÷ 1,05 = 1,10, ou 10%. Subtrair (15,5 − 5 = 10,5%) é só aproximação, e a banca costuma deixar esse número entre as opções.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-09",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Taxa real",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Se a taxa nominal foi de 8% e a inflação de 10% no mesmo período, a taxa real foi de aproximadamente",
+      "alternativas": [
+        "−2,00%.",
+        "−1,82%.",
+        "1,85%.",
+        "2,00%.",
+        "18,80%."
+      ],
+      "gabarito": "B",
+      "explicacao": "1,08 ÷ 1,10 = 0,9818, ou −1,82%. O investidor perdeu poder de compra. −2% vem da subtração direta. 18,8% é a composição das duas taxas, que não faz sentido aqui.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-10",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Desconto",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um título de R$ 12.000 é descontado 3 meses antes do vencimento, por desconto comercial simples, à taxa de 2% ao mês. O valor recebido é de",
+      "alternativas": [
+        "R$ 11.280,00.",
+        "R$ 11.307,87.",
+        "R$ 11.320,75.",
+        "R$ 11.760,00.",
+        "R$ 12.720,00."
+      ],
+      "gabarito": "A",
+      "explicacao": "Desconto comercial incide sobre o valor nominal: 12.000 × 0,02 × 3 = 720. Recebe 11.280. O valor de 11.320,75 é o do desconto racional (12.000 ÷ 1,06).",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-11",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Desconto",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um título de R$ 11.000 vence em 5 meses. Pelo desconto racional simples, à taxa de 2% ao mês, o desconto é de",
+      "alternativas": [
+        "R$ 900.",
+        "R$ 1.000.",
+        "R$ 1.100.",
+        "R$ 1.210.",
+        "R$ 2.200."
+      ],
+      "gabarito": "B",
+      "explicacao": "Valor atual = 11.000 ÷ (1 + 0,02 × 5) = 10.000. Desconto = 1.000. O desconto comercial seria 11.000 × 0,10 = 1.100, porque incide sobre o valor nominal.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-12",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Desconto",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Um banco desconta um título de R$ 10.000 um mês antes do vencimento, cobrando desconto comercial de 4% ao mês. A taxa efetiva mensal da operação é de aproximadamente",
+      "alternativas": [
+        "3,85%.",
+        "4,00%.",
+        "4,17%.",
+        "4,40%.",
+        "9,60%."
+      ],
+      "gabarito": "C",
+      "explicacao": "O cliente recebe 9.600 e paga 10.000 depois de um mês: 400 ÷ 9.600 = 4,17%. A taxa efetiva é sempre maior que a de desconto comercial, porque o ganho é comparado com o que foi entregue, não com o nominal.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-13",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Sistemas de amortização",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um empréstimo de R$ 60.000 será pago em 12 parcelas mensais pelo SAC, com juros de 1% ao mês. O valor da segunda parcela é de",
+      "alternativas": [
+        "R$ 5.000.",
+        "R$ 5.331.",
+        "R$ 5.500.",
+        "R$ 5.550.",
+        "R$ 5.600."
+      ],
+      "gabarito": "D",
+      "explicacao": "Amortização constante: 60.000 ÷ 12 = 5.000. Na segunda parcela, o saldo é 55.000 e os juros são 550. Total: 5.550. A primeira parcela é que vale 5.600. 5.331 é a prestação aproximada na tabela Price.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "matfin-14",
+      "tipo": "multipla",
+      "concursos": [
+        "bacen",
+        "receita"
+      ],
+      "disciplina": "Matemática Financeira",
+      "tema": "Sistemas de amortização",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Comparando SAC e tabela Price, com mesmo valor, prazo e taxa positiva, é correto afirmar que",
+      "alternativas": [
+        "o total de juros pagos é maior na Price.",
+        "o saldo devedor cai mais rápido na Price no início.",
+        "a amortização é constante na Price.",
+        "as parcelas são constantes no SAC.",
+        "a primeira parcela é maior na Price."
+      ],
+      "gabarito": "A",
+      "explicacao": "No SAC amortiza-se mais no começo, o saldo cai antes e sobra menos juro. A primeira parcela é maior no SAC. Parcela constante é da Price; amortização constante é do SAC.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

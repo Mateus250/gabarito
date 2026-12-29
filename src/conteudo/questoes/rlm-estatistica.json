@@ -1,0 +1,454 @@
+{
+  "questoes": [
+    {
+      "id": "rlm-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Lógica proposicional",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A negação de \"João é auditor e Maria é analista\" é",
+      "alternativas": [
+        "Se João é auditor, então Maria é analista.",
+        "João não é auditor e Maria não é analista.",
+        "João não é auditor, e Maria é analista.",
+        "João não é auditor ou Maria não é analista.",
+        "João é auditor ou Maria é analista."
+      ],
+      "gabarito": "D",
+      "explicacao": "Para negar o \"e\", nega-se cada parte e troca-se por \"ou\". Basta uma das duas ser falsa. Manter o \"e\" é o erro mais cobrado.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Lógica proposicional",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A negação de \"Se chove, então a rua fica molhada\" é",
+      "alternativas": [
+        "Se não chove, então a rua não fica molhada.",
+        "Não chove e a rua não fica molhada.",
+        "Chove e a rua não fica molhada.",
+        "Não chove ou a rua fica molhada.",
+        "Se a rua não fica molhada, então não chove."
+      ],
+      "gabarito": "C",
+      "explicacao": "Nega-se o \"se... então\" mantendo a primeira parte E negando a segunda. \"Se a rua não fica molhada, então não chove\" é a contrapositiva, equivalente à frase original, e \"não chove ou a rua fica molhada\" também é equivalente.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Lógica proposicional",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "É logicamente equivalente a \"Se o contribuinte declara, então ele evita a multa\":",
+      "alternativas": [
+        "Se ele não declara, então não evita a multa.",
+        "Se ele evita a multa, então declara.",
+        "Ele declara ou não evita a multa.",
+        "Ele declara e evita a multa.",
+        "Se ele não evita a multa, então não declara."
+      ],
+      "gabarito": "E",
+      "explicacao": "É a contrapositiva: inverter e negar as duas partes. Só negar ou só inverter não mantém a equivalência.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Lógica proposicional",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A negação de \"Todo analista estuda à noite\" é",
+      "alternativas": [
+        "Algum analista não estuda à noite.",
+        "Nenhum analista estuda à noite.",
+        "Algum analista estuda à noite.",
+        "Todo analista estuda de dia.",
+        "Quem estuda à noite não é analista."
+      ],
+      "gabarito": "A",
+      "explicacao": "Para derrubar \"todo\", basta um caso contrário. \"Nenhum\" é exagero: vai além do necessário para negar.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Lógica proposicional",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Assinale a proposição falsa.",
+      "alternativas": [
+        "Se 9 é par, então 2 + 2 = 5.",
+        "2 + 2 = 4 ou 9 é par.",
+        "Se 2 + 2 = 4, então 9 é par.",
+        "Se 9 é par, então 2 + 2 = 4.",
+        "Se 2 + 2 = 4, então 9 é ímpar."
+      ],
+      "gabarito": "C",
+      "explicacao": "O \"se... então\" só é falso quando a primeira parte é verdadeira e a segunda é falsa. Com a primeira falsa, a frase inteira é verdadeira.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Argumentos",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Todos os auditores são concursados. Nenhum concursado é estagiário. Logo,",
+      "alternativas": [
+        "todo concursado é auditor.",
+        "algum estagiário é auditor.",
+        "nenhum auditor é estagiário.",
+        "quem não é estagiário é auditor.",
+        "algum auditor é estagiário."
+      ],
+      "gabarito": "C",
+      "explicacao": "Auditores estão dentro do grupo dos concursados, que não toca no dos estagiários. \"Todo concursado é auditor\" inverte a primeira frase, o que não é permitido.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Probabilidade",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma urna tem 5 bolas verdes, 3 amarelas e 2 azuis. Retirando duas bolas sem reposição, a probabilidade de as duas serem verdes é de",
+      "alternativas": [
+        "1/5.",
+        "2/9.",
+        "1/4.",
+        "2/5.",
+        "1/2."
+      ],
+      "gabarito": "B",
+      "explicacao": "5/10 × 4/9 = 20/90 = 2/9. Com reposição seria 1/4. Sem reposição, o total e o número de verdes diminuem na segunda retirada.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Probabilidade",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um dado honesto é lançado duas vezes. A probabilidade de sair 6 pelo menos uma vez é de",
+      "alternativas": [
+        "1/36.",
+        "1/6.",
+        "11/36.",
+        "1/3.",
+        "25/36."
+      ],
+      "gabarito": "C",
+      "explicacao": "Use o contrário: não sair 6 nas duas vezes é 5/6 × 5/6 = 25/36. Então 1 − 25/36 = 11/36. Somar 1/6 + 1/6 conta duas vezes o caso do duplo 6.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Probabilidade",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Em um concurso, 60% dos candidatos são mulheres. Foram aprovados 30% das mulheres e 20% dos homens. Sorteando uma pessoa aprovada, a probabilidade de ser mulher é de",
+      "alternativas": [
+        "9/50.",
+        "13/50.",
+        "3/10.",
+        "3/5.",
+        "9/13."
+      ],
+      "gabarito": "E",
+      "explicacao": "Em 100 candidatos: 60 mulheres, 18 aprovadas; 40 homens, 8 aprovados. Total de aprovados: 26. Mulheres: 18/26 = 9/13. O total passa a ser só o de aprovados.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Contagem",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "De um grupo de 8 servidores, quantas comissões de 3 pessoas, sem cargos definidos, podem ser formadas?",
+      "alternativas": [
+        "24",
+        "56",
+        "168",
+        "336",
+        "512"
+      ],
+      "gabarito": "B",
+      "explicacao": "A ordem não importa: combinação. 8 × 7 × 6 ÷ 6 = 56. Com 336, a conta foi de arranjo, que serviria se houvesse presidente, vice e secretário.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Porcentagem",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um preço sobe 20% e depois cai 20%. Em relação ao valor inicial, ele",
+      "alternativas": [
+        "caiu 20%.",
+        "caiu 2%.",
+        "subiu 4%.",
+        "caiu 4%.",
+        "não mudou."
+      ],
+      "gabarito": "D",
+      "explicacao": "1,20 × 0,80 = 0,96: queda de 4%. A redução incide sobre um valor maior, por isso os percentuais não se anulam.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Porcentagem",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Depois de um desconto de 25%, um produto custa R$ 180. O preço antes do desconto era de",
+      "alternativas": [
+        "R$ 205.",
+        "R$ 225.",
+        "R$ 235.",
+        "R$ 240.",
+        "R$ 255."
+      ],
+      "gabarito": "D",
+      "explicacao": "180 é 75% do preço: 180 ÷ 0,75 = 240. Somar 25% sobre 180 (225) é a armadilha, porque o desconto foi calculado sobre o preço cheio.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Média, mediana e moda",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A média de 5 números é 12. Incluindo o número 18, a média dos 6 números passa a ser de",
+      "alternativas": [
+        "12.",
+        "13.",
+        "14.",
+        "15.",
+        "18."
+      ],
+      "gabarito": "B",
+      "explicacao": "Soma dos 5: 60. Com o novo número: 78. 78 ÷ 6 = 13. Fazer a média de 12 e 18 (15) ignora que o 12 representa cinco números.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Média, mediana e moda",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A mediana do conjunto 15, 3, 21, 8, 12, 7 é",
+      "alternativas": [
+        "8.",
+        "10.",
+        "11.",
+        "12.",
+        "14,5."
+      ],
+      "gabarito": "B",
+      "explicacao": "Primeiro ordene: 3, 7, 8, 12, 15, 21. Com quantidade par, a mediana é a média dos dois centrais: (8 + 12) ÷ 2 = 10. Sem ordenar, dá 14,5. 11 é a média do conjunto.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-15",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Média, mediana e moda",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Em uma equipe de 9 pessoas com salários parecidos, um diretor com salário muito alto é incluído. O efeito mais forte será sobre",
+      "alternativas": [
+        "a moda.",
+        "a média.",
+        "a mediana e a moda, igualmente.",
+        "a mediana.",
+        "nenhuma das três medidas."
+      ],
+      "gabarito": "B",
+      "explicacao": "A média usa todos os valores e é puxada por extremos. A mediana depende da posição e quase não muda. Por isso se usa mediana para renda.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-16",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Dispersão",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A variância populacional do conjunto 4, 6, 8, 10, 12 é",
+      "alternativas": [
+        "2,8.",
+        "4.",
+        "8.",
+        "10.",
+        "40."
+      ],
+      "gabarito": "C",
+      "explicacao": "Média 8. Desvios ao quadrado: 16, 4, 0, 4, 16, soma 40. 40 ÷ 5 = 8. Dividir por 4 (10) é a variância amostral. 2,8 é o desvio padrão aproximado.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-17",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Dispersão",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Todos os valores de um conjunto são aumentados em 5 unidades. Então",
+      "alternativas": [
+        "a média e a variância não mudam.",
+        "a média não muda e o desvio padrão aumenta 5.",
+        "o desvio padrão é multiplicado por 5.",
+        "a média e o desvio padrão aumentam 5.",
+        "a média aumenta 5 e o desvio padrão não muda."
+      ],
+      "gabarito": "E",
+      "explicacao": "Somar uma constante desloca o conjunto inteiro, sem espalhar mais. O desvio padrão só muda quando se multiplica.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "rlm-18",
+      "tipo": "multipla",
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "disciplina": "RLM/Estatística",
+      "tema": "Proporcionalidade",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Seis analistas concluem um trabalho em 10 dias. No mesmo ritmo, quatro analistas concluiriam em",
+      "alternativas": [
+        "6 dias.",
+        "8 dias.",
+        "12 dias.",
+        "15 dias.",
+        "20 dias."
+      ],
+      "gabarito": "D",
+      "explicacao": "Grandezas inversas: menos gente, mais dias. 6 × 10 = 60 dias de trabalho; 60 ÷ 4 = 15. Tratar como direta dá quase 7 dias, o que não faz sentido.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

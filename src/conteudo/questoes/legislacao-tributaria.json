@@ -1,0 +1,404 @@
+{
+  "questoes": [
+    {
+      "id": "legtrib-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Impostos federais",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Sobre o IPI, a Constituição determina que ele",
+      "alternativas": [
+        "seja facultativamente seletivo e sempre cumulativo.",
+        "seja seletivo, não cumulativo e não incida sobre produtos destinados ao exterior.",
+        "tenha alíquotas alteradas apenas por lei complementar.",
+        "pertença integralmente aos Municípios.",
+        "seja progressivo, cumulativo e incida sobre exportações."
+      ],
+      "gabarito": "B",
+      "explicacao": "A seletividade do IPI é obrigatória, conforme a essencialidade do produto. Ele é não cumulativo e não alcança exportações. As alíquotas podem ser alteradas por ato do Executivo, nos limites da lei.",
+      "fundamento": "CF, art. 153, §§ 1º e 3º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Impostos federais",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um decreto aumenta hoje a alíquota do IPI de um produto, dentro dos limites da lei. O aumento",
+      "alternativas": [
+        "só vale no ano seguinte.",
+        "vale imediatamente.",
+        "é inválido, porque alíquota só muda por lei.",
+        "só vale no ano seguinte e depois de 90 dias.",
+        "pode valer no mesmo ano, mas só depois de 90 dias."
+      ],
+      "gabarito": "E",
+      "explicacao": "O IPI é exceção à anterioridade anual, mas não à de 90 dias. O Executivo pode alterar as alíquotas de II, IE, IPI e IOF nos limites da lei. Imediato só para II, IE e IOF.",
+      "fundamento": "CF, art. 150, III e § 1º, e art. 153, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Impostos federais",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma lei que aumenta o imposto de renda é publicada em 15 de dezembro. Quanto à anterioridade, ela pode alcançar fatos geradores",
+      "alternativas": [
+        "só depois de 1º de janeiro e de 90 dias, o que vier por último.",
+        "só depois de 90 dias da publicação.",
+        "só a partir do segundo ano seguinte.",
+        "a partir da data da publicação.",
+        "a partir de 1º de janeiro do ano seguinte."
+      ],
+      "gabarito": "E",
+      "explicacao": "O IR respeita a anterioridade anual, mas é exceção à de 90 dias. É o contrário do IPI. Vale decorar esse par, porque a banca troca um pelo outro.",
+      "fundamento": "CF, art. 150, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Imposto de renda",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Dizer que o imposto de renda segue o critério da universalidade significa que ele",
+      "alternativas": [
+        "é cobrado em todos os países com tratado.",
+        "alcança todas as rendas e proventos, qualquer que seja a origem.",
+        "tem uma única alíquota para todos.",
+        "alcança todas as pessoas, sem distinção.",
+        "tem alíquotas maiores para rendas maiores."
+      ],
+      "gabarito": "B",
+      "explicacao": "Universalidade olha para a renda. Generalidade olha para as pessoas. Progressividade é o aumento da alíquota conforme a base. Os três critérios são obrigatórios.",
+      "fundamento": "CF, art. 153, § 2º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Imposto de renda",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Segundo o CTN, o fato gerador do imposto de renda é",
+      "alternativas": [
+        "a transferência de renda para o exterior.",
+        "a entrega da declaração anual de ajuste.",
+        "o acúmulo de patrimônio acima do limite legal.",
+        "a aquisição da disponibilidade econômica ou jurídica de renda ou proventos.",
+        "somente o recebimento em dinheiro da renda."
+      ],
+      "gabarito": "D",
+      "explicacao": "Basta a disponibilidade econômica ou jurídica; não precisa haver dinheiro em mãos. A declaração é obrigação acessória, não fato gerador. A denominação da receita também não importa.",
+      "fundamento": "CTN, art. 43",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Imposto de renda",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "A base de cálculo do IRPJ pode ser apurada, conforme o caso, pelo lucro",
+      "alternativas": [
+        "real, presumido ou arbitrado.",
+        "arbitrado, contábil ou financeiro.",
+        "real, estimado ou retido.",
+        "presumido, líquido ou distribuído.",
+        "real, bruto ou operacional."
+      ],
+      "gabarito": "A",
+      "explicacao": "O CTN fala em montante real, arbitrado ou presumido da renda. Lucro bruto, operacional e distribuído são conceitos contábeis, não formas de apuração do IRPJ.",
+      "fundamento": "CTN, art. 44",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "ITR",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Sobre o ITR, assinale a afirmativa correta.",
+      "alternativas": [
+        "Incide sobre pequenas glebas rurais, mesmo exploradas por quem não tem outro imóvel.",
+        "Pode ser fiscalizado e cobrado pelo Município que optar, sem redução do imposto nem renúncia fiscal.",
+        "É imposto municipal quando o imóvel fica em área urbana.",
+        "É proibido que tenha alíquotas progressivas.",
+        "Só pode ser cobrado pela União, sem exceção."
+      ],
+      "gabarito": "B",
+      "explicacao": "O ITR é da União, mas a Constituição admite que o Município opte por fiscalizar e cobrar. Ele deve ser progressivo, para desestimular terras improdutivas, e não incide sobre a pequena gleba de quem não tem outro imóvel. Imóvel urbano paga IPTU.",
+      "fundamento": "CF, art. 153, § 4º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "IOF",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O IOF pode ter a alíquota aumentada por decreto e ser cobrado imediatamente porque",
+      "alternativas": [
+        "é uma contribuição da seguridade social.",
+        "sua receita pertence ao Banco Central.",
+        "é uma taxa, e taxas não seguem a anterioridade.",
+        "é exceção à legalidade estrita na alíquota e às duas anterioridades.",
+        "incide apenas sobre pessoas jurídicas."
+      ],
+      "gabarito": "D",
+      "explicacao": "IOF, II e IE são instrumentos de política econômica: o Executivo muda alíquotas nos limites da lei, sem esperar o ano seguinte nem 90 dias. O IOF é imposto, não taxa nem contribuição.",
+      "fundamento": "CF, art. 150, § 1º, e art. 153, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Contribuições",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma lei que aumenta a CSLL é publicada em 10 de março. O aumento pode ser exigido",
+      "alternativas": [
+        "depois de 90 dias da publicação, no mesmo ano.",
+        "imediatamente.",
+        "depois de 1º de janeiro e de 90 dias, cumulativamente.",
+        "só em 1º de janeiro do ano seguinte.",
+        "depois de 45 dias da publicação."
+      ],
+      "gabarito": "A",
+      "explicacao": "As contribuições para a seguridade social seguem só o prazo de 90 dias. A Constituição afasta expressamente a anterioridade anual para elas.",
+      "fundamento": "CF, art. 195, § 6º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Contribuições",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Sobre a Cide-Combustíveis, é correto afirmar que sua alíquota",
+      "alternativas": [
+        "só pode ser elevada por emenda constitucional.",
+        "pode ser reduzida e restabelecida por ato do Executivo, sem esperar o ano seguinte.",
+        "é fixada pelos Estados, por convênio.",
+        "não pode ser diferente por produto ou uso.",
+        "só pode ser alterada por lei complementar."
+      ],
+      "gabarito": "B",
+      "explicacao": "A Constituição permite reduzir e restabelecer a alíquota por ato do Executivo, afastando a anterioridade anual nesse caso. Também permite alíquotas diferentes por produto ou uso.",
+      "fundamento": "CF, art. 177, § 4º, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Reforma tributária",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "A CBS é",
+      "alternativas": [
+        "imposto dos Estados que substitui o ICMS.",
+        "contribuição dos Estados para a saúde.",
+        "taxa federal cobrada sobre serviços digitais.",
+        "contribuição federal que substitui PIS e Cofins.",
+        "imposto dos Municípios que substitui o ISS."
+      ],
+      "gabarito": "D",
+      "explicacao": "A CBS é da União. O IBS, de Estados, DF e Municípios, é que substitui ICMS e ISS. As duas formam o IVA dual e seguem as mesmas regras gerais.",
+      "fundamento": "CF, arts. 149-B e 195, V",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Reforma tributária",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Sobre o IBS, assinale a afirmativa correta.",
+      "alternativas": [
+        "Cada ente cria sua própria lei com base de cálculo diferente.",
+        "É cumulativo, para simplificar a cobrança.",
+        "Incide sobre as exportações, com alíquota reduzida.",
+        "A competência é compartilhada entre Estados, DF e Municípios, e a cobrança soma as alíquotas do Estado e do Município de destino.",
+        "A competência é da União, que reparte a receita com os Municípios."
+      ],
+      "gabarito": "D",
+      "explicacao": "O IBS é compartilhado, cobrado no destino, não cumulativo e não incide sobre exportações. A legislação é única em todo o país; cada ente fixa apenas a própria alíquota.",
+      "fundamento": "CF, art. 156-A, § 1º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Reforma tributária",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "O Imposto Seletivo, previsto na Constituição, incide sobre",
+      "alternativas": [
+        "bens e serviços prejudiciais à saúde ou ao meio ambiente.",
+        "bens essenciais, com alíquota reduzida.",
+        "movimentações financeiras de alto valor.",
+        "grandes fortunas.",
+        "produtos importados sem similar nacional."
+      ],
+      "gabarito": "A",
+      "explicacao": "É um imposto federal criado para desestimular consumo nocivo. Grandes fortunas têm previsão própria, em outro inciso. Bem essencial é o oposto do alvo do tributo.",
+      "fundamento": "CF, art. 153, VIII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Reforma tributária",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Assinale a característica do Imposto Seletivo.",
+      "alternativas": [
+        "Integra sua própria base de cálculo.",
+        "Incide sobre exportações.",
+        "Incide uma única vez sobre o bem ou serviço.",
+        "Incide sobre energia elétrica e telecomunicações.",
+        "É de competência dos Estados."
+      ],
+      "gabarito": "C",
+      "explicacao": "O Seletivo é monofásico: incide uma vez só. Não alcança exportações, energia elétrica nem telecomunicações, não integra a própria base e é da União.",
+      "fundamento": "CF, art. 153, § 6º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-15",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Reforma tributária",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Pela transição da reforma do consumo, a partir de 2027",
+      "alternativas": [
+        "o IPI é extinto para todos os produtos, inclusive os da Zona Franca de Manaus.",
+        "PIS e Cofins convivem com a CBS até 2033.",
+        "o IBS passa a ser cobrado com alíquota cheia.",
+        "o ICMS e o ISS são extintos de imediato.",
+        "a CBS e o Imposto Seletivo passam a ser cobrados, e PIS e Cofins são extintos."
+      ],
+      "gabarito": "E",
+      "explicacao": "Em 2027 entram CBS cheia e Seletivo, e saem PIS e Cofins. O IPI vai a zero, salvo para produtos que concorrem com a Zona Franca de Manaus. ICMS e ISS diminuem aos poucos e só acabam em 2033.",
+      "fundamento": "ADCT, arts. 126 a 129",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legtrib-16",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Tributária",
+      "tema": "Simples Nacional",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O Simples Nacional é um regime",
+      "alternativas": [
+        "opcional para o contribuinte, com recolhimento unificado de tributos dos três níveis.",
+        "criado por decreto da Receita Federal.",
+        "exclusivo de tributos federais.",
+        "obrigatório para toda microempresa.",
+        "que dispensa qualquer obrigação acessória."
+      ],
+      "gabarito": "A",
+      "explicacao": "A Constituição prevê regime único e opcional, criado por lei complementar (LC 123/2006). Ele reúne tributos federais, estaduais e municipais. As obrigações acessórias são simplificadas, não eliminadas.",
+      "fundamento": "CF, art. 146, § 1º; LC 123/2006",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

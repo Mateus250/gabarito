@@ -6,6 +6,7 @@ import './estilos/base.css';
 import './estilos/layout.css';
 import './estilos/componentes.css';
 import './estilos/telas.css';
+import './estilos/estudo.css';
 
 createRoot(document.getElementById('app')!).render(
   <StrictMode>

@@ -1,0 +1,404 @@
+{
+  "questoes": [
+    {
+      "id": "legadu-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Território e jurisdição",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O território aduaneiro compreende",
+      "alternativas": [
+        "apenas portos, aeroportos e pontos de fronteira.",
+        "apenas a zona primária.",
+        "a zona primária e a faixa de fronteira.",
+        "todo o território nacional.",
+        "o território nacional, exceto a Zona Franca de Manaus."
+      ],
+      "gabarito": "D",
+      "explicacao": "Todo o território nacional é território aduaneiro. Portos, aeroportos e fronteiras alfandegados são só a zona primária, uma parte dele. A Zona Franca tem regime próprio, mas não sai do território.",
+      "fundamento": "Decreto 6.759/2009, art. 2º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Território e jurisdição",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Pertencem à zona secundária",
+      "alternativas": [
+        "a área aquática contínua dos portos alfandegados.",
+        "a área dos aeroportos alfandegados.",
+        "as águas territoriais e o espaço aéreo.",
+        "os pontos de fronteira alfandegados.",
+        "a área terrestre dos portos alfandegados."
+      ],
+      "gabarito": "C",
+      "explicacao": "A zona primária é formada pelas áreas demarcadas em portos (terrestre ou aquática), aeroportos e pontos de fronteira alfandegados. O resto do território, com águas territoriais e espaço aéreo, é zona secundária.",
+      "fundamento": "Decreto 6.759/2009, art. 3º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Território e jurisdição",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Portos secos são",
+      "alternativas": [
+        "pontos de fronteira desativados.",
+        "portos fluviais sem fiscalização permanente.",
+        "recintos alfandegados de uso público, para movimentação, armazenagem e despacho de mercadorias.",
+        "áreas particulares livres de controle aduaneiro.",
+        "lojas francas instaladas em aeroportos."
+      ],
+      "gabarito": "C",
+      "explicacao": "No porto seco se movimenta, armazena e despacha carga sob controle aduaneiro, perto de quem importa ou exporta. É recinto alfandegado, então o controle existe. Não tem relação com rio nem com loja franca.",
+      "fundamento": "Decreto 6.759/2009, art. 11",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Território e jurisdição",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Em regra, a entrada de mercadorias procedentes do exterior só pode ocorrer",
+      "alternativas": [
+        "por portos, aeroportos ou pontos de fronteira alfandegados.",
+        "por qualquer porto ou aeroporto com voo internacional.",
+        "por local escolhido pelo importador, com aviso prévio.",
+        "por recintos privados cadastrados no Município.",
+        "pelas capitais dos Estados de fronteira."
+      ],
+      "gabarito": "A",
+      "explicacao": "O alfandegamento é o que autoriza a chegada de mercadorias, veículos e viajantes do exterior com controle aduaneiro. Ter estrutura internacional, sem alfandegamento, não basta.",
+      "fundamento": "Decreto 6.759/2009, arts. 5º e 8º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Imposto de importação",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O fato gerador do imposto de importação é",
+      "alternativas": [
+        "a chegada da mercadoria ao estabelecimento do importador.",
+        "a venda da mercadoria no mercado interno.",
+        "a assinatura do contrato de câmbio.",
+        "a entrada de mercadoria estrangeira no território aduaneiro.",
+        "o embarque da mercadoria no exterior."
+      ],
+      "gabarito": "D",
+      "explicacao": "O que importa é a entrada no território aduaneiro. Contrato, embarque e venda são etapas do negócio, mas não geram o imposto.",
+      "fundamento": "Decreto 6.759/2009, art. 72",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Imposto de importação",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma mercadoria chega ao porto em 5 de maio e a declaração para consumo é registrada em 20 de maio. Entre as datas, a alíquota do imposto de importação muda. Aplica-se a alíquota vigente",
+      "alternativas": [
+        "em 5 de maio, data da chegada ao porto.",
+        "em 20 de maio, data do registro da declaração.",
+        "na data mais favorável ao importador.",
+        "na data do desembaraço.",
+        "na data do embarque no exterior."
+      ],
+      "gabarito": "B",
+      "explicacao": "O fato gerador é a entrada, mas, para calcular o imposto na importação para consumo, a lei o considera ocorrido no registro da declaração. Não existe escolha pela data mais vantajosa.",
+      "fundamento": "Decreto 6.759/2009, art. 73, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Imposto de importação",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma mercadoria tem preço de R$ 10.000, frete internacional de R$ 1.000 e seguro internacional de R$ 200. Com alíquota ad valorem de 10%, o imposto de importação é de",
+      "alternativas": [
+        "R$ 1.000.",
+        "R$ 1.020.",
+        "R$ 1.100.",
+        "R$ 1.120.",
+        "R$ 1.200."
+      ],
+      "gabarito": "D",
+      "explicacao": "Com alíquota ad valorem, a base é o valor aduaneiro, que inclui frete e seguro internacionais: 11.200 × 10% = 1.120. Usar só o preço da mercadoria (1.000) é o erro mais comum.",
+      "fundamento": "Decreto 6.759/2009, arts. 75 e 77",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-08",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Imposto de importação",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "É contribuinte do imposto de importação",
+      "alternativas": [
+        "o depositário do recinto alfandegado.",
+        "o importador, isto é, quem promove a entrada da mercadoria estrangeira.",
+        "o transportador, em qualquer situação.",
+        "o exportador estrangeiro.",
+        "o consumidor final do produto importado."
+      ],
+      "gabarito": "B",
+      "explicacao": "Contribuinte é o importador, além do destinatário de remessa postal e do adquirente de mercadoria entrepostada. Transportador e depositário podem ser responsáveis, em hipóteses próprias, mas não contribuintes.",
+      "fundamento": "Decreto 6.759/2009, arts. 104 e 105",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-09",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Despacho aduaneiro",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "O desembaraço aduaneiro na importação é",
+      "alternativas": [
+        "a revisão feita depois da entrega da mercadoria.",
+        "o pagamento do frete ao transportador.",
+        "a verificação física obrigatória de toda carga.",
+        "o ato pelo qual se registra a conclusão da conferência aduaneira.",
+        "o registro da declaração de importação."
+      ],
+      "gabarito": "D",
+      "explicacao": "O despacho começa com o registro da declaração, passa pela conferência e termina com o desembaraço. A verificação física depende do canal. A revisão aduaneira vem depois do desembaraço.",
+      "fundamento": "Decreto 6.759/2009, art. 571",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-10",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Despacho aduaneiro",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Na importação, a carga selecionada para o canal vermelho",
+      "alternativas": [
+        "recebe pena de perdimento.",
+        "passa por exame documental e verificação da mercadoria.",
+        "passa só por exame documental.",
+        "é devolvida ao exterior.",
+        "é desembaraçada automaticamente."
+      ],
+      "gabarito": "B",
+      "explicacao": "Verde: desembaraço automático. Amarelo: exame de documentos. Vermelho: documentos e mercadoria. Cinza: também se apuram indícios de fraude. Canal é seleção para conferência, não punição.",
+      "fundamento": "IN SRF 680/2006, art. 21",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-11",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Despacho aduaneiro",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Depois do desembaraço, a Receita Federal descobre erro na classificação da mercadoria e apura a regularidade do pagamento. Esse procedimento é",
+      "alternativas": [
+        "o despacho para consumo.",
+        "a revisão aduaneira.",
+        "o entreposto aduaneiro.",
+        "a vistoria prévia.",
+        "o trânsito aduaneiro."
+      ],
+      "gabarito": "B",
+      "explicacao": "Revisão aduaneira é a apuração feita após o desembaraço, dentro do prazo legal, sobre pagamento, benefícios e exatidão das informações. O desembaraço não impede cobrança posterior.",
+      "fundamento": "Decreto 6.759/2009, art. 638",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-12",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Regimes aduaneiros especiais",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma indústria importa insumos com suspensão de tributos, assumindo o compromisso de usá-los em produto que será exportado. O regime é",
+      "alternativas": [
+        "admissão temporária.",
+        "loja franca.",
+        "drawback, na modalidade suspensão.",
+        "trânsito aduaneiro.",
+        "entreposto aduaneiro."
+      ],
+      "gabarito": "C",
+      "explicacao": "Drawback é incentivo à exportação ligado a insumos. Na modalidade suspensão, o benefício vem antes, com compromisso de exportar. Admissão temporária é para bem que entra e volta, sem virar insumo.",
+      "fundamento": "Decreto 6.759/2009, art. 383, I",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-13",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Regimes aduaneiros especiais",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma orquestra estrangeira traz instrumentos para uma turnê e os levará de volta. O regime adequado é",
+      "alternativas": [
+        "exportação temporária.",
+        "drawback.",
+        "entreposto aduaneiro.",
+        "importação para consumo.",
+        "admissão temporária."
+      ],
+      "gabarito": "E",
+      "explicacao": "O bem estrangeiro entra, fica por prazo fixado e sai: admissão temporária. Exportação temporária é o caminho inverso, com bem nacional que sai e volta.",
+      "fundamento": "Decreto 6.759/2009, art. 353",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-14",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Regimes aduaneiros especiais",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "O regime que permite transportar mercadoria sob controle aduaneiro, de um ponto a outro do território, com suspensão de tributos, é o",
+      "alternativas": [
+        "depósito afiançado.",
+        "entreposto aduaneiro.",
+        "drawback isenção.",
+        "trânsito aduaneiro.",
+        "despacho para consumo."
+      ],
+      "gabarito": "D",
+      "explicacao": "Trânsito é transporte sob controle. Entreposto é armazenagem. É comum a banca trocar os dois.",
+      "fundamento": "Decreto 6.759/2009, art. 315",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-15",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Infrações e penalidades",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma loja expõe à venda mercadoria estrangeira sem prova de importação regular. A penalidade própria dessa situação é",
+      "alternativas": [
+        "a advertência, como única sanção possível.",
+        "a devolução da mercadoria ao fornecedor.",
+        "a prisão administrativa do dono.",
+        "o perdimento da mercadoria.",
+        "a cassação do registro da empresa na Junta Comercial."
+      ],
+      "gabarito": "D",
+      "explicacao": "Mercadoria estrangeira sem prova de importação regular está sujeita a perdimento, por dano ao Erário. A Receita não decreta prisão administrativa nem cancela registro em Junta Comercial.",
+      "fundamento": "DL 37/1966, art. 105, X; DL 1.455/1976, art. 23",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "legadu-16",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Legislação Aduaneira",
+      "tema": "Infrações e penalidades",
+      "nivel": "dificil",
+      "estilo": "FGV",
+      "enunciado": "Em regra, considera-se abandonada a mercadoria importada que fica em recinto alfandegado de zona primária sem que o despacho seja iniciado no prazo de",
+      "alternativas": [
+        "90 dias da descarga.",
+        "1 ano da descarga.",
+        "15 dias da descarga.",
+        "30 dias da descarga.",
+        "180 dias da descarga."
+      ],
+      "gabarito": "A",
+      "explicacao": "A regra geral é de 90 dias após a descarga. Outros prazos valem para situações específicas, como despacho interrompido por ação do importador e bagagem. O abandono pode levar ao perdimento.",
+      "fundamento": "DL 1.455/1976, art. 23, II; Decreto 6.759/2009, art. 642",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "materiais": [
+    {
+      "id": "logica-negacao",
+      "disciplina": "RLM/Estatística",
+      "temas": [
+        "Lógica proposicional",
+        "Argumentos"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Lógica: conectivos, negação e equivalência",
+      "resumo": [
+        "A maior parte das questões de lógica se resolve com três ideias: quando cada conectivo é falso, como se nega e como se reescreve o \"se... então\"."
+      ],
+      "pontos": [
+        "\"E\" só é verdadeiro se tudo for verdadeiro.",
+        "\"Ou\" só é falso se tudo for falso.",
+        "\"Se A, então B\" só é falso com A verdadeiro e B falso.",
+        "Equivalências do \"se A, então B\": \"se não B, então não A\" e \"não A ou B\"."
+      ],
+      "armadilhas": [
+        "A negação do \"se... então\" não tem \"se\": é \"A e não B\".",
+        "A negação de \"todo\" é \"algum não\", nunca \"nenhum\".",
+        "Inverter \"se A, então B\" para \"se B, então A\" não mantém o sentido."
+      ],
+      "quadro": {
+        "titulo": "Como negar",
+        "colunas": [
+          "Frase",
+          "Negação"
+        ],
+        "linhas": [
+          [
+            "A e B",
+            "Não A ou não B"
+          ],
+          [
+            "A ou B",
+            "Não A e não B"
+          ],
+          [
+            "Se A, então B",
+            "A e não B"
+          ],
+          [
+            "Todo A é B",
+            "Algum A não é B"
+          ],
+          [
+            "Algum A é B",
+            "Nenhum A é B"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Negue: \"Se estudo, então passo\".",
+          "passos": [
+            "Mantenha a primeira parte: estudo.",
+            "Troque por \"e\".",
+            "Negue a segunda: não passo."
+          ],
+          "resposta": "\"Estudo e não passo.\""
+        }
+      ]
+    },
+    {
+      "id": "probabilidade-contagem",
+      "disciplina": "RLM/Estatística",
+      "temas": [
+        "Probabilidade",
+        "Contagem"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Probabilidade e contagem",
+      "resumo": [
+        "Probabilidade é casos favoráveis sobre casos possíveis, quando todos têm a mesma chance. Contagem ajuda a achar esses números."
+      ],
+      "pontos": [
+        "\"E\" em sequência: multiplique. Sem reposição, atualize os totais.",
+        "\"Pelo menos um\": calcule 1 menos a chance de nenhum.",
+        "Ordem não importa: combinação. Ordem importa: arranjo.",
+        "Condicional: o total passa a ser só o grupo informado."
+      ],
+      "armadilhas": [
+        "Somar probabilidades conta duas vezes quando os eventos podem ocorrer juntos.",
+        "Comissão sem cargos é combinação. Com cargos, arranjo."
+      ],
+      "formulas": [
+        {
+          "nome": "Probabilidade",
+          "expressao": "Favoráveis ÷ Possíveis"
+        },
+        {
+          "nome": "Pelo menos um",
+          "expressao": "1 − P(nenhum)"
+        },
+        {
+          "nome": "Combinação",
+          "expressao": "n! ÷ (p! × (n − p)!)"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Moeda lançada 3 vezes. Chance de sair pelo menos uma cara?",
+          "passos": [
+            "Nenhuma cara: 1/2 × 1/2 × 1/2 = 1/8.",
+            "1 − 1/8."
+          ],
+          "resposta": "7/8."
+        }
+      ]
+    },
+    {
+      "id": "estatistica-porcentagem",
+      "disciplina": "RLM/Estatística",
+      "temas": [
+        "Porcentagem",
+        "Média, mediana e moda",
+        "Dispersão",
+        "Proporcionalidade"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Porcentagem e estatística básica",
+      "resumo": [
+        "Média resume pelo total, mediana pela posição e moda pela frequência. Dispersão diz o quanto os valores se afastam da média."
+      ],
+      "pontos": [
+        "Aumento de 20%: multiplique por 1,20. Desconto de 20%: por 0,80.",
+        "Mediana exige ordenar. Com quantidade par, faça a média dos dois centrais.",
+        "Valor extremo puxa a média, quase não mexe na mediana.",
+        "Somar constante não muda o desvio padrão. Multiplicar, sim."
+      ],
+      "armadilhas": [
+        "Subir 20% e cair 20% não volta ao início: dá queda de 4%.",
+        "Para achar o preço antes do desconto, divida.",
+        "Variância amostral divide por n − 1; populacional, por n."
+      ],
+      "formulas": [
+        {
+          "nome": "Média",
+          "expressao": "Soma ÷ Quantidade"
+        },
+        {
+          "nome": "Variância populacional",
+          "expressao": "Soma dos desvios² ÷ n"
+        },
+        {
+          "nome": "Desvio padrão",
+          "expressao": "Raiz da variância"
+        }
+      ],
+      "exemplos": [
+        {
+          "pergunta": "Valores 2, 4 e 9. Média, mediana e variância populacional?",
+          "passos": [
+            "Média: 15 ÷ 3 = 5.",
+            "Mediana: 4.",
+            "Desvios²: 9, 1, 16. Soma 26."
+          ],
+          "resposta": "Média 5, mediana 4 e variância 26 ÷ 3, cerca de 8,67."
+        }
+      ]
+    }
+  ]
+}

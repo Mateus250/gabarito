@@ -1,0 +1,172 @@
+{
+  "questoes": [
+    {
+      "id": "dados-01",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "Tipos de dados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Um arquivo JSON com campos que variam de um registro para outro é exemplo de dado",
+      "alternativas": [
+        "anonimizado.",
+        "estruturado.",
+        "semiestruturado.",
+        "agregado.",
+        "não estruturado."
+      ],
+      "gabarito": "C",
+      "explicacao": "Há marcações que organizam o conteúdo, mas sem o esquema fixo de uma tabela. Tabela relacional é estruturada. Texto livre, áudio e imagem são não estruturados.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-02",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "Banco de dados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Em uma tabela de contribuintes, a chave primária deve ser",
+      "alternativas": [
+        "sempre um número sequencial.",
+        "igual em registros da mesma cidade.",
+        "opcional, quando houver poucos registros.",
+        "única e não nula para cada registro.",
+        "repetida nas demais colunas."
+      ],
+      "gabarito": "D",
+      "explicacao": "A chave primária identifica cada linha: não se repete nem fica vazia. Ela pode ser texto ou combinar colunas; número sequencial é só uma escolha comum.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-03",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "SQL",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Para listar apenas os Municípios cuja soma de arrecadação passa de 1 milhão, depois de agrupar por Município, usa-se",
+      "alternativas": [
+        "WHERE.",
+        "DISTINCT.",
+        "ORDER BY.",
+        "HAVING.",
+        "LIMIT."
+      ],
+      "gabarito": "D",
+      "explicacao": "WHERE filtra linhas antes do agrupamento. HAVING filtra os grupos, depois da soma. ORDER BY ordena, DISTINCT tira repetições e LIMIT corta a quantidade.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-04",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "SQL",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Uma consulta usa LEFT JOIN entre Contribuintes (à esquerda) e Pagamentos (à direita). O resultado traz",
+      "alternativas": [
+        "todos os pagamentos, mesmo sem contribuinte.",
+        "apenas contribuintes com pagamento.",
+        "apenas pagamentos sem contribuinte.",
+        "todas as combinações possíveis entre as tabelas.",
+        "todos os contribuintes, com campos de pagamento nulos para quem não pagou."
+      ],
+      "gabarito": "E",
+      "explicacao": "LEFT JOIN preserva a tabela da esquerda. Só quem tem par nas duas é INNER JOIN. Todas as combinações é CROSS JOIN. É a forma clássica de achar quem não pagou.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-05",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "Análise de dados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Uma análise mostra que a venda de sorvetes e os casos de insolação sobem juntos. É correto concluir que",
+      "alternativas": [
+        "não existe relação entre as variáveis.",
+        "sorvete causa insolação.",
+        "há correlação, mas isso não prova que um cause o outro.",
+        "insolação aumenta o consumo de sorvete.",
+        "os dados estão errados."
+      ],
+      "gabarito": "C",
+      "explicacao": "Uma terceira variável, o calor, explica as duas. Correlação é andar junto; causa exige outra evidência.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-06",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "Análise de dados",
+      "nivel": "facil",
+      "estilo": "FGV",
+      "enunciado": "Para mostrar a evolução mensal da arrecadação ao longo de três anos, o gráfico mais indicado é o de",
+      "alternativas": [
+        "pizza.",
+        "dispersão.",
+        "caixa (boxplot).",
+        "árvore (treemap).",
+        "linhas."
+      ],
+      "gabarito": "E",
+      "explicacao": "Linha mostra tendência no tempo. Pizza mostra partes de um total em um momento. Dispersão relaciona duas variáveis. Boxplot resume a distribuição.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "dados-07",
+      "tipo": "multipla",
+      "concursos": [
+        "receita"
+      ],
+      "disciplina": "Fluência em Dados",
+      "tema": "Aprendizado de máquina",
+      "nivel": "media",
+      "estilo": "FGV",
+      "enunciado": "Um modelo é treinado com declarações já marcadas como regulares ou suspeitas, para classificar novas declarações. Trata-se de aprendizado",
+      "alternativas": [
+        "não supervisionado.",
+        "por agrupamento.",
+        "sem uso de rótulos.",
+        "por reforço.",
+        "supervisionado."
+      ],
+      "gabarito": "E",
+      "explicacao": "Há exemplos com a resposta certa (rótulo), então é supervisionado, do tipo classificação. Agrupar sem rótulos seria não supervisionado.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "questoes": [
+    {
+      "id": "admce-01",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "O processo administrativo federal pode ser iniciado de ofício ou a pedido do interessado.",
+      "gabarito": "C",
+      "explicacao": "A Administração pode agir por iniciativa própria ou por provocação. É diferente do Judiciário, que em regra só age quando provocado.",
+      "fundamento": "Lei 9.784/1999, art. 5º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-02",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "A desistência do interessado impede que a Administração dê continuidade ao processo administrativo.",
+      "gabarito": "E",
+      "explicacao": "Se o interesse público exigir, o processo continua, mesmo com desistência ou renúncia. A palavra \"impede\", sem exceção, é o que torna o item errado.",
+      "fundamento": "Lei 9.784/1999, art. 51, § 2º",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-03",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "facil",
+      "estilo": "Cebraspe",
+      "enunciado": "No processo administrativo federal, o interessado deve, em regra, estar representado por advogado.",
+      "gabarito": "E",
+      "explicacao": "A assistência por advogado é opcional, salvo quando a lei exigir. A falta de advogado também não anula processo disciplinar.",
+      "fundamento": "Lei 9.784/1999, art. 3º, IV; Súmula Vinculante 5",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-04",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "É vedada a aplicação retroativa de nova interpretação da norma administrativa.",
+      "gabarito": "C",
+      "explicacao": "A Administração pode mudar de entendimento, mas a nova interpretação vale para frente. É proteção da segurança jurídica.",
+      "fundamento": "Lei 9.784/1999, art. 2º, parágrafo único, XIII",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-05",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Processo administrativo",
+      "nivel": "dificil",
+      "estilo": "Cebraspe",
+      "enunciado": "Da revisão de processo administrativo que resultou em sanção pode decorrer o agravamento dessa sanção.",
+      "gabarito": "E",
+      "explicacao": "Na revisão, feita por fato novo, não pode haver agravamento. No recurso, sim, pode, desde que o interessado seja avisado para se manifestar. A banca troca um pelo outro.",
+      "fundamento": "Lei 9.784/1999, arts. 64 e 65",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-06",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "Atos administrativos discricionários não se sujeitam a controle pelo Poder Judiciário.",
+      "gabarito": "E",
+      "explicacao": "O Judiciário controla a legalidade, incluindo finalidade, motivos e proporcionalidade. O que ele não faz é trocar a escolha legítima do administrador pela sua.",
+      "origem": {
+        "tipo": "autoral"
+      }
+    },
+    {
+      "id": "admce-07",
+      "tipo": "certo_errado",
+      "concursos": [
+        "anpd"
+      ],
+      "disciplina": "Direito Administrativo",
+      "tema": "Ato administrativo",
+      "nivel": "media",
+      "estilo": "Cebraspe",
+      "enunciado": "O Poder Judiciário, no exercício da função jurisdicional, pode anular ato administrativo ilegal, mas não pode revogar ato do Poder Executivo por inconveniência.",
+      "gabarito": "C",
+      "explicacao": "Anulação por ilegalidade cabe à Administração e ao Judiciário. Revogação é juízo de conveniência de quem praticou o ato.",
+      "fundamento": "Súmula 473 do STF",
+      "origem": {
+        "tipo": "autoral"
+      }
+    }
+  ]
+}

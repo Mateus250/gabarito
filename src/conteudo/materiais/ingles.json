@@ -1,0 +1,95 @@
+{
+  "materiais": [
+    {
+      "id": "ingles-leitura",
+      "disciplina": "Inglês",
+      "temas": [
+        "Interpretação de texto",
+        "Coesão e conectivos",
+        "Vocabulário",
+        "Gramática em contexto"
+      ],
+      "concursos": [
+        "receita",
+        "bacen"
+      ],
+      "titulo": "Inglês: leitura e vocabulário de prova",
+      "resumo": [
+        "A prova é de leitura. Leia primeiro a pergunta, ache no texto o trecho que responde e desconfie de alternativa com palavra absoluta."
+      ],
+      "pontos": [
+        "Inferir é concluir com base no texto, não com base no que você sabe.",
+        "Conectivo mostra a relação entre as ideias e costuma ser a chave da questão.",
+        "Em textos de tributo e economia, o vocabulário se repete: aprenda em blocos."
+      ],
+      "armadilhas": [
+        "Falsos amigos: actually (na verdade), eventually (por fim), pretend (fingir), currently (atualmente).",
+        "\"Fail to pay\" é não pagar, e não falir.",
+        "\"Though\" no meio da frase equivale a \"however\"."
+      ],
+      "quadro": {
+        "titulo": "Vocabulário recorrente",
+        "colunas": [
+          "Inglês",
+          "Português"
+        ],
+        "linhas": [
+          [
+            "Taxpayer",
+            "Contribuinte"
+          ],
+          [
+            "Tax evasion",
+            "Sonegação"
+          ],
+          [
+            "Tax avoidance",
+            "Elisão"
+          ],
+          [
+            "Revenue",
+            "Receita, arrecadação"
+          ],
+          [
+            "Interest rate",
+            "Taxa de juros"
+          ],
+          [
+            "Income",
+            "Renda"
+          ],
+          [
+            "Compliance",
+            "Conformidade"
+          ],
+          [
+            "Although / despite",
+            "Embora / apesar de"
+          ],
+          [
+            "Therefore / thus",
+            "Portanto"
+          ],
+          [
+            "Moreover",
+            "Além disso"
+          ],
+          [
+            "Unless",
+            "A menos que"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "\"Unless the form is filed, a fine applies.\" O que diz a frase?",
+          "passos": [
+            "Unless: a menos que.",
+            "File: entregar, protocolar. Fine: multa."
+          ],
+          "resposta": "A menos que o formulário seja entregue, aplica-se multa."
+        }
+      ]
+    }
+  ]
+}

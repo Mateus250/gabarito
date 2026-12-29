@@ -1,0 +1,69 @@
+{
+  "materiais": [
+    {
+      "id": "dados-essencial",
+      "disciplina": "Fluência em Dados",
+      "temas": [
+        "Tipos de dados",
+        "Banco de dados",
+        "SQL",
+        "Análise de dados",
+        "Aprendizado de máquina"
+      ],
+      "concursos": [
+        "receita"
+      ],
+      "titulo": "Fluência em Dados: o essencial",
+      "resumo": [
+        "A disciplina mistura banco de dados, SQL, análise e noções de aprendizado de máquina. O foco é entender para que serve cada coisa."
+      ],
+      "pontos": [
+        "Estruturado: tabela. Semiestruturado: JSON, XML. Não estruturado: texto, áudio, imagem.",
+        "Chave primária: única e não nula.",
+        "WHERE filtra linhas; HAVING filtra grupos.",
+        "INNER JOIN traz só os pares; LEFT JOIN mantém toda a tabela da esquerda.",
+        "Supervisionado usa exemplos com resposta. Não supervisionado, não."
+      ],
+      "armadilhas": [
+        "Correlação não prova causa.",
+        "COUNT(coluna) ignora nulos; COUNT(*) conta todas as linhas.",
+        "Gráfico de pizza não mostra evolução no tempo."
+      ],
+      "quadro": {
+        "titulo": "Qual gráfico usar",
+        "colunas": [
+          "Objetivo",
+          "Gráfico"
+        ],
+        "linhas": [
+          [
+            "Evolução no tempo",
+            "Linhas"
+          ],
+          [
+            "Comparar categorias",
+            "Barras"
+          ],
+          [
+            "Relação entre variáveis",
+            "Dispersão"
+          ],
+          [
+            "Distribuição",
+            "Histograma ou boxplot"
+          ]
+        ]
+      },
+      "exemplos": [
+        {
+          "pergunta": "Quem são os contribuintes sem pagamento?",
+          "passos": [
+            "LEFT JOIN de Contribuintes com Pagamentos.",
+            "WHERE no campo de pagamento IS NULL."
+          ],
+          "resposta": "A linha sem par à direita mostra quem não pagou."
+        }
+      ]
+    }
+  ]
+}

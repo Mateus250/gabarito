@@ -76,7 +76,7 @@ export function Cronograma() {
           ))}
           <span>Toque em um bloco para editar.</span>
         </p>
-        <GradeSemana segunda={segunda} aoEditar={setEditando} />
+        <GradeSemana segunda={segunda} aoAbrir={setEditando} verbo="Editar" />
       </section>
       {editando && <EditorBloco bloco={editando} aoFechar={() => setEditando(null)} />}
     </div>
